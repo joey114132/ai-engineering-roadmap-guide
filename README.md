@@ -22,6 +22,12 @@ pip install -r requirements.txt && python3 -m pytest phases -q
 
 Then open the first lesson, [Vectors and Matrices](phases/01-mathematics-and-foundations/01-vectors-and-matrices/docs/en.md), and run its `code/main.py`. Every lesson takes about 15 minutes.
 
+## Read in the terminal
+
+![The aie terminal home screen listing the 18 phases and the next lesson](docs/img/cli-home.png)
+
+`python3 scripts/aie.py` opens the course in your terminal (it needs `pip install rich pillow`). `aie read 07-02` opens a lesson with its figures, `aie quiz 07-02` runs its quiz, `aie daily` gives five review questions and `aie map` lists every lesson. Add `--lang ko` for Korean. Here `aie` is short for `python3 scripts/aie.py`; to type it as written, run `alias aie='python3 scripts/aie.py'` in the repository folder. Progress is kept in `~/.local/state/ai-engineering-course/progress.json`.
+
 ## What a lesson gives you
 
 Each lesson folder has the same parts.
@@ -132,6 +138,7 @@ The [stages/](stages/) folder holds the longer reference guide behind the lesson
 
 - `python3 -m pytest phases -q` runs every lesson's tests.
 - `python3 scripts/check_lessons.py` checks every lesson's structure, word limits, images, quiz and clip.
+- `python3 -m pytest scripts/tests_aie -q` checks the terminal reader and the glossary.
 - `python3 tools/check.py --links` checks the reference guide's topics and links.
 - Rebuilding figures needs Node with puppeteer (`scripts/build_figures.py`). Rebuilding clips needs ffmpeg (`scripts/build_clips.py`).
 
