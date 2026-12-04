@@ -4,6 +4,10 @@
 
 **유형:** 만들기   **선수 지식:** 확률, 정규분포   **시간:** 약 20분
 
+![노이즈에서 시작하는 디퓨전 (Diffusion from Noise) 표지 그림](../assets/cover.jpg)
+
+*AI로 만든 그림 (Z-Image Turbo)*
+
 ## 쉽게 말하면
 
 사진이 TV 지직거림으로 아주 조금씩 녹아 사라지는 장면을 떠올려 보세요. 디퓨전 모델은 그 필름을 거꾸로 돌리는 법을 배워요.
@@ -81,8 +85,13 @@ python3 phases/09-generative-ai/02-diffusion-from-noise/code/main.py
 
 Diffusers 라이브러리는 같은 반복을 scheduler가 달린 pipeline으로 묶어 둡니다. scheduler 문서를 읽고 `beta`와 `alpha_bar`를 이 레슨과 맞춰 보세요.
 
+![실제 잡음 제거 한 번을 여섯 장면으로 본 것. 색 잡음에서 산과 호수로 바뀐다](../assets/real-denoise.jpg)
+
+*실제 Z-Image Turbo 실행을 8단계 중 1, 2, 3, 4, 6, 8단계 뒤에 본 그림입니다 (AI로 만든 그림).*
+
 Sources: [Denoising Diffusion Probabilistic Models](https://arxiv.org/abs/2006.11239),
-[Diffusers schedulers](https://huggingface.co/docs/diffusers/api/schedulers/overview).
+[Diffusers schedulers](https://huggingface.co/docs/diffusers/api/schedulers/overview),
+[Z-Image Turbo](https://huggingface.co/Comfy-Org/z_image_turbo).
 
 ## 결과물
 

@@ -4,6 +4,10 @@
 
 **Type:** Build   **Prerequisites:** a training loop with gradient descent   **Time:** ~15 minutes
 
+![Cover illustration for Track and Version](../assets/cover.jpg)
+
+*AI-generated illustration (Z-Image Turbo)*
+
 ## In Plain Words
 
 When you bake cakes and change the oven heat each time, remembering that the third one was best is not enough. Next week you cannot bake it again unless you wrote the heat next to each result.

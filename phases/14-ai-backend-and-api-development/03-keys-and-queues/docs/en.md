@@ -4,6 +4,10 @@
 
 **Type:** Build   **Prerequisites:** Streaming Tokens   **Time:** ~15 minutes
 
+![Cover illustration for Keys and Queues](../assets/cover.jpg)
+
+*AI-generated illustration (Z-Image Turbo)*
+
 ## In Plain Words
 
 A hotel gives each guest a key card. The desk keeps no copy, only a way to check that a card is real. A card for your room is turned away at the staff door.

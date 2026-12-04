@@ -4,6 +4,10 @@
 
 **Type:** Build   **Prerequisites:** Gradients and Descent, Arrays That Think in Bulk   **Time:** ~20 minutes
 
+![Cover illustration for A First Model Behind an API](../assets/cover.jpg)
+
+*AI-generated illustration (Z-Image Turbo)*
+
 ## In Plain Words
 
 A model on your laptop helps nobody until others can ask it questions. Picture a restaurant counter. A customer hands in an order form, the counter checks that the form is filled in properly, the kitchen cooks, and a dish comes back.

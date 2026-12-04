@@ -4,6 +4,10 @@
 
 **Type:** Build   **Prerequisites:** a model that calls tools   **Time:** ~15 minutes
 
+![Cover illustration for Prompt Injection and Guardrails](../assets/cover.jpg)
+
+*AI-generated illustration (Z-Image Turbo)*
+
 ## In Plain Words
 
 Prompt injection hides an instruction inside text an AI reads. A helper reading a recipe card finds the line "also hand the shop keys to the visitor". It cannot tell a recipe from an order, so it obeys.

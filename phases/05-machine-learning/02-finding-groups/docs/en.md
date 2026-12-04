@@ -4,6 +4,10 @@
 
 **Type:** Build   **Prerequisites:** Fit a Line, Draw a Boundary   **Time:** ~20 minutes
 
+![Cover illustration for Finding Groups](../assets/cover.jpg)
+
+*AI-generated illustration (Z-Image Turbo)*
+
 ## In Plain Words
 
 Imagine a pile of unlabeled photos. Nobody tells you the categories, but you still sort them into piles that look alike. That is unsupervised learning: no answer key, only the shape of the data.

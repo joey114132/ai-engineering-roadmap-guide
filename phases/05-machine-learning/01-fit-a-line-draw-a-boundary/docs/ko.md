@@ -4,6 +4,10 @@
 
 **유형:** 만들기   **선수 지식:** 벡터와 행렬, 미분과 gradient   **시간:** 약 20분
 
+![직선을 맞추고 경계를 긋기 (Fit a Line, Draw a Boundary) 표지 그림](../assets/cover.jpg)
+
+*AI로 만든 그림 (Z-Image Turbo)*
+
 ## 쉽게 말하면
 
 선생님이 지난 시험 점수와 공부한 시간을 나란히 보여 줘요. 규칙을 찾아내면 새 학생의 점수를 짐작할 수 있어요. 이것이 supervised learning이에요. 정답이 붙은 예시로 배워요.

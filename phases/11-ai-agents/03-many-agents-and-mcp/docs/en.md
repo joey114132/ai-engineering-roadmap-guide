@@ -4,6 +4,10 @@
 
 **Type:** Build   **Prerequisites:** Memory and Planning   **Time:** ~15 minutes
 
+![Cover illustration for Many Agents and MCP](../assets/cover.jpg)
+
+*AI-generated illustration (Z-Image Turbo)*
+
 ## In Plain Words
 
 Picture an editor and a writer. The writer hands in a draft, the editor lists what is wrong, and the writer fixes it. The editor says yes, or the deadline arrives and the work stops.

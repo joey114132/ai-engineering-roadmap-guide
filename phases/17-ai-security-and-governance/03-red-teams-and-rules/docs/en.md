@@ -4,6 +4,10 @@
 
 **Type:** Build   **Prerequisites:** a model behind a prompt   **Time:** ~15 minutes
 
+![Cover illustration for Red Teams and Rules](../assets/cover.jpg)
+
+*AI-generated illustration (Z-Image Turbo)*
+
 ## In Plain Words
 
 Red teaming means hiring a locksmith to try every window of your own shop and write down which ones open. You fix the latches, he tries again, and any window he never thought of stays open.

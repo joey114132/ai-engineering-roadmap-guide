@@ -4,6 +4,10 @@
 
 **Type:** Build   **Prerequisites:** 18/04 A Recommender   **Time:** ~15 minutes
 
+![Cover illustration for A Research Agent](../assets/cover.jpg)
+
+*AI-generated illustration (Z-Image Turbo)*
+
 ## In Plain Words
 
 A research agent is a student with a library card and a strict teacher. It reads a page and writes down the page address with one quote. The report may only repeat those notes, and each line must name its page. The teacher stops the student after eight steps and checks every sentence against the notes. A sentence with no note behind it is marked as made up.

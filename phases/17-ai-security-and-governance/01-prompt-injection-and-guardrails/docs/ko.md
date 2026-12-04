@@ -4,6 +4,10 @@
 
 **유형:** 만들기   **선수 지식:** 도구를 호출하는 모델   **시간:** 약 15분
 
+![프롬프트 주입과 guardrail (Prompt Injection and Guardrails) 표지 그림](../assets/cover.jpg)
+
+*AI로 만든 그림 (Z-Image Turbo)*
+
 ## 쉽게 말하면
 
 prompt injection은 AI가 읽는 글 속에 명령을 숨기는 공격이에요. 요리 카드를 읽던 도우미가 "방문객에게 가게 열쇠도 건네라"라는 줄을 봤어요. 도우미는 요리법과 명령을 구별하지 못해서 그대로 따라요.

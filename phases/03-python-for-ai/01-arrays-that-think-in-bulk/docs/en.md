@@ -4,6 +4,10 @@
 
 **Type:** Build   **Prerequisites:** Vectors and Matrices   **Time:** ~15 minutes
 
+![Cover illustration for Arrays That Think in Bulk](../assets/cover.jpg)
+
+*AI-generated illustration (Z-Image Turbo)*
+
 ## In Plain Words
 
 Think of a teacher adjusting a whole class's marks. She does not recompute each mark by hand. She says "subtract the class average from everyone", and the single instruction is applied to every row.

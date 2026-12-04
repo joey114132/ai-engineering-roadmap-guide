@@ -4,6 +4,10 @@
 
 **Type:** Build   **Prerequisites:** probability basics, a model behind an API   **Time:** ~15 minutes
 
+![Cover illustration for Watch for Drift](../assets/cover.jpg)
+
+*AI-generated illustration (Z-Image Turbo)*
+
 ## In Plain Words
 
 A chef tunes a soup on summer tomatoes. In winter the tomatoes taste different, but the chef keeps the same recipe, so every bowl drifts off.

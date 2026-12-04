@@ -4,6 +4,10 @@
 
 **Type:** Build   **Prerequisites:** vectors and matrices, a neural network from scratch   **Time:** ~15 minutes
 
+![Cover illustration for Convolutions](../assets/cover.jpg)
+
+*AI-generated illustration (Z-Image Turbo)*
+
 ## In Plain Words
 
 A convolution slides a small window over a picture and scores every spot. Imagine pressing a stencil onto a photo at each place and asking how well the picture matches it.

@@ -4,6 +4,10 @@
 
 **Type:** Build   **Prerequisites:** tokens and embeddings, attention   **Time:** ~15 minutes
 
+![Cover illustration for Classify, Tag and Search](../assets/cover.jpg)
+
+*AI-generated illustration (Z-Image Turbo)*
+
 ## In Plain Words
 
 A help desk gets thousands of messages. Someone has to sort them, pick out the names and places inside, and find the old answer that fits a new question.

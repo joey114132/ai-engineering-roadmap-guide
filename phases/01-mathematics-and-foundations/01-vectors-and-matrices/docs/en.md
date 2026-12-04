@@ -4,6 +4,10 @@
 
 **Type:** Build   **Prerequisites:** high-school algebra   **Time:** ~15 minutes
 
+![Cover illustration for Vectors and Matrices](../assets/cover.jpg)
+
+*AI-generated illustration (Z-Image Turbo)*
+
 ## In Plain Words
 
 A matrix is a rule that moves every point of a sheet at once. Pin a rubber sheet at its centre and pull two opposite corners outward. An arrow from the pin to any point follows that point.

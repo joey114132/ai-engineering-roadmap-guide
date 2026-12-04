@@ -4,6 +4,10 @@
 
 **유형:** 만들기   **선수 지식:** 체인과 그래프   **시간:** 약 15분
 
+![모델 허브와 서버 (Model Hubs and Servers) 표지 그림](../assets/cover.jpg)
+
+*AI로 만든 그림 (Z-Image Turbo)*
+
 ## 쉽게 말하면
 
 model hub는 판본을 모아 둔 도서관이에요. 브랜치 이름은 "최신 판본"을 뜻하고 commit id는 정확히 한 번 인쇄된 책 한 권을 가리켜요.

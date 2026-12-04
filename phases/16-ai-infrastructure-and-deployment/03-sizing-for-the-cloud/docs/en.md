@@ -4,6 +4,10 @@
 
 **Type:** Build   **Prerequisites:** a model behind an API, the idea of a server   **Time:** ~15 minutes
 
+![Cover illustration for Sizing for the Cloud](../assets/cover.jpg)
+
+*AI-generated illustration (Z-Image Turbo)*
+
 ## In Plain Words
 
 A pizza shop needs more ovens at lunch than at midnight. It can lease ovens for the whole year, which is cheap per hour but paid even when idle, or rent them by the hour, which costs more per hour but only when used.

@@ -4,6 +4,10 @@
 
 **Type:** Build   **Prerequisites:** none   **Time:** ~15 minutes
 
+![Cover illustration for Python and Data Structures](../assets/cover.jpg)
+
+*AI-generated illustration (Z-Image Turbo)*
+
 ## In Plain Words
 
 A dict finds an item by its key in one jump, like a coat-check desk that hands over your coat for a ticket. A list is the rack: you pass every hanger until a tag matches.

@@ -4,6 +4,10 @@
 
 **Type:** Build   **Prerequisites:** Fit a Line, Draw a Boundary   **Time:** ~20 minutes
 
+![Cover illustration for Learning by Reward](../assets/cover.jpg)
+
+*AI-generated illustration (Z-Image Turbo)*
+
 ## In Plain Words
 
 Think of training a dog. You never explain the trick. The dog tries things, and a treat tells it which tries were good. Over many tries it repeats what led to treats.

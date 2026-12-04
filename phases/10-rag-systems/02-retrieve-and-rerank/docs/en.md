@@ -4,6 +4,10 @@
 
 **Type:** Build   **Prerequisites:** Chunk and Embed   **Time:** ~15 minutes
 
+![Cover illustration for Retrieve and Rerank](../assets/cover.jpg)
+
+*AI-generated illustration (Z-Image Turbo)*
+
 ## In Plain Words
 
 Searching a library has two tools. A librarian who knows topics hands you books on the same idea, but an unfamiliar part number means nothing to them. A card index matches the exact number, yet misses books that use other words.

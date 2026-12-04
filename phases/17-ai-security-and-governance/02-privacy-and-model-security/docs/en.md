@@ -4,6 +4,10 @@
 
 **Type:** Build   **Prerequisites:** Python basics   **Time:** ~15 minutes
 
+![Cover illustration for Privacy and Model Security](../assets/cover.jpg)
+
+*AI-generated illustration (Z-Image Turbo)*
+
 ## In Plain Words
 
 Privacy tools hide personal data before text is stored. A marker pen that blacks out anything shaped like a phone number also blacks out a date, and it skips a name written in plain words.

@@ -4,6 +4,10 @@
 
 **Type:** Build   **Prerequisites:** 18/01 A Chatbot   **Time:** ~15 minutes
 
+![Cover illustration for A Knowledge Assistant](../assets/cover.jpg)
+
+*AI-generated illustration (Z-Image Turbo)*
+
 ## In Plain Words
 
 A knowledge assistant answers from your own papers, not from memory. Imagine a librarian who cuts every page into slips, lays the slips out, and picks the ones whose words best match your question. The answer is read from those slips with their page named. If no slip comes close, the librarian says it is not there.

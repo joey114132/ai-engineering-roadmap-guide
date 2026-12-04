@@ -4,6 +4,10 @@
 
 **Type:** Build   **Prerequisites:** arrays, the idea of a token   **Time:** ~20 minutes
 
+![Cover illustration for Sound, Video and Mixed Inputs](../assets/cover.jpg)
+
+*AI-generated illustration (Z-Image Turbo)*
+
 ## In Plain Words
 
 A model cannot hear or see. It reads rows of numbers. So every kind of input is first chopped into small pieces and lined up.
@@ -77,9 +81,14 @@ python3 phases/09-generative-ai/03-sound-video-and-mixed-inputs/code/main.py
 
 Real tools do the same cutting, with feature extractors for audio and processors for images. Compare their output shapes with `spectrogram` and `patchify`.
 
+[![A toy robot taps a colorful xylophone with two mallets](../assets/h3-clip.gif)](../assets/h3-clip.mp4)
+
+*Generated with MiniMax H3 from one picture and one text prompt, sound included.*
+
 Sources: [Vision Transformer](https://arxiv.org/abs/2010.11929),
 [CLIP](https://arxiv.org/abs/2103.00020),
-[Transformers feature extractors](https://huggingface.co/docs/transformers/main_classes/feature_extractor).
+[Transformers feature extractors](https://huggingface.co/docs/transformers/main_classes/feature_extractor),
+[MiniMax H3](https://huggingface.co/Comfy-Org/MiniMax-H3).
 
 ## Ship It
 

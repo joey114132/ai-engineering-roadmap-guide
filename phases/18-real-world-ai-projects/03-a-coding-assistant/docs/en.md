@@ -4,6 +4,10 @@
 
 **Type:** Build   **Prerequisites:** 18/02 A Knowledge Assistant   **Time:** ~15 minutes
 
+![Cover illustration for A Coding Assistant](../assets/cover.jpg)
+
+*AI-generated illustration (Z-Image Turbo)*
+
 ## In Plain Words
 
 A coding assistant is a helper you lock in a small room with one broken program. It may change the program, and the only thing it may do is press a test button. If the lights go green it stops. If not, it tries again, up to three times. It cannot open the door to the rest of the house, and it cannot choose a different button.

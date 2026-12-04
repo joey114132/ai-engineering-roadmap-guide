@@ -4,6 +4,10 @@
 
 **Type:** Build   **Prerequisites:** vectors and matrices, gradients and descent   **Time:** ~15 minutes
 
+![Cover illustration for A Neural Network from Scratch](../assets/cover.jpg)
+
+*AI-generated illustration (Z-Image Turbo)*
+
 ## In Plain Words
 
 A neural network is a stack of small dials that turn an input into a guess. Picture sorting marbles into two jars where the right jar depends on two traits together, so no straight divider works.

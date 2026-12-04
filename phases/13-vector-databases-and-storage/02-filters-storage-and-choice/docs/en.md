@@ -4,6 +4,10 @@
 
 **Type:** Build   **Prerequisites:** A Vector Index From Scratch   **Time:** ~15 minutes
 
+![Cover illustration for Filters, Storage and Choice](../assets/cover.jpg)
+
+*AI-generated illustration (Z-Image Turbo)*
+
 ## In Plain Words
 
 You ask a shop assistant for the five shirts nearest your taste, but only in one size. If the assistant grabs the five nearest shirts first and then removes the wrong sizes, you may hold one shirt or none.

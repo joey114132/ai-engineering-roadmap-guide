@@ -4,6 +4,10 @@
 
 **Type:** Build   **Prerequisites:** Python functions   **Time:** ~15 minutes
 
+![Cover illustration for The Agent Loop](../assets/cover.jpg)
+
+*AI-generated illustration (Z-Image Turbo)*
+
 ## In Plain Words
 
 An agent is a language model that can ask for help. Picture a student with a calculator: the student presses keys, reads the display, then presses more keys or writes the answer. That cycle repeats until the student says done.

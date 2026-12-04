@@ -4,6 +4,10 @@
 
 **Type:** Build   **Prerequisites:** probability, normal distribution   **Time:** ~20 minutes
 
+![Cover illustration for Diffusion from Noise](../assets/cover.jpg)
+
+*AI-generated illustration (Z-Image Turbo)*
+
 ## In Plain Words
 
 Imagine a photo slowly dissolving into TV static, one tiny step at a time. A diffusion model learns to play that film backward.
@@ -79,8 +83,13 @@ python3 phases/09-generative-ai/02-diffusion-from-noise/code/main.py
 
 The Diffusers library packages the same loop as pipelines with a scheduler. Read its schedulers page and match `beta` and `alpha_bar` to this lesson.
 
+![Six frames of one real denoising run, from colored static to a mountain lake](../assets/real-denoise.jpg)
+
+*A real Z-Image Turbo run after steps 1, 2, 3, 4, 6 and 8 of 8 (AI-generated).*
+
 Sources: [Denoising Diffusion Probabilistic Models](https://arxiv.org/abs/2006.11239),
-[Diffusers schedulers](https://huggingface.co/docs/diffusers/api/schedulers/overview).
+[Diffusers schedulers](https://huggingface.co/docs/diffusers/api/schedulers/overview),
+[Z-Image Turbo](https://huggingface.co/Comfy-Org/z_image_turbo).
 
 ## Ship It
 

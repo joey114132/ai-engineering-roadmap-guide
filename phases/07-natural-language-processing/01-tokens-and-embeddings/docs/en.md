@@ -4,6 +4,10 @@
 
 **Type:** Build   **Prerequisites:** vectors and matrices, a neural network from scratch   **Time:** ~15 minutes
 
+![Cover illustration for Tokens and Embeddings](../assets/cover.jpg)
+
+*AI-generated illustration (Z-Image Turbo)*
+
 ## In Plain Words
 
 A model reads numbers, not letters. A tokenizer cuts text into pieces, the way you split a long word into syllables you already know, and gives each piece a number.

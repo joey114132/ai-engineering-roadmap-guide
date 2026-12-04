@@ -4,6 +4,10 @@
 
 **Type:** Build   **Prerequisites:** Fit a Line, Draw a Boundary   **Time:** ~20 minutes
 
+![Cover illustration for Honest Scores and Tuning](../assets/cover.jpg)
+
+*AI-generated illustration (Z-Image Turbo)*
+
 ## In Plain Words
 
 A student who sees the exam questions in advance can score full marks without learning anything. A model is the same: its score on rows it trained on tells you little.

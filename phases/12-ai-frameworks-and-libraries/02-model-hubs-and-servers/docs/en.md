@@ -4,6 +4,10 @@
 
 **Type:** Build   **Prerequisites:** Chains and Graphs   **Time:** ~15 minutes
 
+![Cover illustration for Model Hubs and Servers](../assets/cover.jpg)
+
+*AI-generated illustration (Z-Image Turbo)*
+
 ## In Plain Words
 
 A model hub is a library of editions. The branch name means "newest edition", and a commit id is one exact printing.

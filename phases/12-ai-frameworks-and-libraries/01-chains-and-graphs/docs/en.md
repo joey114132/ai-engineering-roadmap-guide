@@ -4,6 +4,10 @@
 
 **Type:** Build   **Prerequisites:** Phase 11, the agent loop   **Time:** ~15 minutes
 
+![Cover illustration for Chains and Graphs](../assets/cover.jpg)
+
+*AI-generated illustration (Z-Image Turbo)*
+
 ## In Plain Words
 
 A chain of steps is like a cafeteria line. Every tray visits the same stations in the same order.

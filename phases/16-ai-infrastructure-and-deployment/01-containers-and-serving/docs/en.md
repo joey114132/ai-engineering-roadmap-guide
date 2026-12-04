@@ -4,6 +4,10 @@
 
 **Type:** Build   **Prerequisites:** a model behind an API, Python basics   **Time:** ~15 minutes
 
+![Cover illustration for Containers and Serving](../assets/cover.jpg)
+
+*AI-generated illustration (Z-Image Turbo)*
+
 ## In Plain Words
 
 A barista grinds beans and wipes the machine before each round, however many cups it makes. Making one cup at a time, the line grows whenever customers arrive faster than that routine allows.

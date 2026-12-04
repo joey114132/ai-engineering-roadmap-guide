@@ -4,6 +4,10 @@
 
 **Type:** Build   **Prerequisites:** A First Model Behind an API   **Time:** ~15 minutes
 
+![Cover illustration for A Model Behind REST](../assets/cover.jpg)
+
+*AI-generated illustration (Z-Image Turbo)*
+
 ## In Plain Words
 
 A restaurant has a menu, a waiter and a kitchen. You never enter the kitchen. You order by name, and the waiter brings the dish or says why not.

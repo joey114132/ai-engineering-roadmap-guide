@@ -4,6 +4,10 @@
 
 **Type:** Build   **Prerequisites:** gradient descent, the idea of a GPU   **Time:** ~20 minutes
 
+![Cover illustration for GPUs and Many Machines](../assets/cover.jpg)
+
+*AI-generated illustration (Z-Image Turbo)*
+
 ## In Plain Words
 
 Imagine sorting a huge pile of mail with friends. You deal the pile out, each person counts their own stack, and then everyone compares tallies to get the grand total.

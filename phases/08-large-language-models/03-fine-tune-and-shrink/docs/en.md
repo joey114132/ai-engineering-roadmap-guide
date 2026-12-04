@@ -4,6 +4,10 @@
 
 **Type:** Build   **Prerequisites:** matrices, gradient descent   **Time:** ~15 minutes
 
+![Cover illustration for Fine-Tune and Shrink](../assets/cover.jpg)
+
+*AI-generated illustration (Z-Image Turbo)*
+
 ## In Plain Words
 
 A frozen model is a printed poster. LoRA leaves the poster alone and trains a thin overlay on top, made of two small sheets multiplied together. The overlay carries the whole change.

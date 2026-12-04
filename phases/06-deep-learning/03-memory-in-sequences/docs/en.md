@@ -4,6 +4,10 @@
 
 **Type:** Build   **Prerequisites:** a neural network from scratch, convolutions   **Time:** ~15 minutes
 
+![Cover illustration for Memory in Sequences](../assets/cover.jpg)
+
+*AI-generated illustration (Z-Image Turbo)*
+
 ## In Plain Words
 
 A recurrent network reads one word at a time and keeps a running note, the hidden state. Picture a note passed down a line of students who each rewrite it. After a few passes the first message is gone.

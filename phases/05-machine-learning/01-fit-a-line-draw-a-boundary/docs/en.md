@@ -4,6 +4,10 @@
 
 **Type:** Build   **Prerequisites:** Vectors and Matrices, Derivatives and Gradients   **Time:** ~20 minutes
 
+![Cover illustration for Fit a Line, Draw a Boundary](../assets/cover.jpg)
+
+*AI-generated illustration (Z-Image Turbo)*
+
 ## In Plain Words
 
 A teacher shows past exam scores next to hours studied. You spot the pattern, then guess a new student's score. That is supervised learning: examples that come with right answers.

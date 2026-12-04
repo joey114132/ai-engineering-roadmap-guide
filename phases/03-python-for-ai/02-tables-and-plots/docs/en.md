@@ -4,6 +4,10 @@
 
 **Type:** Build   **Prerequisites:** Arrays That Think in Bulk   **Time:** ~15 minutes
 
+![Cover illustration for Tables and Plots](../assets/cover.jpg)
+
+*AI-generated illustration (Z-Image Turbo)*
+
 ## In Plain Words
 
 An average is a one-line summary of a crowd. Two classes can both average the same mark while one is full of similar students and the other is split between stars and strugglers.

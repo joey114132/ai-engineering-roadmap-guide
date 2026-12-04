@@ -4,6 +4,10 @@
 
 **Type:** Build   **Prerequisites:** Python basics   **Time:** ~15 minutes
 
+![Cover illustration for Chunk and Embed](../assets/cover.jpg)
+
+*AI-generated illustration (Z-Image Turbo)*
+
 ## In Plain Words
 
 RAG answers from your own files, so each file is first cut into small passages called chunks. Think of copying a textbook onto index cards, then picking the card that best matches a question.

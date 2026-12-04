@@ -4,6 +4,10 @@
 
 **Type:** Build   **Prerequisites:** Python basics   **Time:** ~15 minutes
 
+![Cover illustration for Prompts and Context Windows](../assets/cover.jpg)
+
+*AI-generated illustration (Z-Image Turbo)*
+
 ## In Plain Words
 
 A model only works from the page you hand it. Two wordings of one request can give different results, so you try each on a few cases and keep the best scorer.

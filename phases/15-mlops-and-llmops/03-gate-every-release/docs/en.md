@@ -4,6 +4,10 @@
 
 **Type:** Build   **Prerequisites:** accuracy and a train/test split   **Time:** ~15 minutes
 
+![Cover illustration for Gate Every Release](../assets/cover.jpg)
+
+*AI-generated illustration (Z-Image Turbo)*
+
 ## In Plain Words
 
 A school cafeteria tests a new cook before the old one leaves. Both make the same dishes, and a teacher scores all of them and the allergy-free ones separately. A cook with a higher average who ruins the allergy-free dishes is turned away, because the students who depend on those dishes would be hurt.

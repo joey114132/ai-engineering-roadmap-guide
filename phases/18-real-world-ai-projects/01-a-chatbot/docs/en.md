@@ -4,6 +4,10 @@
 
 **Type:** Build   **Prerequisites:** 17/01 Prompt Injection and Guardrails   **Time:** ~15 minutes
 
+![Cover illustration for A Chatbot](../assets/cover.jpg)
+
+*AI-generated illustration (Z-Image Turbo)*
+
 ## In Plain Words
 
 A chatbot has no memory. Each time, your app hands the model a stack of the conversation so far, like giving a stranger the last pages of a diary before every question. Pages that do not fit are left out, so a fact on an old page is gone. Writing the fact on a sticky note you always hand over keeps it.

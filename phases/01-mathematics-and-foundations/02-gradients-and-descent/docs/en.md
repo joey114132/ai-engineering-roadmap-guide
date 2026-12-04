@@ -4,6 +4,10 @@
 
 **Type:** Build   **Prerequisites:** high-school algebra, Vectors and Matrices   **Time:** ~15 minutes
 
+![Cover illustration for Gradients and Descent](../assets/cover.jpg)
+
+*AI-generated illustration (Z-Image Turbo)*
+
 ## In Plain Words
 
 Gradient descent finds a loss's lowest point by stepping downhill again and again. On a foggy hillside you feel only which way the ground tilts, and you stride farther where it is steeper.

@@ -4,6 +4,10 @@
 
 **Type:** Build   **Prerequisites:** Collect and Clean   **Time:** ~15 minutes
 
+![Cover illustration for Preprocessing and Features](../assets/cover.jpg)
+
+*AI-generated illustration (Z-Image Turbo)*
+
 ## In Plain Words
 
 Preprocessing fills gaps and puts columns on one scale. Each step learns a number from the data, such as the middle value that fills a gap.

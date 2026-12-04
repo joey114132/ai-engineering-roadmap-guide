@@ -4,6 +4,10 @@
 
 **Type:** Build   **Prerequisites:** Retrieve and Rerank   **Time:** ~15 minutes
 
+![Cover illustration for Is the Answer Right?](../assets/cover.jpg)
+
+*AI-generated illustration (Z-Image Turbo)*
+
 ## In Plain Words
 
 A RAG system can fail in two places. Picture a student answering from open notes: if the right page is never opened, the answer is wrong, and if the page is open but the student adds a made-up line, the answer is still bad.

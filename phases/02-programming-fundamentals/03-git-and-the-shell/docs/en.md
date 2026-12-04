@@ -4,6 +4,10 @@
 
 **Type:** Build   **Prerequisites:** none   **Time:** ~15 minutes
 
+![Cover illustration for Git and the Shell](../assets/cover.jpg)
+
+*AI-generated illustration (Z-Image Turbo)*
+
 ## In Plain Words
 
 Git works like a notebook where every page is stamped with a fingerprint of its contents and of the page before it. Change an old page secretly and its fingerprint changes, so the next page no longer matches, and the mismatch runs to the end.

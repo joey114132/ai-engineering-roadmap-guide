@@ -4,6 +4,10 @@
 
 **Type:** Build   **Prerequisites:** none   **Time:** ~15 minutes
 
+![Cover illustration for SQL From Scratch](../assets/cover.jpg)
+
+*AI-generated illustration (Z-Image Turbo)*
+
 ## In Plain Words
 
 A SQL query asks a table of rows a question. A join connects two tables through a shared id, like a class roll of student numbers with a second sheet that gives each number a name.

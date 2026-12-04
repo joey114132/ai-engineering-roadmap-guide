@@ -4,6 +4,10 @@
 
 **유형:** 만들기   **선수 지식:** 배열, token이라는 개념   **시간:** 약 20분
 
+![소리와 영상과 섞인 입력 (Sound, Video and Mixed Inputs) 표지 그림](../assets/cover.jpg)
+
+*AI로 만든 그림 (Z-Image Turbo)*
+
 ## 쉽게 말하면
 
 모델은 듣지도 보지도 못해요. 숫자의 줄을 읽을 뿐이에요. 그래서 어떤 입력이든 먼저 작은 조각으로 잘라 한 줄로 세워요.
@@ -80,9 +84,14 @@ python3 phases/09-generative-ai/03-sound-video-and-mixed-inputs/code/main.py
 
 실제 도구도 같은 조각내기를 합니다. 소리에는 feature extractor를 이미지에는 processor를 씁니다. 출력 모양을 `spectrogram`과 `patchify`와 비교해 보세요.
 
+[![장난감 로봇이 채 두 개로 알록달록한 실로폰을 친다](../assets/h3-clip.gif)](../assets/h3-clip.mp4)
+
+*Generated with MiniMax H3. 그림 한 장과 글 한 줄로 소리까지 만든 클립입니다.*
+
 Sources: [Vision Transformer](https://arxiv.org/abs/2010.11929),
 [CLIP](https://arxiv.org/abs/2103.00020),
-[Transformers feature extractors](https://huggingface.co/docs/transformers/main_classes/feature_extractor).
+[Transformers feature extractors](https://huggingface.co/docs/transformers/main_classes/feature_extractor),
+[MiniMax H3](https://huggingface.co/Comfy-Org/MiniMax-H3).
 
 ## 결과물
 

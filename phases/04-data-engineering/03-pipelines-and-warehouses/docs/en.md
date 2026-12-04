@@ -4,6 +4,10 @@
 
 **Type:** Build   **Prerequisites:** Collect and Clean, basic SQL   **Time:** ~15 minutes
 
+![Cover illustration for Pipelines and Warehouses](../assets/cover.jpg)
+
+*AI-generated illustration (Z-Image Turbo)*
+
 ## In Plain Words
 
 A shop's receipts arrive every day, and every day the same steps turn them into a sales summary. A pipeline is that routine, written down so it runs the same way each time.

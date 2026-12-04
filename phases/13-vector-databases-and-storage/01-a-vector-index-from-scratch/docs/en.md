@@ -4,6 +4,10 @@
 
 **Type:** Build   **Prerequisites:** Vectors and Matrices   **Time:** ~15 minutes
 
+![Cover illustration for A Vector Index From Scratch](../assets/cover.jpg)
+
+*AI-generated illustration (Z-Image Turbo)*
+
 ## In Plain Words
 
 Finding a book by walking every shelf is slow. A library sorts books into sections first, and you walk only to the sections nearest your topic.

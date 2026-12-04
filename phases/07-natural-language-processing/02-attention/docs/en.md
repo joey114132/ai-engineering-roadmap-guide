@@ -4,6 +4,10 @@
 
 **Type:** Build   **Prerequisites:** tokens and embeddings, memory in sequences   **Time:** ~15 minutes
 
+![Cover illustration for Attention](../assets/cover.jpg)
+
+*AI-generated illustration (Z-Image Turbo)*
+
 ## In Plain Words
 
 Imagine reading a sentence and, for each word, glancing back at the words that help explain it. You do not treat them equally. Some get a long look and some barely a glance.

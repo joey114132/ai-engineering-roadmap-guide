@@ -4,6 +4,10 @@
 
 **Type:** Build   **Prerequisites:** a neural network from scratch   **Time:** ~15 minutes
 
+![Cover illustration for Autograd and GPUs](../assets/cover.jpg)
+
+*AI-generated illustration (Z-Image Turbo)*
+
 ## In Plain Words
 
 Training needs the slope of the loss for every weight. Imagine writing down each step as you cook a dish, so you can read the list backward and see which ingredient changed the taste. That written list is what autograd keeps.

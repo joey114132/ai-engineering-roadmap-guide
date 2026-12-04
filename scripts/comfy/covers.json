@@ -1,0 +1,288 @@
+{
+ "style": "Clean editorial illustration, flat vector style with soft paper texture, warm cream background, palette of terracotta, teal, mustard and soft navy, simple shapes, generous empty space, wide 16:9 composition with one clear central scene, purely pictorial. ",
+ "width": 1344,
+ "height": 768,
+ "steps": 8,
+ "covers": [
+  {
+   "lesson": "01-mathematics-and-foundations/01-vectors-and-matrices",
+   "prompt": "A stretched rubber sheet with a grid of small arrows on it, most arrows tilted by the pull, a few arrows along the pull direction glowing teal and growing longer.",
+   "seed": 4000
+  },
+  {
+   "lesson": "01-mathematics-and-foundations/02-gradients-and-descent",
+   "prompt": "A hiker with a lantern walking down a foggy hillside toward a valley, only the slope right under their feet visible, soft dotted footprints leading downhill.",
+   "seed": 4001
+  },
+  {
+   "lesson": "01-mathematics-and-foundations/03-chance-and-counting",
+   "prompt": "A large balance scale with many white marbles on one side and a few red marbles on the other, a magnifying glass over one red marble, a pair of dice at the base.",
+   "seed": 4002
+  },
+  {
+   "lesson": "02-programming-fundamentals/01-python-and-data-structures",
+   "prompt": "A small shelf holding only five glowing tokens while a conveyor belt delivers many more, a gentle hand dropping the dimmest token into a bin.",
+   "seed": 4003
+  },
+  {
+   "lesson": "02-programming-fundamentals/02-sql-from-scratch",
+   "prompt": "Two index card boxes connected by a thin teal thread between matching key-shaped tags, a funnel below grouping cards into two neat stacks.",
+   "seed": 4004
+  },
+  {
+   "lesson": "02-programming-fundamentals/03-git-and-the-shell",
+   "prompt": "A chain of wax-sealed envelopes linked one after another along a winding path, each seal slightly different, a small terminal window shape at the corner.",
+   "seed": 4005
+  },
+  {
+   "lesson": "03-python-for-ai/01-arrays-that-think-in-bulk",
+   "prompt": "A long rack of colorful grid-patterned tiles being stamped all at once by a big rubber stamp, tall bars and short bars becoming evenly sized.",
+   "seed": 4006
+  },
+  {
+   "lesson": "03-python-for-ai/02-tables-and-plots",
+   "prompt": "Two simple jar-shaped bar charts side by side, one with calm even bars and one with wildly varying bars, a magnifying glass between them.",
+   "seed": 4007
+  },
+  {
+   "lesson": "03-python-for-ai/03-a-first-model-behind-an-api",
+   "prompt": "A friendly small robot standing behind a ticket counter window with a turnstile, a stream of parcels arriving, a few rejected parcels handed back politely.",
+   "seed": 4008
+  },
+  {
+   "lesson": "04-data-engineering/01-collect-and-clean",
+   "prompt": "A hand sweeping a tray of spreadsheet-like tiles with a soft brush, some tiles have empty gaps being revealed, a bucket of tidy tiles beside it.",
+   "seed": 4009
+  },
+  {
+   "lesson": "04-data-engineering/02-preprocessing-and-features",
+   "prompt": "A kitchen scale and two bowls labeled only by color, one bowl for training and one sealed glass bowl for testing, a thin wall between them, flour being sifted carefully.",
+   "seed": 4010
+  },
+  {
+   "lesson": "04-data-engineering/03-pipelines-and-warehouses",
+   "prompt": "A tidy canal of pipes carrying small cubes into a large warehouse building, a pristine vault holding the original raw crate while copies are rebuilt on shelves.",
+   "seed": 4011
+  },
+  {
+   "lesson": "05-machine-learning/01-fit-a-line-draw-a-boundary",
+   "prompt": "Two clear groups of dots, terracotta dots on the left and teal dots on the right, separated by one bold straight diagonal line drawn between them, a single coin resting on the ground at the bottom.",
+   "seed": 4012
+  },
+  {
+   "lesson": "05-machine-learning/02-finding-groups",
+   "prompt": "Three loose clusters of colored pebbles on sand, each cluster gently circled by a soft ring, magnetic centers at their middle.",
+   "seed": 4013
+  },
+  {
+   "lesson": "05-machine-learning/03-honest-scores-and-tuning",
+   "prompt": "A student peeking over a wall at an exam sheet while another exam sheet stays sealed in a locked box, many tiny dice in the background.",
+   "seed": 4014
+  },
+  {
+   "lesson": "05-machine-learning/04-learning-by-reward",
+   "prompt": "A small cartoon rover finding its way through a simple maze, a glowing star at the exit, a faint trail showing many tries converging on the short path.",
+   "seed": 4015
+  },
+  {
+   "lesson": "06-deep-learning/01-a-neural-network-from-scratch",
+   "prompt": "Layers of round nodes joined by thin threads with small dials on the threads, a few hands turning dials, warm glowing path through the network.",
+   "seed": 4016
+  },
+  {
+   "lesson": "06-deep-learning/02-convolutions",
+   "prompt": "A simple picture of colorful geometric shapes with a small square lens frame sliding across it, the frame showing a three by three grid, teal highlighted vertical edges glowing along the shapes, wide scene.",
+   "seed": 4017
+  },
+  {
+   "lesson": "06-deep-learning/03-memory-in-sequences",
+   "prompt": "A long line of paper cups passing a folded note along, the note fading in the middle but a golden lock protecting it, a little shortcut bridge above.",
+   "seed": 4018
+  },
+  {
+   "lesson": "06-deep-learning/04-autograd-and-gpus",
+   "prompt": "A shining graphics card with many tiny parallel lanes, a forward arrow in teal and a mirrored backward arrow in terracotta flowing through gears.",
+   "seed": 4019
+  },
+  {
+   "lesson": "07-natural-language-processing/01-tokens-and-embeddings",
+   "prompt": "A word shaped puzzle piece broken into smaller familiar bricks, the bricks floating in a soft starry space with nearby bricks close together.",
+   "seed": 4020
+  },
+  {
+   "lesson": "07-natural-language-processing/02-attention",
+   "prompt": "A row of colored beads with luminous threads of different thickness linking each bead to all the others, one bead glowing as the center of attention.",
+   "seed": 4021
+  },
+  {
+   "lesson": "07-natural-language-processing/03-classify-tag-and-search",
+   "prompt": "A friendly librarian sorting letters into labeled colored pigeonholes, a magnifying glass searching through the shelf, tags tied to some letters.",
+   "seed": 4022
+  },
+  {
+   "lesson": "08-large-language-models/01-how-a-gpt-writes",
+   "prompt": "A hand drawing one plain colored ball at a time from a big cloth bag, the balls already drawn lined up in a growing ribbon, every ball completely plain without any marks or letters.",
+   "seed": 4023
+  },
+  {
+   "lesson": "08-large-language-models/02-prompts-and-context-windows",
+   "prompt": "A wide desk with a limited-size sheet of paper area, an old note with an order tag falling off the edge of the desk, a lamp lighting the visible area.",
+   "seed": 4024
+  },
+  {
+   "lesson": "08-large-language-models/03-fine-tune-and-shrink",
+   "prompt": "A giant stone statue wearing a small knitted sweater patch, beside it a tiny laptop-sized replica, a shrinking arrow between them.",
+   "seed": 4025
+  },
+  {
+   "lesson": "09-generative-ai/01-sampling-the-next-word",
+   "prompt": "A lucky wheel with slices of different widths in terracotta, teal and mustard, a pointer at the top, a funnel beside it trimming away the thin slices, a few bright plain beads floating above, the wheel completely blank without any lettering.",
+   "seed": 4026
+  },
+  {
+   "lesson": "09-generative-ai/02-diffusion-from-noise",
+   "prompt": "A series of five framed panels from pure colorful static on the left gradually clearing into a calm mountain lake sunrise on the right.",
+   "seed": 4027
+  },
+  {
+   "lesson": "09-generative-ai/03-sound-video-and-mixed-inputs",
+   "prompt": "A song waveform, a film strip and a speech bubble shape each cut into the same small square tiles, tiles flowing into one shared row.",
+   "seed": 4028
+  },
+  {
+   "lesson": "10-rag-systems/01-chunk-and-embed",
+   "prompt": "A page being cut by scissors into index cards, cards dropping into a drawer of colored dots on a map, one sentence split across two cards.",
+   "seed": 4029
+  },
+  {
+   "lesson": "10-rag-systems/02-retrieve-and-rerank",
+   "prompt": "Two searchers, one with a magnifying glass for exact words and one with a compass for meaning, both pointing at a stack of pages, a judge reordering the stack.",
+   "seed": 4030
+  },
+  {
+   "lesson": "10-rag-systems/03-is-the-answer-right",
+   "prompt": "A pipeline of three stages shown as a row of boxes, each with its own small gauge, a doctor checking each gauge separately.",
+   "seed": 4031
+  },
+  {
+   "lesson": "11-ai-agents/01-the-agent-loop",
+   "prompt": "A circular loop of a thinking robot, a wrench tool and a returning note, arrows going round like a carousel.",
+   "seed": 4032
+  },
+  {
+   "lesson": "11-ai-agents/02-memory-and-planning",
+   "prompt": "A cook with a notebook and a recipe card on a kitchen counter, a bookshelf of small memory jars, a burnt pan replaced by a backup step.",
+   "seed": 4033
+  },
+  {
+   "lesson": "11-ai-agents/03-many-agents-and-mcp",
+   "prompt": "Three small robots around a table passing a baton, a round counter stopping the loop, a standard plug socket in the middle connecting tools.",
+   "seed": 4034
+  },
+  {
+   "lesson": "12-ai-frameworks-and-libraries/01-chains-and-graphs",
+   "prompt": "Split picture: on the left one straight railway line running to a single stop, on the right a looping railway circuit with a small checkpoint gate and a return track that goes back to the start.",
+   "seed": 4035
+  },
+  {
+   "lesson": "12-ai-frameworks-and-libraries/02-model-hubs-and-servers",
+   "prompt": "A restaurant counter with several seats where each emptied seat is refilled immediately, a large box labeled only by icon of a hub of models behind it.",
+   "seed": 4036
+  },
+  {
+   "lesson": "13-vector-databases-and-storage/01-a-vector-index-from-scratch",
+   "prompt": "A starry map divided into a few neighborhoods, a flashlight searching only the nearest neighborhoods, a tiny pin at the nearest star.",
+   "seed": 4037
+  },
+  {
+   "lesson": "13-vector-databases-and-storage/02-filters-storage-and-choice",
+   "prompt": "A sieve filtering colored stars before a ruler measures the nearest five, a stack of tidy storage drawers underneath.",
+   "seed": 4038
+  },
+  {
+   "lesson": "14-ai-backend-and-api-development/01-a-model-behind-rest",
+   "prompt": "A helpful waiter handing back a menu card with a clear correction instead of a slammed door, traffic-light colored status tokens on the counter.",
+   "seed": 4039
+  },
+  {
+   "lesson": "14-ai-backend-and-api-development/02-streaming-tokens",
+   "prompt": "A faucet dripping a steady stream of small letter-free beads into a glass while a reader already sips, a stopwatch beside it.",
+   "seed": 4040
+  },
+  {
+   "lesson": "14-ai-backend-and-api-development/03-keys-and-queues",
+   "prompt": "A neat queue of parcels in a brick post office with a ledger book on disk, a key ring with labeled-by-color keys, a candle-lit safe.",
+   "seed": 4041
+  },
+  {
+   "lesson": "15-mlops-and-llmops/01-track-and-version",
+   "prompt": "A lab notebook with six colored runs as lines on a chart, one line shooting off the chart, a tape label on each experiment jar.",
+   "seed": 4042
+  },
+  {
+   "lesson": "15-mlops-and-llmops/02-watch-for-drift",
+   "prompt": "Two bell-curve hills of dots, one slowly sliding sideways away from the other, a lighthouse sweeping a beam over them.",
+   "seed": 4043
+  },
+  {
+   "lesson": "15-mlops-and-llmops/03-gate-every-release",
+   "prompt": "A railway gate arm lowered in front of a shiny new train, a checklist clipboard with slice-colored tiles, a signal light glowing amber.",
+   "seed": 4044
+  },
+  {
+   "lesson": "16-ai-infrastructure-and-deployment/01-containers-and-serving",
+   "prompt": "A shipping container opening to reveal a small robot server, a growing line of customers waiting outside a single serving window.",
+   "seed": 4045
+  },
+  {
+   "lesson": "16-ai-infrastructure-and-deployment/02-gpus-and-many-machines",
+   "prompt": "Sixteen small chips on a lattice connected by thick cables, the cables glowing busier than the chips, a stopwatch showing a modest speedup.",
+   "seed": 4046
+  },
+  {
+   "lesson": "16-ai-infrastructure-and-deployment/03-sizing-for-the-cloud",
+   "prompt": "A cloud shape holding a skyline of stacked server blocks that grows and shrinks following a daily wave of load, sun and moon on either side.",
+   "seed": 4047
+  },
+  {
+   "lesson": "17-ai-security-and-governance/01-prompt-injection-and-guardrails",
+   "prompt": "A friendly robot with a shield-shaped gate on its hands, a sneaky whispering paper note drifting toward its ear, the gate blocking the note.",
+   "seed": 4048
+  },
+  {
+   "lesson": "17-ai-security-and-governance/02-privacy-and-model-security",
+   "prompt": "A black marker redacting some rows of a document while hiding too much, a downloaded package box with a suspicious spark inside.",
+   "seed": 4049
+  },
+  {
+   "lesson": "17-ai-security-and-governance/03-red-teams-and-rules",
+   "prompt": "A red-hooded attacker figure silhouette testing a locked vault with a lockpick, a notebook counting attempts, a rulebook on the table.",
+   "seed": 4050
+  },
+  {
+   "lesson": "18-real-world-ai-projects/01-a-chatbot",
+   "prompt": "A friendly rounded phone-like chat window with several empty speech bubbles stacked, the oldest bubble at the top sliding out of the window and fading away.",
+   "seed": 4051
+  },
+  {
+   "lesson": "18-real-world-ai-projects/02-a-knowledge-assistant",
+   "prompt": "A stack of documents cut into slips of different sizes, a librarian bot holding a few slips, a too-small slip torn mid-sentence.",
+   "seed": 4052
+  },
+  {
+   "lesson": "18-real-world-ai-projects/03-a-coding-assistant",
+   "prompt": "A small robot at a workbench with a toolbox, two patches of identical size being compared, a stale old blueprint behind a flag.",
+   "seed": 4053
+  },
+  {
+   "lesson": "18-real-world-ai-projects/04-a-recommender",
+   "prompt": "A simple signpost pointing at the most popular shelf while a fancy machine with many dials scores slightly lower on a small podium.",
+   "seed": 4054
+  },
+  {
+   "lesson": "18-real-world-ai-projects/05-a-research-agent",
+   "prompt": "A scout robot on a path reading a page that whispers a secret address, a short stone gate wall protecting a hidden castle behind.",
+   "seed": 4055
+  }
+ ]
+}

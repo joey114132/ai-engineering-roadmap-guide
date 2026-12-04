@@ -4,6 +4,10 @@
 
 **Type:** Build   **Prerequisites:** A Model Behind REST   **Time:** ~15 minutes
 
+![Cover illustration for Streaming Tokens](../assets/cover.jpg)
+
+*AI-generated illustration (Z-Image Turbo)*
+
 ## In Plain Words
 
 A chef can hold a whole meal until it is ready, or send each dish out as it finishes. The meal takes the same time either way, but the diner served early starts eating sooner.

@@ -4,6 +4,10 @@
 
 **Type:** Build   **Prerequisites:** Python basics, probability   **Time:** ~15 minutes
 
+![Cover illustration for How a GPT Writes](../assets/cover.jpg)
+
+*AI-generated illustration (Z-Image Turbo)*
+
 ## In Plain Words
 
 A language model writes like drawing word cards from a bag. Likelier next words have more copies in the bag. You draw one, write it down, and draw again.

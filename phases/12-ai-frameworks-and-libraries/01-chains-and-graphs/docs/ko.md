@@ -4,6 +4,10 @@
 
 **유형:** 만들기   **선수 지식:** 11단계 agent loop   **시간:** 약 15분
 
+![체인과 그래프 (Chains and Graphs) 표지 그림](../assets/cover.jpg)
+
+*AI로 만든 그림 (Z-Image Turbo)*
+
 ## 쉽게 말하면
 
 chain은 급식 줄과 같아요. 쟁반은 언제나 같은 배식대를 같은 순서로 지나가요.

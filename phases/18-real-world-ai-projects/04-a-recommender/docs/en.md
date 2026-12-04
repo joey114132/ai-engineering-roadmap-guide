@@ -4,6 +4,10 @@
 
 **Type:** Build   **Prerequisites:** 18/02 A Knowledge Assistant   **Time:** ~15 minutes
 
+![Cover illustration for A Recommender](../assets/cover.jpg)
+
+*AI-generated illustration (Z-Image Turbo)*
+
 ## In Plain Words
 
 A recommender guesses what you will like next. Picture a shop assistant who looks at your picks and points at what similar shoppers chose. To test the assistant fairly, secretly hide one thing you liked and see if it shows up. The lazy rival is a sign saying "most popular items". If the assistant cannot beat the sign, send the assistant home.

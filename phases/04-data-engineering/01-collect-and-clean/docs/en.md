@@ -4,6 +4,10 @@
 
 **Type:** Build   **Prerequisites:** basic Python   **Time:** ~15 minutes
 
+![Cover illustration for Collect and Clean](../assets/cover.jpg)
+
+*AI-generated illustration (Z-Image Turbo)*
+
 ## In Plain Words
 
 Cleaning data is like tidying a class survey before you add up the answers. One student wrote "n/a" for age, another typed an age no person can have, and one form was handed in twice.

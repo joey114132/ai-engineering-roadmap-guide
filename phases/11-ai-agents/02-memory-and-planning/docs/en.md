@@ -4,6 +4,10 @@
 
 **Type:** Build   **Prerequisites:** The Agent Loop   **Time:** ~15 minutes
 
+![Cover illustration for Memory and Planning](../assets/cover.jpg)
+
+*AI-generated illustration (Z-Image Turbo)*
+
 ## In Plain Words
 
 An agent that forgets everything after each message is like a cook with no notebook. A notebook lets it look up what it learned yesterday, and a recipe tells it which step comes first.

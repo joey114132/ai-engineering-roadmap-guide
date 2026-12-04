@@ -4,6 +4,10 @@
 
 **유형:** 만들기   **선수 지식:** gradient descent와 GPU라는 개념   **시간:** 약 20분
 
+![GPU와 여러 기계 (GPUs and Many Machines) 표지 그림](../assets/cover.jpg)
+
+*AI로 만든 그림 (Z-Image Turbo)*
+
 ## 쉽게 말하면
 
 친구들과 산더미 같은 우편물을 분류한다고 해 봐요. 더미를 나눠 주고 각자 자기 몫을 센 다음 모두가 합계를 맞춰 보면 돼요.

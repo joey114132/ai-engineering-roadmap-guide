@@ -4,6 +4,10 @@
 
 **Type:** Build   **Prerequisites:** high-school algebra   **Time:** ~15 minutes
 
+![Cover illustration for Chance and Counting](../assets/cover.jpg)
+
+*AI-generated illustration (Z-Image Turbo)*
+
 ## In Plain Words
 
 A probability is a count of the cases you want divided by a count of all the cases. A spam filter catches nearly all spam, so a flagged email looks like surely spam.

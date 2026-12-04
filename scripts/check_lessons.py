@@ -98,6 +98,8 @@ def check_doc(d: Path, lang: str) -> list[str]:
         prelude, plain, _ = split_plain_words(t)
         if plain:
             lines = [line for line in prelude.splitlines() if line.strip()]
+            if len(lines) == 5 and re.match(r"^!\[[^\]]+\]\(\.\./assets/cover\.jpg\)$", lines[3]) and re.match(r"^\*[^*].*\*$", lines[4]):
+                lines = lines[:3]   # optional cover illustration with its italic caption, under the metadata
             if (len(lines) != 3 or not lines[0].startswith("# ") or not lines[1].startswith("> ")
                     or not re.match(r"^\*\*(?:Type|유형):\*\*", lines[2])):
                 errs.append(f"{lang}: plain words must directly follow title, idea and Type metadata")

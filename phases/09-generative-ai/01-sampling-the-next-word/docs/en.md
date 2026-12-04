@@ -4,6 +4,10 @@
 
 **Type:** Build   **Prerequisites:** probability, softmax   **Time:** ~15 minutes
 
+![Cover illustration for Sampling the Next Word](../assets/cover.jpg)
+
+*AI-generated illustration (Z-Image Turbo)*
+
 ## In Plain Words
 
 A model gives each next word a probability, and you decide how to pick. Always taking the top word is like ordering the same dish daily, and it soon loops.
