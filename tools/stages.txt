@@ -1,0 +1,18 @@
+01-mathematics-and-foundations.md | Mathematics & foundations | Linear algebra; Calculus; Probability & statistics; Optimization; Discrete mathematics
+02-programming-fundamentals.md | Programming fundamentals | Python; SQL; Data structures & algorithms; Object-oriented programming; Git & GitHub; Linux & command line
+03-python-for-ai.md | Python for AI | NumPy; Pandas; Matplotlib; Scikit-learn; Jupyter Notebook; Python APIs
+04-data-engineering.md | Data engineering | Data collection; Data cleaning; Data preprocessing; ETL & ELT pipelines; Data warehousing; Feature engineering
+05-machine-learning.md | Machine learning | Supervised learning; Unsupervised learning; Reinforcement learning; Regression & classification; Clustering; Model evaluation; Hyperparameter tuning
+06-deep-learning.md | Deep learning | Neural networks; CNNs; RNNs & LSTMs; Transformers; PyTorch; TensorFlow; GPU computing
+07-natural-language-processing.md | Natural language processing | Tokenization; Word embeddings; Attention mechanisms; Transformer architecture; Text classification; Named entity recognition; Semantic search
+08-large-language-models.md | Large language models | LLM fundamentals; GPT architecture; Open-source LLMs; Prompt engineering; Context windows; Tokenization; Fine-tuning; Model quantization
+09-generative-ai.md | Generative AI | Text generation; Image generation; Audio generation; Video generation; Diffusion models; Multimodal AI; Vision-language models
+10-rag-systems.md | RAG systems | Document processing; Embeddings; Vector databases; Chunking strategies; Retrieval strategies; Reranking; Hybrid search; RAG evaluation
+11-ai-agents.md | AI agents | Agent architecture; Tool calling; Function calling; Agent memory; Planning & reasoning; Multi-agent systems; MCP; Agent orchestration
+12-ai-frameworks-and-libraries.md | AI frameworks & libraries | LangChain; LangGraph; LlamaIndex; Hugging Face; Transformers; vLLM; Ollama
+13-vector-databases-and-storage.md | Vector databases & storage | Pinecone; Weaviate; Milvus; Chroma; Qdrant; PostgreSQL + pgvector
+14-ai-backend-and-api-development.md | AI backend & API development | FastAPI; Flask; REST APIs; WebSockets; Authentication; Background jobs; Streaming responses
+15-mlops-and-llmops.md | MLOps & LLMOps | Experiment tracking; Model versioning; MLflow; DVC; Model monitoring; CI/CD pipelines; Model evaluation; Observability
+16-ai-infrastructure-and-deployment.md | AI infrastructure & deployment | Docker; Kubernetes; Cloud computing; GPU infrastructure; Model serving; Distributed training; Ray; AWS / Azure / GCP
+17-ai-security-and-governance.md | AI security & governance | Prompt injection defense; Data privacy; Model security; AI red teaming; Guardrails; Responsible AI; AI governance
+18-real-world-ai-projects.md | Real-world AI projects | AI chatbot; RAG knowledge assistant; AI coding assistant; Recommendation engine; AI research agent
