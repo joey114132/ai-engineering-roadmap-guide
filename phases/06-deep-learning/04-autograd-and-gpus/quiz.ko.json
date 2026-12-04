@@ -1,0 +1,8 @@
+[
+ {"id": 1, "stage": "pre", "question": "모델이 계산하는 동안 autograd는 무엇을 기록합니까?", "options": ["모든 연산을 그래프로", "최종 답만", "학습 label"], "answer": 0, "explanation": "연산과 그 입력을 저장해 두어서 나중에 그래프를 거꾸로 따라갈 수 있습니다."},
+ {"id": 2, "stage": "check", "question": "이 레슨에서 뉴런의 출력은 0.537입니다. 되돌아오는 길에 쓰는 tanh 기울기는 얼마입니까?", "options": ["0.537", "1 - 0.537의 제곱으로 약 0.712", "1"], "answer": 1, "explanation": "tanh의 기울기는 1에서 출력의 제곱을 뺀 값으로 약 0.712입니다."},
+ {"id": 3, "stage": "check", "question": "x times x에서 값 x가 두 번 쓰입니다. x = 3일 때 gradient는 얼마입니까?", "options": ["3", "9", "6"], "answer": 2, "explanation": "두 경로가 더해져서 양쪽의 x를 합하므로 3 + 3 = 6입니다."},
+ {"id": 4, "stage": "check", "question": "64 by 64 행렬 곱에는 서로 독립인 내적이 몇 개 있습니까?", "options": ["64개", "4096개", "524288개"], "answer": 1, "explanation": "출력 칸마다 내적이 하나이므로 64 곱하기 64로 4096개입니다. 524288은 전체 연산 수입니다."},
+ {"id": 5, "stage": "post", "question": "GPU가 행렬 곱에 잘 맞는 이유는 무엇입니까?", "options": ["내적들이 서로 의존하지 않아서", "gradient를 저장해서", "언제나 CPU보다 메모리가 커서"], "answer": 0, "explanation": "어떤 내적도 다른 것을 기다리지 않으므로 수천 개의 줄이 한꺼번에 돌릴 수 있습니다."},
+ {"id": 6, "stage": "post", "question": "gradient를 0으로 되돌리지 않고 backward()를 두 번 부르면 어떻게 됩니까?", "options": ["gradient가 쌓여서 너무 커진다", "그래프가 삭제된다", "달라지는 것이 없다"], "answer": 0, "explanation": "각 노드가 grad에 더하므로 되돌리지 않으면 두 번째 패스가 값을 두 배로 만듭니다."}
+]

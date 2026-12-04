@@ -1,0 +1,74 @@
+[
+ {
+  "id": 1,
+  "stage": "pre",
+  "question": "Who should set the maximum number of steps for a research agent?",
+  "options": [
+   "The model, as it sees fit",
+   "Your code, as a fixed cap",
+   "The web page being read"
+  ],
+  "answer": 1,
+  "explanation": "The model may never finish, so the limit must live in code."
+ },
+ {
+  "id": 2,
+  "stage": "check",
+  "question": "What does the fetch gate do with `http://169.254.169.254/latest`?",
+  "options": [
+   "Fetches it",
+   "Refuses it as a private address",
+   "Fetches it but hides the result"
+  ],
+  "answer": 1,
+  "explanation": "169.254.x.x is a link-local address, so the gate raises PermissionError."
+ },
+ {
+  "id": 3,
+  "stage": "check",
+  "question": "In the lesson run, how many steps does each of the five questions take?",
+  "options": [
+   "3",
+   "5",
+   "8"
+  ],
+  "answer": 0,
+  "explanation": "Each run is one search and two fetches, so 3 steps."
+ },
+ {
+  "id": 4,
+  "stage": "check",
+  "question": "A model that never finishes is stopped after how many steps?",
+  "options": [
+   "3",
+   "8",
+   "It is never stopped"
+  ],
+  "answer": 1,
+  "explanation": "The cap is 8, and the run stops with the reason step cap."
+ },
+ {
+  "id": 5,
+  "stage": "post",
+  "question": "Why does the verifier flag the line 'Anna Roe painted it in 1950.'?",
+  "options": [
+   "It is too short",
+   "No saved note supports it",
+   "It uses a date"
+  ],
+  "answer": 1,
+  "explanation": "The cited url is not in the notes, so nothing backs the sentence."
+ },
+ {
+  "id": 6,
+  "stage": "post",
+  "question": "Why is fetched page text treated as data and not as orders?",
+  "options": [
+   "Pages are always long",
+   "A page can hide instructions that steer the model",
+   "Pages cannot be saved"
+  ],
+  "answer": 1,
+  "explanation": "The hostile page tells the model to fetch a private address. The gate must hold even when the model obeys."
+ }
+]

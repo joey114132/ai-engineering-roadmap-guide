@@ -1,0 +1,74 @@
+[
+ {
+  "id": 1,
+  "stage": "pre",
+  "question": "What makes a model an agent?",
+  "options": [
+   "It is larger than other models",
+   "It runs inside a loop that calls tools and reads their results",
+   "It never makes mistakes"
+  ],
+  "answer": 1,
+  "explanation": "An agent is a model plus a loop: the model picks an action, code runs it, and the result goes back to the model."
+ },
+ {
+  "id": 2,
+  "stage": "check",
+  "question": "The scripted model asks for Oslo, then Rome, then answers. How many steps does the run take?",
+  "options": [
+   "2",
+   "4",
+   "3"
+  ],
+  "answer": 2,
+  "explanation": "Two tool calls and one final answer are three model turns, so three steps."
+ },
+ {
+  "id": 3,
+  "stage": "check",
+  "question": "Which arguments of weather(city, celsius=False) are required?",
+  "options": [
+   "Only city, because celsius has a default",
+   "Both of them",
+   "Neither of them"
+  ],
+  "answer": 0,
+  "explanation": "A parameter with a default value is optional. Only city has none, so only city is required."
+ },
+ {
+  "id": 4,
+  "stage": "check",
+  "question": "The model calls add with a = \"2\". What should call() do?",
+  "options": [
+   "Run it and hope",
+   "Return error text the model can read",
+   "Crash the program"
+  ],
+  "answer": 1,
+  "explanation": "An error as text lets the model see its mistake and retry. A crash ends the whole run."
+ },
+ {
+  "id": 5,
+  "stage": "post",
+  "question": "The stuck model asks for Oslo forever and max_steps is 4. What does the loop return?",
+  "options": [
+   "The final answer after 6 steps",
+   "An error before step 1",
+   "\"stopped: step limit reached\" after 4 calls"
+  ],
+  "answer": 2,
+  "explanation": "The loop runs exactly four steps, never sees a final answer, and returns the stopped message."
+ },
+ {
+  "id": 6,
+  "stage": "post",
+  "question": "Why is a step limit set in code and not in the prompt?",
+  "options": [
+   "The model may ignore a request in the prompt, but code always stops the loop",
+   "Prompts cannot contain numbers",
+   "Code runs faster"
+  ],
+  "answer": 0,
+  "explanation": "A prompt is only a request to the model. The loop is code, so a limit there holds no matter what the model outputs."
+ }
+]

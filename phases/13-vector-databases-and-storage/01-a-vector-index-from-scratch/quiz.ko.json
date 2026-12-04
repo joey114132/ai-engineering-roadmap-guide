@@ -1,0 +1,74 @@
+[
+ {
+  "id": 1,
+  "stage": "pre",
+  "question": "질의를 저장된 모든 vector와 비교하는 것이 큰 규모에서 문제가 되는 이유는 무엇입니까?",
+  "options": [
+   "틀린 답을 내기 때문이다",
+   "vector가 하나 늘 때마다 일이 늘기 때문이다",
+   "GPU가 필요하기 때문이다"
+  ],
+  "answer": 1,
+  "explanation": "전수 검색은 정확하지만 모든 점을 확인하므로 데이터가 늘어난 만큼 비용이 늘어납니다."
+ },
+ {
+  "id": 2,
+  "stage": "check",
+  "question": "레슨에서 index는 어느 list를 열지 어떻게 정합니까?",
+  "options": [
+   "중심이 질의에 가장 가까운 list를 연다",
+   "list를 무작위로 연다",
+   "가장 큰 list를 연다"
+  ],
+  "answer": 0,
+  "explanation": "질의는 중심을 거리순으로 늘어놓고 가장 가까운 몇 개의 list를 엽니다."
+ },
+ {
+  "id": 3,
+  "stage": "check",
+  "question": "여기서 recall은 무엇을 재는 값입니까?",
+  "options": [
+   "검색이 얼마나 빠른지",
+   "검색이 찾아낸 진짜 nearest neighbour의 비율",
+   "list가 몇 개 있는지"
+  ],
+  "answer": 1,
+  "explanation": "recall은 검색 결과를 전수 검색의 정확한 top-k와 비교한 값입니다."
+ },
+ {
+  "id": 4,
+  "stage": "check",
+  "question": "probe 한 번일 때 index는 평균 56번 계산합니다. 평균 recall은 얼마이고 probe 두 번이면 얼마입니까?",
+  "options": [
+   "0.88 다음에 0.99",
+   "1.00 다음에 1.00",
+   "0.99 다음에 0.88"
+  ],
+  "answer": 0,
+  "explanation": "probe 한 번은 이웃의 0.88을 찾고 두 번째 probe가 경계의 사례 대부분을 잡아 0.99에 이릅니다."
+ },
+ {
+  "id": 5,
+  "stage": "post",
+  "question": "검색이 list 12개를 모두 probe합니다. 무슨 일이 생깁니까?",
+  "options": [
+   "전수 검색과 똑같은 답을 돌려준다",
+   "아무것도 돌려주지 않는다",
+   "무작위 답을 돌려준다"
+  ],
+  "answer": 0,
+  "explanation": "모든 점이 후보라서 top-k가 진짜 top-k입니다. 중심의 순위를 매기는 데 12번이 더 듭니다."
+ },
+ {
+  "id": 6,
+  "stage": "post",
+  "question": "새 상품군 때문에 probe 한 번의 recall이 떨어집니다. 가장 먼저 해 볼 값싼 해결은 무엇입니까?",
+  "options": [
+   "probe 수를 올리고 다시 재 본다",
+   "index를 지운다",
+   "곧바로 전수 검색으로 바꾼다"
+  ],
+  "answer": 0,
+  "explanation": "probe를 늘리면 알려진 일의 대가로 recall이 오르고 재 보면 그 대가가 받아들일 만한지 알 수 있습니다."
+ }
+]

@@ -1,0 +1,12 @@
+{
+  "en": {
+    "hook": "Cut a page every 75 characters and the sentence you need can land on two index cards. Neither card matches the question.",
+    "mission": "In `code/main.py` set `OVERLAP` to 30, run `python3 code/main.py`, and read how many sentences the fixed cut still splits.",
+    "clip": "One text is cut two ways. The fixed-size cuts split two sentences and the best chunk scores 0.48. Whole-sentence chunks split none and score 0.71. The numbers come from `main.py`."
+  },
+  "ko": {
+    "hook": "75자마다 페이지를 자르면 필요한 문장이 색인 카드 두 장에 나뉠 수 있고 어느 카드도 질문과 맞지 않아요.",
+    "mission": "`code/main.py`에서 `OVERLAP`을 30으로 바꾸고 `python3 code/main.py`를 실행해 고정 길이 자르기가 문장을 아직 몇 개 가르는지 읽어 보세요.",
+    "clip": "같은 글을 두 방식으로 자릅니다. 고정 길이는 문장 둘을 가르고 최고 chunk가 0.48입니다. 문장 단위는 하나도 가르지 않고 0.71입니다. 숫자는 `main.py`가 계산한 값입니다."
+  }
+}

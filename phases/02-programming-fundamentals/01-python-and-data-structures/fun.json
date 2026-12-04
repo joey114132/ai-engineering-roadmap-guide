@@ -1,0 +1,12 @@
+{
+  "en": {
+    "hook": "To find the most common words you do not need to sort everything. Keep only the best few and drop the weakest as stronger ones arrive.",
+    "mission": "In `code/main.py` change the `3` in `top_k(TEXT.split(), 3)` to `5`. Predict which two words join the list, then run `python3 code/main.py` and check.",
+    "clip": "Words of a short text arrive one at a time. A bar per word grows as it is counted, the newest word is orange, and a word that overtakes another moves up to its row. Only the top five rows are shown. The counts and the order come from `main.py`."
+  },
+  "ko": {
+    "hook": "가장 흔한 낱말을 찾으려고 전부를 정렬할 필요는 없어요. 가장 좋은 몇 개만 두고 더 센 것이 오면 가장 약한 것을 내보내면 돼요.",
+    "mission": "`code/main.py`에서 `top_k(TEXT.split(), 3)`의 `3`을 `5`로 바꾸세요. 목록에 어떤 낱말 둘이 들어올지 예측한 다음 `python3 code/main.py`를 실행해 확인하세요.",
+    "clip": "짧은 글의 낱말이 한 번에 하나씩 도착합니다. 낱말마다 막대가 있고 셀 때마다 자라며 가장 새로운 낱말은 주황색입니다. 다른 낱말을 앞지르면 그 줄로 올라갑니다. 위쪽 다섯 줄만 보입니다. 횟수와 순서는 `main.py`가 계산한 값입니다."
+  }
+}

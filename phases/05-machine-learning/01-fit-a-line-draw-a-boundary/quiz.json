@@ -1,0 +1,74 @@
+[
+ {
+  "id": 1,
+  "stage": "pre",
+  "question": "Predicting an exam score from study hours is which kind of task?",
+  "options": [
+   "Classification",
+   "Clustering",
+   "Regression"
+  ],
+  "answer": 2,
+  "explanation": "The answer is a number, so it is regression. Classification picks a category."
+ },
+ {
+  "id": 2,
+  "stage": "check",
+  "question": "The fitted line has error 0.14 and always-the-mean has 1.74. About how many times smaller is the line's error?",
+  "options": [
+   "2 times",
+   "12 times",
+   "120 times"
+  ],
+  "answer": 1,
+  "explanation": "1.74 divided by 0.14 is about 12, so the line cuts the error roughly twelve-fold."
+ },
+ {
+  "id": 3,
+  "stage": "check",
+  "question": "A point sits exactly on the decision boundary. What probability does the sigmoid give it?",
+  "options": [
+   "0.5",
+   "0",
+   "1"
+  ],
+  "answer": 0,
+  "explanation": "On the boundary the score is 0, and sigmoid of 0 is 0.5."
+ },
+ {
+  "id": 4,
+  "stage": "check",
+  "question": "You lower the threshold from 0.5 to 0.3. What happens to recall?",
+  "options": [
+   "It always drops",
+   "It stays the same",
+   "It never goes down"
+  ],
+  "answer": 2,
+  "explanation": "A lower threshold labels more rows as class 1, so recall can only stay or rise. Accuracy may fall."
+ },
+ {
+  "id": 5,
+  "stage": "post",
+  "question": "Two classes are equally common, so always guessing one class gets 0.50. A model scores 0.96. What does this show?",
+  "options": [
+   "The model is perfect",
+   "The model beats the baseline",
+   "The baseline is wrong"
+  ],
+  "answer": 1,
+  "explanation": "0.96 is well above the 0.50 baseline, so the model learned something. It is not perfect, since 4 in 100 are still wrong."
+ },
+ {
+  "id": 6,
+  "stage": "post",
+  "question": "With lr set too large, the gradient descent error grows each step. Why?",
+  "options": [
+   "The data got noisier",
+   "The baseline changed",
+   "Steps overshoot the bottom"
+  ],
+  "answer": 2,
+  "explanation": "Each nudge jumps past the lowest point and lands higher up the other side, so the error explodes."
+ }
+]

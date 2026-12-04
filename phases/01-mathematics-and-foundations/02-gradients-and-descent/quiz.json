@@ -1,0 +1,74 @@
+[
+ {
+  "id": 1,
+  "stage": "pre",
+  "question": "You are on a foggy hillside and feel the ground tilt. Which way should you step to go down?",
+  "options": [
+   "The way the ground tilts up",
+   "Against the uphill tilt",
+   "Straight ahead whatever the tilt"
+  ],
+  "answer": 1,
+  "explanation": "The gradient points uphill, so going down means stepping the opposite way."
+ },
+ {
+  "id": 2,
+  "stage": "check",
+  "question": "In descent, what does the learning rate set?",
+  "options": [
+   "How far you step per unit of slope",
+   "How many settings the model has",
+   "Which way is uphill"
+  ],
+  "answer": 0,
+  "explanation": "A step is the slope times lr, taken against the slope. A larger lr means a longer stride."
+ },
+ {
+  "id": 3,
+  "stage": "check",
+  "question": "The lesson's loss bends with curvature 2 along x and 8 along y. What is the largest safe learning rate?",
+  "options": [
+   "0.1",
+   "0.25",
+   "1.0"
+  ],
+  "answer": 1,
+  "explanation": "The step factor 1 - lr * 8 must stay between -1 and 1, so lr must be below 2 / 8 = 0.25."
+ },
+ {
+  "id": 4,
+  "stage": "check",
+  "question": "At lr 0.1, by what factor does the distance from the floor along y change each step?",
+  "options": [
+   "0.2",
+   "0.8",
+   "-1.4"
+  ],
+  "answer": 0,
+  "explanation": "The factor is 1 - 0.1 * 8 = 0.2, so the y distance shrinks to a fifth of itself each step."
+ },
+ {
+  "id": 5,
+  "stage": "post",
+  "question": "At lr 0.3 the y factor is -1.4. What happens to the loss?",
+  "options": [
+   "It shrinks slowly",
+   "It stays the same",
+   "Each step overshoots farther, so the loss grows"
+  ],
+  "answer": 2,
+  "explanation": "A factor of -1.4 flips the side and stretches the distance by 1.4, so every jump lands higher than the last."
+ },
+ {
+  "id": 6,
+  "stage": "post",
+  "question": "Your training loss rises step after step. What is the first thing to try?",
+  "options": [
+   "Raise the learning rate",
+   "Lower the learning rate",
+   "Add more settings"
+  ],
+  "answer": 1,
+  "explanation": "A loss that grows means each step overshoots. A smaller lr brings the step back under the limit."
+ }
+]

@@ -1,0 +1,74 @@
+[
+ {
+  "id": 1,
+  "stage": "pre",
+  "question": "코딩 도우미에서 모델이 아니라 앱이 정해야 하는 것은 무엇인가요?",
+  "options": [
+   "어떤 파일에 쓸 수 있고 어떤 명령이 도는지",
+   "패치의 문구",
+   "버그의 이름"
+  ],
+  "answer": 0,
+  "explanation": "모델은 글을 제안할 뿐입니다. 만질 수 있는 파일과 실행되는 명령은 앱이 제한합니다."
+ },
+ {
+  "id": 2,
+  "stage": "check",
+  "question": "`Sandbox.path`는 `../evil.txt`를 어떻게 처리하나요?",
+  "options": [
+   "폴더 옆에 쓴다",
+   "PermissionError를 낸다",
+   "쓰기를 조용히 버린다"
+  ],
+  "answer": 1,
+  "explanation": "풀어낸 경로가 과제 폴더 밖이므로 호출을 소리 내어 거절합니다."
+ },
+ {
+  "id": 3,
+  "stage": "check",
+  "question": "레슨에서 과제 여섯 개 중 첫 시도에 통과하는 것은 몇 개인가요?",
+  "options": [
+   "3개",
+   "5개",
+   "6개"
+  ],
+  "answer": 0,
+  "explanation": "add와 first_word와 vowels가 먼저 통과하므로 pass@1은 6개 중 3개입니다."
+ },
+ {
+  "id": 4,
+  "stage": "check",
+  "question": "과제 여섯 개 중 세 번 안에 통과하는 것은 몇 개인가요?",
+  "options": [
+   "3개",
+   "5개",
+   "6개"
+  ],
+  "answer": 1,
+  "explanation": "is_even은 2번째에 clamp는 3번째에 통과하므로 pass@3은 6개 중 5개입니다. median은 끝내 통과하지 못합니다."
+ },
+ {
+  "id": 5,
+  "stage": "post",
+  "question": "`run_tests`가 Python에 `-B`를 주는 이유는 무엇인가요?",
+  "options": [
+   "pytest를 더 빠르게 하려고",
+   "패치한 뒤 캐시된 .pyc가 옛 코드를 돌리지 못하게 하려고",
+   "출력을 숨기려고"
+  ],
+  "answer": 1,
+  "explanation": "크기가 같은 패치를 1초 안에 쓰면 낡은 .pyc가 재사용되어 옛 버그가 남은 것처럼 보일 수 있습니다."
+ },
+ {
+  "id": 6,
+  "stage": "post",
+  "question": "루프에 timeout과 시도 횟수 상한을 두는 이유는 무엇인가요?",
+  "options": [
+   "멈춰 버리는 패치나 끝없는 재시도가 영원히 돌지 못하게 하려고",
+   "테스트를 색깔로 보려고",
+   "pytest가 요구해서"
+  ],
+  "answer": 0,
+  "explanation": "패치가 멈출 수도 있고 모델이 계속 실패할 수도 있으므로 제한이 어느 쪽이든 실행을 끝냅니다."
+ }
+]

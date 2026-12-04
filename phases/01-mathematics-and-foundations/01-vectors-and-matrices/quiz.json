@@ -1,0 +1,74 @@
+[
+ {
+  "id": 1,
+  "stage": "pre",
+  "question": "You multiply a matrix by a vector. What comes out?",
+  "options": [
+   "A single number",
+   "Another vector",
+   "A bigger matrix"
+  ],
+  "answer": 1,
+  "explanation": "Each output number is one row of the matrix dotted with the vector, so you get a new vector with one number per row."
+ },
+ {
+  "id": 2,
+  "stage": "check",
+  "question": "A matrix has 3 rows and 2 columns. Which vector can it act on, and what comes out?",
+  "options": [
+   "A vector of length 3, giving a vector of length 2",
+   "A vector of length 2, giving a vector of length 3",
+   "A vector of any length, giving a vector of length 3"
+  ],
+  "answer": 1,
+  "explanation": "Each row is dotted with the vector, so the vector needs one number per column, which is 2. The result has one number per row, which is 3."
+ },
+ {
+  "id": 3,
+  "stage": "check",
+  "question": "What is an eigenvector of a matrix?",
+  "options": [
+   "A vector the matrix sends to zero",
+   "A vector the matrix turns by the largest angle",
+   "An arrow the matrix only stretches, so it stays on its own line"
+  ],
+  "answer": 2,
+  "explanation": "An eigenvector comes out on the same line it started on. The matrix changes only its length, by the eigenvalue."
+ },
+ {
+  "id": 4,
+  "stage": "check",
+  "question": "The lesson's matrix stretches the arrow (1, 1) by its eigenvalue 2. Where does the tip land?",
+  "options": [
+   "(2, 2)",
+   "(1.5, 0.5)",
+   "(1, 1)"
+  ],
+  "answer": 0,
+  "explanation": "Av = 2v for v = (1, 1), so the tip moves to (2, 2), twice as far along the same line."
+ },
+ {
+  "id": 5,
+  "stage": "post",
+  "question": "You apply the lesson's matrix to an arrow again and again. Where do the arrows end up leaning?",
+  "options": [
+   "Toward (1, -1)",
+   "Toward (1, 1)",
+   "They stay where they started"
+  ],
+  "answer": 1,
+  "explanation": "Each pass doubles the part along (1, 1) and leaves the part along (1, -1) unchanged, so the arrow leans ever closer to (1, 1)."
+ },
+ {
+  "id": 6,
+  "stage": "post",
+  "question": "Layer one uses matrix B and layer two uses matrix A. Which single matrix does both steps?",
+  "options": [
+   "B times A",
+   "A times B",
+   "A plus B"
+  ],
+  "answer": 1,
+  "explanation": "The vector meets B first, so A multiplies the result of B. That is A times B, and the order matters because AB differs from BA."
+ }
+]

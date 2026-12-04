@@ -1,0 +1,20 @@
+[
+ {"id": 1, "stage": "pre", "question": "A column holds ages, but one cell says \"n/a\". What should cleaning do with that cell?",
+  "options": ["Turn it into 0", "Mark it missing", "Delete the whole column"], "answer": 1,
+  "explanation": "A 0 would be read as a real age and pull averages down. A missing mark says honestly that the answer is unknown."},
+ {"id": 2, "stage": "check", "question": "Before fetching a page, what does a polite collector check?",
+  "options": ["The site's robots.txt rules", "The page's colour scheme", "How many rows it already has"], "answer": 0,
+  "explanation": "robots.txt says which paths automated visitors may fetch. A path it disallows is not fetched."},
+ {"id": 3, "stage": "check", "question": "The raw table has 6 rows and one exact repeat. How many rows remain after dropping duplicates?",
+  "options": ["6", "5", "4"], "answer": 1,
+  "explanation": "The repeated row is removed and its first copy stays, so 6 minus 1 leaves 5 rows."},
+ {"id": 4, "stage": "check", "question": "Ages \"n/a\", \"410\" and \"-1\" are all cleaned. How many missing ages does the table show?",
+  "options": ["0", "1", "3"], "answer": 2,
+  "explanation": "After the repeat is dropped, one cell is text and two are impossible numbers. All three become missing, so the count goes from 0 to 3."},
+ {"id": 5, "stage": "post", "question": "Why did missing ages rise from 0 to 3 while cleaning?",
+  "options": ["Cleaning broke the data", "The problems were hiding as text and numbers", "Rows were deleted"], "answer": 1,
+  "explanation": "\"n/a\" was just text and 410 was just a number, so nothing counted them as missing until the rules ran."},
+ {"id": 6, "stage": "post", "question": "You run clean() on an already clean table. What should you get?",
+  "options": ["The same table", "An empty table", "A table with more missing values"], "answer": 0,
+  "explanation": "Cleaning is idempotent, so a second run changes nothing. That makes a pipeline safe to rerun."}
+]

@@ -1,0 +1,74 @@
+[
+ {
+  "id": 1,
+  "stage": "pre",
+  "question": "Why does an agent need long-term memory?",
+  "options": [
+   "The model window cannot hold every old message",
+   "To make the model larger",
+   "To avoid calling tools"
+  ],
+  "answer": 0,
+  "explanation": "Only recent messages fit in the window, so older facts must be saved outside and searched when needed."
+ },
+ {
+  "id": 2,
+  "stage": "check",
+  "question": "A fact shares 3 of the question's 4 words and is 4 time units old. What is its score?",
+  "options": [
+   "0.75",
+   "1.05",
+   "0.9"
+  ],
+  "answer": 2,
+  "explanation": "Relevance is 3 / 4 = 0.75. The bonus is 0.3 × 0.5^(4 / 4) = 0.15. The sum is 0.9."
+ },
+ {
+  "id": 3,
+  "stage": "check",
+  "question": "A new fact shares no word with the question. What does recall do with it?",
+  "options": [
+   "Raises an error",
+   "Ranks it first because it is newest",
+   "Gives it no score, so it is not recalled"
+  ],
+  "answer": 2,
+  "explanation": "The score is zero without overlap. Recency only adds a small bonus on top of relevance."
+ },
+ {
+  "id": 4,
+  "stage": "check",
+  "question": "window(messages, 6) is called on messages of 3, 2 and 4 words. Which are kept?",
+  "options": [
+   "The last two",
+   "All three",
+   "The first two"
+  ],
+  "answer": 0,
+  "explanation": "It keeps the newest first: 4 words fit, then 2 more make 6. Adding the 3-word message would pass the budget."
+ },
+ {
+  "id": 5,
+  "stage": "post",
+  "question": "In the plan, train fails every time. What happens to report and stats?",
+  "options": [
+   "Both run anyway",
+   "Report is skipped and stats still runs",
+   "Both are skipped"
+  ],
+  "answer": 1,
+  "explanation": "Report needs train, which never succeeded, so it is skipped. Stats needs only load, so it runs."
+ },
+ {
+  "id": 6,
+  "stage": "post",
+  "question": "train fails once with one retry allowed. How many times does train run?",
+  "options": [
+   "Once",
+   "Twice",
+   "Three times"
+  ],
+  "answer": 1,
+  "explanation": "The first attempt fails and the retry succeeds, so train runs twice and the trace has six rows in all."
+ }
+]

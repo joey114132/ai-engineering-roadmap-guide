@@ -1,0 +1,8 @@
+[
+ {"id": 1, "stage": "pre", "question": "tokenizer가 글을 낱말 전체가 아니라 조각으로 나누는 이유는 무엇입니까?", "options": ["새 낱말도 아는 조각으로 만들 수 있어서", "조각이 언제나 더 길어서", "모델이 띄어쓰기를 읽지 못해서"], "answer": 0, "explanation": "학습에 한 번도 나오지 않은 낱말도 모델이 이미 아는 조각으로 덮을 수 있습니다."},
+ {"id": 2, "stage": "check", "question": "BPE의 한 단계는 무엇을 합니까?", "options": ["가장 드문 글자를 지운다", "가장 흔한 이웃 쌍을 token 하나로 이어 붙인다", "낱말을 가나다순으로 정렬한다"], "answer": 1, "explanation": "BPE는 이웃 쌍을 세어 가장 자주 나오는 것을 합치고 이를 되풀이합니다."},
+ {"id": 3, "stage": "check", "question": "이 레슨에서 7번 병합하면 글자 150개짜리 말뭉치에 token이 몇 개 필요합니까?", "options": ["150개", "48개", "7개"], "answer": 1, "explanation": "병합이 글을 150 token에서 48 token으로 줄입니다."},
+ {"id": 4, "stage": "check", "question": "이 레슨의 병합 순서로 처음 보는 낱말 'walker'는 어떻게 나뉩니까?", "options": ["walk | e | r", "walker 하나", "w | a | l | k | e | r"], "answer": 0, "explanation": "어간 walk는 합쳐졌지만 er은 합쳐지지 않아서 e와 r이 따로 남고 잃는 글자는 없습니다."},
+ {"id": 5, "stage": "post", "question": "cat과 dog가 embedding 지도에서 가까운 이유는 무엇입니까?", "options": ["철자가 비슷해서", "같은 낱말들 가까이에서 나와서", "길이가 같아서"], "answer": 1, "explanation": "vector는 어떤 낱말이 가까이 나오는지로 만들어지므로 비슷하게 쓰이는 낱말은 비슷한 vector를 얻습니다."},
+ {"id": 6, "stage": "post", "question": "두 vector가 같은 방향을 가리킵니다. cosine similarity는 얼마입니까?", "options": ["0", "1", "-1"], "answer": 1, "explanation": "cosine은 같은 방향이면 1이고 수직이면 0이며 반대 방향이면 -1입니다."}
+]

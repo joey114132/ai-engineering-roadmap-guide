@@ -1,0 +1,74 @@
+[
+ {
+  "id": 1,
+  "stage": "pre",
+  "question": "Why is it risky to store full chat logs with phone numbers in them?",
+  "options": [
+   "It makes the model slower",
+   "It creates a breach risk for personal data",
+   "It breaks the database"
+  ],
+  "answer": 1,
+  "explanation": "Logs with personal data become something to leak, so hide or avoid storing it."
+ },
+ {
+  "id": 2,
+  "stage": "check",
+  "question": "In the lesson, how many of the 6 real personal items does the pattern redactor hide?",
+  "options": [
+   "6",
+   "4",
+   "2"
+  ],
+  "answer": 1,
+  "explanation": "It hides 2 emails and 2 phone numbers, so 4. It misses a name and a street address."
+ },
+ {
+  "id": 3,
+  "stage": "check",
+  "question": "Why does `2026-01-02` get hidden as a phone number?",
+  "options": [
+   "The phone pattern accepts digits, spaces and dashes of that length",
+   "Dates are always personal data",
+   "The email pattern matches it"
+  ],
+  "answer": 0,
+  "explanation": "The phone pattern takes a digit, at least seven digits, spaces or dashes, then a digit, so a date fits."
+ },
+ {
+  "id": 4,
+  "stage": "check",
+  "question": "Which kind of personal data can the lesson's patterns not catch?",
+  "options": [
+   "Email addresses",
+   "Names and street addresses",
+   "Phone numbers"
+  ],
+  "answer": 1,
+  "explanation": "A name or address has no fixed shape, so patterns miss it. A tool that reads meaning is needed."
+ },
+ {
+  "id": 5,
+  "stage": "post",
+  "question": "What does `pickle.loads` do with the lesson's blob?",
+  "options": [
+   "Raises an error",
+   "Loads plain numbers",
+   "Runs code named in the file, printing a message"
+  ],
+  "answer": 2,
+  "explanation": "The blob names `print` as the callable to run on load, so loading it prints the message."
+ },
+ {
+  "id": 6,
+  "stage": "post",
+  "question": "Why does `safe_loads` load a dict of numbers but refuse the blob?",
+  "options": [
+   "Numbers name no global, while the blob names print",
+   "It only accepts dicts",
+   "It skips every file under 100 bytes"
+  ],
+  "answer": 0,
+  "explanation": "It raises on any global the file names. Plain data names none."
+ }
+]

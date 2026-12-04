@@ -1,0 +1,20 @@
+[
+ {"id": 1, "stage": "pre", "question": "You must find one word among 1000 words stored in a plain list. In the worst case, how many items do you check?",
+  "options": ["1", "About 10", "All 1000"], "answer": 2,
+  "explanation": "A list is checked item by item, so the last word needs 1000 comparisons."},
+ {"id": 2, "stage": "check", "question": "Which structure finds a key in about one step however much it holds?",
+  "options": ["A list", "A dict", "A sorted heap"], "answer": 1,
+  "explanation": "A dict sends the key straight to its slot, so its lookup does not grow with the data."},
+ {"id": 3, "stage": "check", "question": "In a min-heap, which item is always in the first slot?",
+  "options": ["The smallest", "The largest", "The newest"], "answer": 0,
+  "explanation": "A heap swaps smaller items above their parents, so the smallest ends up first, ready to be removed."},
+ {"id": 4, "stage": "check", "question": "In the lesson's text, model and text both appear 3 times. Which comes first in the top 3?",
+  "options": ["text, because it came later", "model, because ties go to the earlier alphabet word", "Whichever is first in the dict"], "answer": 1,
+  "explanation": "The ranking breaks ties alphabetically, so model comes before text."},
+ {"id": 5, "stage": "post", "question": "top_k keeps a heap of only k entries. What does the item on top of that heap represent?",
+  "options": ["The best word so far", "The weakest of the current best k, next to be pushed out", "The most recent word"], "answer": 1,
+  "explanation": "The smallest entry is on top, and it is the one removed when a stronger word arrives and the heap exceeds k."},
+ {"id": 6, "stage": "post", "question": "Why use a dataclass for Entry?",
+  "options": ["It makes lookups faster", "It bundles named fields and writes the repeated code for you", "It sorts the heap"], "answer": 1,
+  "explanation": "A dataclass declares the fields once and generates the setup, comparison and display code."}
+]

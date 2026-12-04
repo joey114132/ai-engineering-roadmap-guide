@@ -1,0 +1,74 @@
+[
+ {
+  "id": 1,
+  "stage": "pre",
+  "question": "A search for \"automobile\" also returns pages about \"cars\". Which kind of search is that?",
+  "options": [
+   "Exact keyword search",
+   "Meaning search",
+   "Random search"
+  ],
+  "answer": 1,
+  "explanation": "A meaning search compares ideas, so synonyms land close together. A keyword search needs the same word."
+ },
+ {
+  "id": 2,
+  "stage": "check",
+  "question": "For the question \"what does E1234 mean\", which search puts the right document first?",
+  "options": [
+   "Meaning search",
+   "Neither one",
+   "Keyword search"
+  ],
+  "answer": 2,
+  "explanation": "The keyword list matches the rare code and puts doc 0 first. The meaning list cannot read the code and puts doc 3 first."
+ },
+ {
+  "id": 3,
+  "stage": "check",
+  "question": "Doc 3 is first and doc 0 is second in one list, and the order flips in the other. What do they earn from rank fusion with 60?",
+  "options": [
+   "The same, 1/61 + 1/62, a tie",
+   "Doc 3 earns twice as much",
+   "Doc 0 earns nothing"
+  ],
+  "answer": 0,
+  "explanation": "Each earns 1/61 from the list where it is first and 1/62 from the list where it is second, so fusion cannot tell them apart."
+ },
+ {
+  "id": 4,
+  "stage": "check",
+  "question": "Why do we rerank only the top few results?",
+  "options": [
+   "Because a reranker cannot read the question",
+   "Because it reads each question and passage pair together, which costs more per passage",
+   "Because search is always more accurate"
+  ],
+  "answer": 1,
+  "explanation": "Reading the pair together is accurate but slow, so it is spent only on the few finalists."
+ },
+ {
+  "id": 5,
+  "stage": "post",
+  "question": "After reranking, which document is first, and why?",
+  "options": [
+   "Doc 3, because it is shorter",
+   "Doc 6, because it mentions error codes",
+   "Doc 0, because it covers both question words"
+  ],
+  "answer": 2,
+  "explanation": "Doc 0 covers the code and \"mean\" for a coverage of 1.0. Doc 3 covers only \"mean\", 0.5."
+ },
+ {
+  "id": 6,
+  "stage": "post",
+  "question": "Your meaning-only retriever fails on part numbers. What do you add?",
+  "options": [
+   "A keyword list such as BM25, merged by rank fusion",
+   "A longer prompt",
+   "A bigger chunk size"
+  ],
+  "answer": 0,
+  "explanation": "Keyword search matches rare exact strings, and fusion keeps meaning search's strengths too."
+ }
+]

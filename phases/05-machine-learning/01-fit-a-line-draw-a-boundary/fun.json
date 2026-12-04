@@ -1,0 +1,12 @@
+{
+  "en": {
+    "hook": "A model that scores 96% sounds great until you learn that guessing scores 50%. Always ask what the dumb baseline gets.",
+    "mission": "In `code/main.py` change the blob centres so the two groups overlap, then run `python3 code/main.py`. Predict whether accuracy stays near 0.96.",
+    "clip": "Two panels run in sync. On top a line swings from flat to the slope of the points while its error falls. Below, a boundary rotates between orange and blue clouds as accuracy climbs. Numbers come from `main.py`."
+  },
+  "ko": {
+    "hook": "96점짜리 모델은 대단해 보이지만 찍기도 50점이라면 이야기가 달라져요. 단순한 baseline이 몇 점인지부터 물어보세요.",
+    "mission": "`code/main.py`에서 점 구름의 중심을 옮겨 두 집단이 겹치게 한 다음 `python3 code/main.py`를 실행하세요. 정확도가 0.96 근처에 머물지 먼저 예측하세요.",
+    "clip": "패널 두 개가 함께 움직입니다. 위쪽에서는 평평하던 직선이 점들의 기울기로 돌아가며 오차가 줄어듭니다. 아래쪽에서는 경계가 주황색과 파란색 구름 사이에서 회전하며 정확도가 오릅니다. 숫자는 `main.py`가 계산한 값입니다."
+  }
+}

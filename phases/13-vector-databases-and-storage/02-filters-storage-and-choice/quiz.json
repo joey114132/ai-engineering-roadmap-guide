@@ -1,0 +1,74 @@
+[
+ {
+  "id": 1,
+  "stage": "pre",
+  "question": "You search first for the 5 nearest, then remove results that fail a filter. What can go wrong?",
+  "options": [
+   "Fewer than 5 results may be left",
+   "The search gets slower",
+   "The vectors change"
+  ],
+  "answer": 0,
+  "explanation": "Some of the 5 nearest may fail the filter, and nothing replaces them."
+ },
+ {
+  "id": 2,
+  "stage": "check",
+  "question": "A filter keeps 25% of points at random. About how many of 5 nearest survive a post-filter?",
+  "options": [
+   "5",
+   "About 1.25",
+   "0"
+  ],
+  "answer": 1,
+  "explanation": "Each of the 5 passes with probability 0.25, so the mean is 5 x 0.25 = 1.25. The lesson measured 1.32."
+ },
+ {
+  "id": 3,
+  "stage": "check",
+  "question": "Why does a pre-filter keep returning 5 results?",
+  "options": [
+   "It searches only among points that already passed",
+   "It asks for more results",
+   "It ignores the filter"
+  ],
+  "answer": 0,
+  "explanation": "Every candidate passes, so the 5 nearest of them are 5 valid results as long as 5 pass."
+ },
+ {
+  "id": 4,
+  "stage": "check",
+  "question": "How much memory do 1,000,000 vectors of 768 numbers take as float32?",
+  "options": [
+   "768,000,000 bytes",
+   "3,072,000,000 bytes",
+   "1,000,000 bytes"
+  ],
+  "answer": 1,
+  "explanation": "1,000,000 x 768 x 4 bytes is 3,072,000,000 bytes."
+ },
+ {
+  "id": 5,
+  "stage": "post",
+  "question": "What does int8 quantization trade for its 4x smaller memory?",
+  "options": [
+   "Small rounding errors, so recall can dip a little",
+   "The ability to filter",
+   "Nothing at all"
+  ],
+  "answer": 0,
+  "explanation": "Each number is rounded to a whole step. On the lesson data recall fell to 0.975."
+ },
+ {
+  "id": 6,
+  "stage": "post",
+  "question": "Your rows already live in PostgreSQL and the data is modest. Which placement fits first?",
+  "options": [
+   "Add a vector column with pgvector",
+   "Move everything to a new managed service",
+   "Store vectors in a spreadsheet"
+  ],
+  "answer": 0,
+  "explanation": "Keeping vectors beside the rows lets ordinary SQL filters and joins work without a second system."
+ }
+]

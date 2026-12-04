@@ -1,0 +1,74 @@
+[
+ {
+  "id": 1,
+  "stage": "pre",
+  "question": "A model takes several seconds to finish an answer. What does streaming change for the reader?",
+  "options": [
+   "The first text appears much sooner",
+   "The model gets faster",
+   "The answer gets shorter"
+  ],
+  "answer": 0,
+  "explanation": "The total work is the same, but each token is shown as it is made, so reading starts early."
+ },
+ {
+  "id": 2,
+  "stage": "check",
+  "question": "In the lesson, with 0.3 s before the first token and 0.05 s per token, when does a streamed 20-token answer first show text?",
+  "options": [
+   "At 0.35 s",
+   "At 1.30 s",
+   "At 0.05 s"
+  ],
+  "answer": 0,
+  "explanation": "0.3 + 0.05 = 0.35 s. The whole answer needs 0.3 + 20 x 0.05 = 1.30 s."
+ },
+ {
+  "id": 3,
+  "stage": "check",
+  "question": "What marks the end of one Server-Sent Event in the lesson's format?",
+  "options": [
+   "A blank line",
+   "A comma",
+   "A closed connection"
+  ],
+  "answer": 0,
+  "explanation": "Each event is one or more data lines followed by a blank line."
+ },
+ {
+  "id": 4,
+  "stage": "check",
+  "question": "The network delivers a stream cut in the middle of an event. What does the lesson's parser do?",
+  "options": [
+   "Keeps the bytes in a buffer until the blank line arrives",
+   "Drops the partial event",
+   "Emits a half token"
+  ],
+  "answer": 0,
+  "explanation": "An event is complete only at its blank line, so a cut only delays the token. The test splits at every position."
+ },
+ {
+  "id": 5,
+  "stage": "post",
+  "question": "A client must send messages to the server while the answer is still streaming. Which transport fits?",
+  "options": [
+   "WebSocket",
+   "Server-Sent Events",
+   "Neither works"
+  ],
+  "answer": 0,
+  "explanation": "Server-Sent Events flow one way. A WebSocket stays open for messages in both directions."
+ },
+ {
+  "id": 6,
+  "stage": "post",
+  "question": "Answers grow from 20 to 100 tokens. What happens to the first-token wait when streaming?",
+  "options": [
+   "It stays at 0.35 s",
+   "It grows to 5.30 s",
+   "It falls to 0"
+  ],
+  "answer": 0,
+  "explanation": "The first token still needs only the start delay plus one token. Waiting for the whole answer would take 5.30 s."
+ }
+]

@@ -1,0 +1,74 @@
+[
+ {
+  "id": 1,
+  "stage": "pre",
+  "question": "What does ELT do first, before reshaping the data?",
+  "options": [
+   "Loads the raw data as it is",
+   "Deletes the bad rows",
+   "Builds the warehouse"
+  ],
+  "answer": 0,
+  "explanation": "ELT loads first and transforms inside the database. The raw copy stays, so a fixed rule can be rerun without fetching again."
+ },
+ {
+  "id": 2,
+  "stage": "check",
+  "question": "Six raw rows arrive and one amount says \"x\". How many rows does the SQL accept?",
+  "options": [
+   "6",
+   "5",
+   "4"
+  ],
+  "answer": 1,
+  "explanation": "The rule keeps amounts that cast to a number above zero. \"x\" casts to zero, so one row is rejected and 5 are accepted."
+ },
+ {
+  "id": 3,
+  "stage": "check",
+  "question": "The 5 accepted rows are grouped by user and day. How many daily rows come out?",
+  "options": [
+   "5",
+   "4",
+   "3"
+  ],
+  "answer": 1,
+  "explanation": "Two ana rows on day one merge into one row (10.5 + 4.5), so five rows become 4 daily rows."
+ },
+ {
+  "id": 4,
+  "stage": "check",
+  "question": "What does ana's total come to across both days?",
+  "options": [
+   "15",
+   "19.5",
+   "4.5"
+  ],
+  "answer": 1,
+  "explanation": "Day one is 10.5 + 4.5 = 15 and day two is 4.5. Together that is 19.5."
+ },
+ {
+  "id": 5,
+  "stage": "post",
+  "question": "You run the same batch through the pipeline twice. What should the raw table hold?",
+  "options": [
+   "12 rows",
+   "6 rows",
+   "5 rows"
+  ],
+  "answer": 1,
+  "explanation": "Reloading a batch deletes its old rows before inserting, so the pipeline is idempotent and the table keeps 6 rows."
+ },
+ {
+  "id": 6,
+  "stage": "post",
+  "question": "In the warehouse, which table holds the user names?",
+  "options": [
+   "fact_spend",
+   "dim_user",
+   "raw_events"
+  ],
+  "answer": 1,
+  "explanation": "The dimension table holds names. The fact table holds totals and points to it with a user id."
+ }
+]

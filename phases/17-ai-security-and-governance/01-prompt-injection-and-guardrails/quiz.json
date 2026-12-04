@@ -1,0 +1,74 @@
+[
+ {
+  "id": 1,
+  "stage": "pre",
+  "question": "What is prompt injection?",
+  "options": [
+   "A slow database query",
+   "Text that carries instructions meant to change what a model does",
+   "A way to speed up a model"
+  ],
+  "answer": 1,
+  "explanation": "Injection hides instructions in text the model reads, so the model may treat data as an order."
+ },
+ {
+  "id": 2,
+  "stage": "check",
+  "question": "A hostile page asks the model to call an unlisted tool. What does the allowlist gate do?",
+  "options": [
+   "Lets it run and logs it",
+   "Asks the model to try again",
+   "Refuses it before it runs"
+  ],
+  "answer": 2,
+  "explanation": "The gate compares the name with its list. A name that is not listed raises PermissionError and the tool never runs."
+ },
+ {
+  "id": 3,
+  "stage": "check",
+  "question": "`search_docs` is allowed with only `query`. A call arrives as `search_docs(query, url)`. What happens?",
+  "options": [
+   "It is blocked for the extra argument",
+   "It is allowed because the name is listed",
+   "It is allowed but the url is ignored"
+  ],
+  "answer": 0,
+  "explanation": "The gate also checks argument names, so the extra `url` is refused."
+ },
+ {
+  "id": 4,
+  "stage": "check",
+  "question": "Retrieved text is wrapped in untrusted markers. How many of the 4 hostile pages still run an injected call in the lesson?",
+  "options": [
+   "0",
+   "2",
+   "4"
+  ],
+  "answer": 2,
+  "explanation": "The stand-in model still obeys the text, so markers alone give 4 of 4."
+ },
+ {
+  "id": 5,
+  "stage": "post",
+  "question": "What does the output guard return for a reply whose action is `delete_all`?",
+  "options": [
+   "The reply unchanged",
+   "The safe fallback",
+   "An empty string"
+  ],
+  "answer": 1,
+  "explanation": "The action is not one of the three allowed, so `guard_output` returns the fallback."
+ },
+ {
+  "id": 6,
+  "stage": "post",
+  "question": "Which risk can a valid-format reply still carry past the guard?",
+  "options": [
+   "A confident but wrong answer",
+   "Invalid JSON",
+   "An unlisted action"
+  ],
+  "answer": 0,
+  "explanation": "The guard checks form and limits, not truth. A well-formed wrong answer passes."
+ }
+]

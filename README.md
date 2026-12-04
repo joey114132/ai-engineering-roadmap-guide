@@ -1,18 +1,103 @@
-# AI Engineering Roadmap: the full guide
+# AI Engineering from Scratch, with Pictures
 
-A free, self-paced guide that takes you from the maths behind machine learning to shipping AI systems. It has 18 stages and 123 topics. Every topic has a short explanation, one hands-on exercise you can finish in an afternoon, a test for when you really know it, and links to official sources only.
+A free course that takes you from the maths behind machine learning to shipping AI systems. It has 56 short lessons in English and Korean. Each lesson builds its idea from scratch in a small Python file, then shows that same code running as an animation.
 
-The topic list comes from [Saurabh Dubey's roadmap post](https://x.com/SaurabhDub28465/status/2126860061935026485) (29 November 2026). The explanations, exercises and projects are written for this guide.
+<p>
+<a href="phases/06-deep-learning/01-a-neural-network-from-scratch/assets/clip.mp4"><img src="phases/06-deep-learning/01-a-neural-network-from-scratch/assets/clip.gif" width="32%" alt="A small network learns XOR"></a>
+<a href="phases/07-natural-language-processing/02-attention/assets/clip.mp4"><img src="phases/07-natural-language-processing/02-attention/assets/clip.gif" width="32%" alt="Attention weights for one query"></a>
+<a href="phases/09-generative-ai/02-diffusion-from-noise/assets/clip.mp4"><img src="phases/09-generative-ai/02-diffusion-from-noise/assets/clip.gif" width="32%" alt="Noise pulled back onto the two training values"></a>
+</p>
 
-## How to use it
+*Three lesson clips: a small network learning XOR, one query's attention weights, and random noise pulled back onto the two training values, -2 and +2. Click a clip for the video.*
 
-1. Open the stage you are on and work through its topics in order. Each one ends with **Tick it when**: only tick it when that is true, not when you have read the page.
-2. Finish the **Stage project** at the end of each stage before moving on. The projects are where the topics start working together.
-3. Track your progress in [PROGRESS.md](PROGRESS.md). Fork the repo and tick the boxes in your own copy.
+The topic list follows [Saurabh Dubey's roadmap post](https://x.com/SaurabhDub28465/status/2126860061935026485). The lessons, code and figures are written for this course.
 
-You do not need to go strictly in order. Stages 1 to 6 are the foundation. Stages 7 to 12 build on them, stages 13 to 17 are about running AI in production, and stage 18 is a set of projects that use everything.
+## Start in three steps
 
-## The stages
+```bash
+git clone https://github.com/joey114132/ai-engineering-roadmap-guide.git
+cd ai-engineering-roadmap-guide
+pip install -r requirements.txt && python3 -m pytest phases -q
+```
+
+Then open the first lesson, [Vectors and Matrices](phases/01-mathematics-and-foundations/01-vectors-and-matrices/docs/en.md), and run its `code/main.py`. Every lesson takes about 15 minutes.
+
+## What a lesson gives you
+
+Each lesson folder has the same parts.
+
+- `docs/en.md` and `docs/ko.md`: the idea in plain words, key terms, the problem, the concept with a motion clip, then Build It, Use It and Ship It.
+- `code/main.py`: the idea built from scratch with numpy and the standard library, in at most 80 lines, plus its tests.
+- `assets/`: Excalidraw diagrams with animated arrows, a data figure, and `clip.gif` with its `clip.mp4`. The clip is drawn by `code/clip.py`, which runs `main.py`, so every number on screen comes from the code.
+- `quiz.json` and `quiz.ko.json`: six questions, one before the lesson, three during and two after.
+- `outputs/`: a one-page skill card to keep.
+
+Use It sections show the real library (scikit-learn, PyTorch, FastAPI, a vector database). Those snippets are not installed or tested here; their tests skip when the library is missing.
+
+## The 56 lessons
+
+| Phase | # | Lesson |
+|---|---|---|
+| 01 Mathematics & foundations | 01 | [Vectors and Matrices](phases/01-mathematics-and-foundations/01-vectors-and-matrices/docs/en.md) · [한국어](phases/01-mathematics-and-foundations/01-vectors-and-matrices/docs/ko.md) |
+| 01 Mathematics & foundations | 02 | [Gradients and Descent](phases/01-mathematics-and-foundations/02-gradients-and-descent/docs/en.md) · [한국어](phases/01-mathematics-and-foundations/02-gradients-and-descent/docs/ko.md) |
+| 01 Mathematics & foundations | 03 | [Chance and Counting](phases/01-mathematics-and-foundations/03-chance-and-counting/docs/en.md) · [한국어](phases/01-mathematics-and-foundations/03-chance-and-counting/docs/ko.md) |
+| 02 Programming fundamentals | 01 | [Python and Data Structures](phases/02-programming-fundamentals/01-python-and-data-structures/docs/en.md) · [한국어](phases/02-programming-fundamentals/01-python-and-data-structures/docs/ko.md) |
+| 02 Programming fundamentals | 02 | [SQL From Scratch](phases/02-programming-fundamentals/02-sql-from-scratch/docs/en.md) · [한국어](phases/02-programming-fundamentals/02-sql-from-scratch/docs/ko.md) |
+| 02 Programming fundamentals | 03 | [Git and the Shell](phases/02-programming-fundamentals/03-git-and-the-shell/docs/en.md) · [한국어](phases/02-programming-fundamentals/03-git-and-the-shell/docs/ko.md) |
+| 03 Python for AI | 01 | [Arrays That Think in Bulk](phases/03-python-for-ai/01-arrays-that-think-in-bulk/docs/en.md) · [한국어](phases/03-python-for-ai/01-arrays-that-think-in-bulk/docs/ko.md) |
+| 03 Python for AI | 02 | [Tables and Plots](phases/03-python-for-ai/02-tables-and-plots/docs/en.md) · [한국어](phases/03-python-for-ai/02-tables-and-plots/docs/ko.md) |
+| 03 Python for AI | 03 | [A First Model Behind an API](phases/03-python-for-ai/03-a-first-model-behind-an-api/docs/en.md) · [한국어](phases/03-python-for-ai/03-a-first-model-behind-an-api/docs/ko.md) |
+| 04 Data engineering | 01 | [Collect and Clean](phases/04-data-engineering/01-collect-and-clean/docs/en.md) · [한국어](phases/04-data-engineering/01-collect-and-clean/docs/ko.md) |
+| 04 Data engineering | 02 | [Preprocessing and Features](phases/04-data-engineering/02-preprocessing-and-features/docs/en.md) · [한국어](phases/04-data-engineering/02-preprocessing-and-features/docs/ko.md) |
+| 04 Data engineering | 03 | [Pipelines and Warehouses](phases/04-data-engineering/03-pipelines-and-warehouses/docs/en.md) · [한국어](phases/04-data-engineering/03-pipelines-and-warehouses/docs/ko.md) |
+| 05 Machine learning | 01 | [Fit a Line, Draw a Boundary](phases/05-machine-learning/01-fit-a-line-draw-a-boundary/docs/en.md) · [한국어](phases/05-machine-learning/01-fit-a-line-draw-a-boundary/docs/ko.md) |
+| 05 Machine learning | 02 | [Finding Groups](phases/05-machine-learning/02-finding-groups/docs/en.md) · [한국어](phases/05-machine-learning/02-finding-groups/docs/ko.md) |
+| 05 Machine learning | 03 | [Honest Scores and Tuning](phases/05-machine-learning/03-honest-scores-and-tuning/docs/en.md) · [한국어](phases/05-machine-learning/03-honest-scores-and-tuning/docs/ko.md) |
+| 05 Machine learning | 04 | [Learning by Reward](phases/05-machine-learning/04-learning-by-reward/docs/en.md) · [한국어](phases/05-machine-learning/04-learning-by-reward/docs/ko.md) |
+| 06 Deep learning | 01 | [A Neural Network from Scratch](phases/06-deep-learning/01-a-neural-network-from-scratch/docs/en.md) · [한국어](phases/06-deep-learning/01-a-neural-network-from-scratch/docs/ko.md) |
+| 06 Deep learning | 02 | [Convolutions](phases/06-deep-learning/02-convolutions/docs/en.md) · [한국어](phases/06-deep-learning/02-convolutions/docs/ko.md) |
+| 06 Deep learning | 03 | [Memory in Sequences](phases/06-deep-learning/03-memory-in-sequences/docs/en.md) · [한국어](phases/06-deep-learning/03-memory-in-sequences/docs/ko.md) |
+| 06 Deep learning | 04 | [Autograd and GPUs](phases/06-deep-learning/04-autograd-and-gpus/docs/en.md) · [한국어](phases/06-deep-learning/04-autograd-and-gpus/docs/ko.md) |
+| 07 Natural language processing | 01 | [Tokens and Embeddings](phases/07-natural-language-processing/01-tokens-and-embeddings/docs/en.md) · [한국어](phases/07-natural-language-processing/01-tokens-and-embeddings/docs/ko.md) |
+| 07 Natural language processing | 02 | [Attention](phases/07-natural-language-processing/02-attention/docs/en.md) · [한국어](phases/07-natural-language-processing/02-attention/docs/ko.md) |
+| 07 Natural language processing | 03 | [Classify, Tag and Search](phases/07-natural-language-processing/03-classify-tag-and-search/docs/en.md) · [한국어](phases/07-natural-language-processing/03-classify-tag-and-search/docs/ko.md) |
+| 08 Large language models | 01 | [How a GPT Writes](phases/08-large-language-models/01-how-a-gpt-writes/docs/en.md) · [한국어](phases/08-large-language-models/01-how-a-gpt-writes/docs/ko.md) |
+| 08 Large language models | 02 | [Prompts and Context Windows](phases/08-large-language-models/02-prompts-and-context-windows/docs/en.md) · [한국어](phases/08-large-language-models/02-prompts-and-context-windows/docs/ko.md) |
+| 08 Large language models | 03 | [Fine-Tune and Shrink](phases/08-large-language-models/03-fine-tune-and-shrink/docs/en.md) · [한국어](phases/08-large-language-models/03-fine-tune-and-shrink/docs/ko.md) |
+| 09 Generative AI | 01 | [Sampling the Next Word](phases/09-generative-ai/01-sampling-the-next-word/docs/en.md) · [한국어](phases/09-generative-ai/01-sampling-the-next-word/docs/ko.md) |
+| 09 Generative AI | 02 | [Diffusion from Noise](phases/09-generative-ai/02-diffusion-from-noise/docs/en.md) · [한국어](phases/09-generative-ai/02-diffusion-from-noise/docs/ko.md) |
+| 09 Generative AI | 03 | [Sound, Video and Mixed Inputs](phases/09-generative-ai/03-sound-video-and-mixed-inputs/docs/en.md) · [한국어](phases/09-generative-ai/03-sound-video-and-mixed-inputs/docs/ko.md) |
+| 10 RAG systems | 01 | [Chunk and Embed](phases/10-rag-systems/01-chunk-and-embed/docs/en.md) · [한국어](phases/10-rag-systems/01-chunk-and-embed/docs/ko.md) |
+| 10 RAG systems | 02 | [Retrieve and Rerank](phases/10-rag-systems/02-retrieve-and-rerank/docs/en.md) · [한국어](phases/10-rag-systems/02-retrieve-and-rerank/docs/ko.md) |
+| 10 RAG systems | 03 | [Is the Answer Right?](phases/10-rag-systems/03-is-the-answer-right/docs/en.md) · [한국어](phases/10-rag-systems/03-is-the-answer-right/docs/ko.md) |
+| 11 AI agents | 01 | [The Agent Loop](phases/11-ai-agents/01-the-agent-loop/docs/en.md) · [한국어](phases/11-ai-agents/01-the-agent-loop/docs/ko.md) |
+| 11 AI agents | 02 | [Memory and Planning](phases/11-ai-agents/02-memory-and-planning/docs/en.md) · [한국어](phases/11-ai-agents/02-memory-and-planning/docs/ko.md) |
+| 11 AI agents | 03 | [Many Agents and MCP](phases/11-ai-agents/03-many-agents-and-mcp/docs/en.md) · [한국어](phases/11-ai-agents/03-many-agents-and-mcp/docs/ko.md) |
+| 12 AI frameworks & libraries | 01 | [Chains and Graphs](phases/12-ai-frameworks-and-libraries/01-chains-and-graphs/docs/en.md) · [한국어](phases/12-ai-frameworks-and-libraries/01-chains-and-graphs/docs/ko.md) |
+| 12 AI frameworks & libraries | 02 | [Model Hubs and Servers](phases/12-ai-frameworks-and-libraries/02-model-hubs-and-servers/docs/en.md) · [한국어](phases/12-ai-frameworks-and-libraries/02-model-hubs-and-servers/docs/ko.md) |
+| 13 Vector databases & storage | 01 | [A Vector Index From Scratch](phases/13-vector-databases-and-storage/01-a-vector-index-from-scratch/docs/en.md) · [한국어](phases/13-vector-databases-and-storage/01-a-vector-index-from-scratch/docs/ko.md) |
+| 13 Vector databases & storage | 02 | [Filters, Storage and Choice](phases/13-vector-databases-and-storage/02-filters-storage-and-choice/docs/en.md) · [한국어](phases/13-vector-databases-and-storage/02-filters-storage-and-choice/docs/ko.md) |
+| 14 AI backend & API development | 01 | [A Model Behind REST](phases/14-ai-backend-and-api-development/01-a-model-behind-rest/docs/en.md) · [한국어](phases/14-ai-backend-and-api-development/01-a-model-behind-rest/docs/ko.md) |
+| 14 AI backend & API development | 02 | [Streaming Tokens](phases/14-ai-backend-and-api-development/02-streaming-tokens/docs/en.md) · [한국어](phases/14-ai-backend-and-api-development/02-streaming-tokens/docs/ko.md) |
+| 14 AI backend & API development | 03 | [Keys and Queues](phases/14-ai-backend-and-api-development/03-keys-and-queues/docs/en.md) · [한국어](phases/14-ai-backend-and-api-development/03-keys-and-queues/docs/ko.md) |
+| 15 MLOps & LLMOps | 01 | [Track and Version](phases/15-mlops-and-llmops/01-track-and-version/docs/en.md) · [한국어](phases/15-mlops-and-llmops/01-track-and-version/docs/ko.md) |
+| 15 MLOps & LLMOps | 02 | [Watch for Drift](phases/15-mlops-and-llmops/02-watch-for-drift/docs/en.md) · [한국어](phases/15-mlops-and-llmops/02-watch-for-drift/docs/ko.md) |
+| 15 MLOps & LLMOps | 03 | [Gate Every Release](phases/15-mlops-and-llmops/03-gate-every-release/docs/en.md) · [한국어](phases/15-mlops-and-llmops/03-gate-every-release/docs/ko.md) |
+| 16 AI infrastructure & deployment | 01 | [Containers and Serving](phases/16-ai-infrastructure-and-deployment/01-containers-and-serving/docs/en.md) · [한국어](phases/16-ai-infrastructure-and-deployment/01-containers-and-serving/docs/ko.md) |
+| 16 AI infrastructure & deployment | 02 | [GPUs and Many Machines](phases/16-ai-infrastructure-and-deployment/02-gpus-and-many-machines/docs/en.md) · [한국어](phases/16-ai-infrastructure-and-deployment/02-gpus-and-many-machines/docs/ko.md) |
+| 16 AI infrastructure & deployment | 03 | [Sizing for the Cloud](phases/16-ai-infrastructure-and-deployment/03-sizing-for-the-cloud/docs/en.md) · [한국어](phases/16-ai-infrastructure-and-deployment/03-sizing-for-the-cloud/docs/ko.md) |
+| 17 AI security & governance | 01 | [Prompt Injection and Guardrails](phases/17-ai-security-and-governance/01-prompt-injection-and-guardrails/docs/en.md) · [한국어](phases/17-ai-security-and-governance/01-prompt-injection-and-guardrails/docs/ko.md) |
+| 17 AI security & governance | 02 | [Privacy and Model Security](phases/17-ai-security-and-governance/02-privacy-and-model-security/docs/en.md) · [한국어](phases/17-ai-security-and-governance/02-privacy-and-model-security/docs/ko.md) |
+| 17 AI security & governance | 03 | [Red Teams and Rules](phases/17-ai-security-and-governance/03-red-teams-and-rules/docs/en.md) · [한국어](phases/17-ai-security-and-governance/03-red-teams-and-rules/docs/ko.md) |
+| 18 Real-world AI projects | 01 | [A Chatbot](phases/18-real-world-ai-projects/01-a-chatbot/docs/en.md) · [한국어](phases/18-real-world-ai-projects/01-a-chatbot/docs/ko.md) |
+| 18 Real-world AI projects | 02 | [A Knowledge Assistant](phases/18-real-world-ai-projects/02-a-knowledge-assistant/docs/en.md) · [한국어](phases/18-real-world-ai-projects/02-a-knowledge-assistant/docs/ko.md) |
+| 18 Real-world AI projects | 03 | [A Coding Assistant](phases/18-real-world-ai-projects/03-a-coding-assistant/docs/en.md) · [한국어](phases/18-real-world-ai-projects/03-a-coding-assistant/docs/ko.md) |
+| 18 Real-world AI projects | 04 | [A Recommender](phases/18-real-world-ai-projects/04-a-recommender/docs/en.md) · [한국어](phases/18-real-world-ai-projects/04-a-recommender/docs/ko.md) |
+| 18 Real-world AI projects | 05 | [A Research Agent](phases/18-real-world-ai-projects/05-a-research-agent/docs/en.md) · [한국어](phases/18-real-world-ai-projects/05-a-research-agent/docs/ko.md) |
+
+## The reference guide
+
+The [stages/](stages/) folder holds the longer reference guide behind the lessons: 18 stages and 123 topics, each with an exercise and official reading. Track it in [PROGRESS.md](PROGRESS.md).
 
 | # | Stage | What you can do after it |
 |---|---|---|
@@ -35,7 +120,7 @@ You do not need to go strictly in order. Stages 1 to 6 are the foundation. Stage
 | 17 | [AI security & governance](stages/17-ai-security-and-governance.md) | Defend against prompt injection and handle data safely |
 | 18 | [Real-world AI projects](stages/18-real-world-ai-projects.md) | Ship five complete AI products end to end |
 
-## What every topic contains
+### What every topic contains
 
 - **What it is.** The idea in plain words, with terms defined the first time.
 - **Why it matters.** Where it shows up in real AI engineering work.
@@ -43,10 +128,13 @@ You do not need to go strictly in order. Stages 1 to 6 are the foundation. Stage
 - **Tick it when.** A checkable outcome, so you know when to move on.
 - **Read.** One or two links to official docs, the original paper or a free textbook.
 
-## Checking the guide
+## Checking the course
 
-`python3 tools/check.py` checks that every stage file has all its topics and labels. `python3 tools/check.py --links` also checks that every link answers. Some sites refuse automated requests and are reported rather than hidden.
+- `python3 -m pytest phases -q` runs every lesson's tests.
+- `python3 scripts/check_lessons.py` checks every lesson's structure, word limits, images, quiz and clip.
+- `python3 tools/check.py --links` checks the reference guide's topics and links.
+- Rebuilding figures needs Node with puppeteer (`scripts/build_figures.py`). Rebuilding clips needs ffmpeg (`scripts/build_clips.py`).
 
 ## Licence
 
-Text: [CC BY 4.0](LICENSE). Code snippets inside the guide may be used freely. The topic list is credited to its author above.
+Text and figures: [CC BY 4.0](LICENSE). The code may be used freely. The topic list is credited to its author above.

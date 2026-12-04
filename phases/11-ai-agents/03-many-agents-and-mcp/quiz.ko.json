@@ -1,0 +1,74 @@
+[
+ {
+  "id": 1,
+  "stage": "pre",
+  "question": "작성자가 자기 글을 심사하게 두지 않고 critic agent를 더하는 이유는 무엇입니까?",
+  "options": [
+   "적어 둔 규칙을 가진 별도 점검자가 작성자가 통과시킨 문제를 잡는다",
+   "critic이 더 빨리 쓴다",
+   "agent 둘이 항상 더 싸다"
+  ],
+  "answer": 0,
+  "explanation": "작성자는 자기 초안을 통과시키기 쉽습니다. 정해진 규칙 목록을 가진 점검자는 그 맹점을 공유하지 않습니다."
+ },
+ {
+  "id": 2,
+  "stage": "check",
+  "question": "작성자와 critic이 계속 의견이 다릅니다. 무엇이 루프를 멈춥니까?",
+  "options": [
+   "critic이 포기한다",
+   "없다. 합의할 때까지 돈다",
+   "코드에 둔 하드 라운드 상한"
+  ],
+  "answer": 2,
+  "explanation": "상한은 루프에 들어 있어서 agent들이 끝내 합의하지 못해도 지켜집니다. 상한 뒤에는 남은 문제와 함께 가장 나은 초안을 돌려줍니다."
+ },
+ {
+  "id": 3,
+  "stage": "check",
+  "question": "서버 tool의 이름과 설명과 입력 schema를 돌려주는 MCP method는 무엇입니까?",
+  "options": [
+   "tools/describe",
+   "tools/call",
+   "tools/list"
+  ],
+  "answer": 2,
+  "explanation": "tools/list는 tool 설명을 돌려줍니다. tools/call은 그중 하나를 실행합니다."
+ },
+ {
+  "id": 4,
+  "stage": "check",
+  "question": "find_fact가 실행되었지만 volcanoes에 대한 사실이 없습니다. 서버는 이것을 어떻게 알립니까?",
+  "options": [
+   "isError가 true인 평범한 결과",
+   "서버가 멈춘다",
+   "코드 -32601의 프로토콜 오류"
+  ],
+  "answer": 0,
+  "explanation": "tool이 실행되고 실패했으므로 응답은 isError가 true인 결과이고 모델이 읽을 수 있는 메시지를 담습니다."
+ },
+ {
+  "id": 5,
+  "stage": "post",
+  "question": "요청이 서버에 없는 teleport라는 tool을 부릅니다. 무엇이 돌아옵니까?",
+  "options": [
+   "teleport라는 낱말",
+   "코드 -32602의 오류",
+   "isError가 true인 결과"
+  ],
+  "answer": 1,
+  "explanation": "없는 tool은 tool 실패가 아니라 프로토콜 오류이므로 응답에 코드 -32602의 error 객체가 들어 있습니다."
+ },
+ {
+  "id": 6,
+  "stage": "post",
+  "question": "stubborn writer가 문제 2개인 초안을 되풀이하고 max_rounds가 3입니다. refine은 무엇을 돌려줍니까?",
+  "options": [
+   "3라운드 뒤 accepted True",
+   "3라운드 뒤 accepted False와 기록에 초안 3개",
+   "1라운드 전의 오류"
+  ],
+  "answer": 1,
+  "explanation": "critic이 초안을 끝내 통과시키지 않으므로 루프는 상한에서 accepted False와 세 라운드의 기록으로 끝납니다."
+ }
+]

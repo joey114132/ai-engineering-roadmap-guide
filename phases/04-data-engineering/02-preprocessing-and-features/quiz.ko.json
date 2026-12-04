@@ -1,0 +1,20 @@
+[
+ {"id": 1, "stage": "pre", "question": "train과 test로 나누기 전에 열을 스케일합니다. 어떤 위험이 있을까요?",
+  "options": ["test 행이 스케일에 영향을 주어 점수가 실제보다 좋아 보인다", "열의 빈칸이 사라진다", "위험이 없다. 순서는 상관없다"], "answer": 0,
+  "explanation": "그러면 평균과 퍼짐에 test 행이 들어갑니다. 이것이 data leakage이고 test가 실제보다 train 행과 더 닮아 보이게 만듭니다."},
+ {"id": 2, "stage": "check", "question": "빈 나이를 채우는 median은 어느 행이 정할까요?",
+  "options": ["열두 행 전부", "train 행만", "test 행만"], "answer": 1,
+  "explanation": "median은 전처리기가 배우는 숫자이므로 train 행에서 나옵니다. test 행은 그것을 받기만 합니다."},
+ {"id": 3, "stage": "check", "question": "train 숫자로 표준화하면 train 나이의 평균은 얼마일까요?",
+  "options": ["0", "1", "45"], "answer": 0,
+  "explanation": "표준화는 train 평균을 빼고 train 퍼짐으로 나누므로 train 행은 평균 0 퍼짐 1이 됩니다."},
+ {"id": 4, "stage": "check", "question": "test 나이 세 개를 train 숫자로 스케일하면 평균이 -1.93입니다. 왜 0이 아닐까요?",
+  "options": ["코드에 버그가 있다", "test 행이 train 행보다 어리다", "스케일하면 항상 -1.93이 나온다"], "answer": 1,
+  "explanation": "test 나이 36과 29와 31은 train 평균 45보다 낮아서 음수로 스케일됩니다. 가운데로 맞춰지는 것은 train 행뿐입니다."},
+ {"id": 5, "stage": "post", "question": "12행 전부로 맞추면 스케일된 test 평균이 -1.93에서 -1.09로 바뀝니다. 무엇을 보여 줄까요?",
+  "options": ["누수가 있으면 test 행이 실제보다 train에 가까워 보인다", "12행 전부를 쓰면 모델이 더 좋다", "test 행이 더 나이가 많아졌다"], "answer": 0,
+  "explanation": "전체 행 평균이 test 나이 쪽으로 끌려서 test 행이 덜 특이해 보입니다. 정직한 차이는 더 큰 쪽입니다."},
+ {"id": 6, "stage": "post", "question": "test 행에 train 행이 본 적 없는 도시가 있습니다. one-hot encoding은 무엇을 돌려줄까요?",
+  "options": ["오류", "도시 열이 전부 0", "가장 흔한 도시"], "answer": 1,
+  "explanation": "도시 열은 train 행에서 만들어지므로 처음 보는 도시는 어느 열에도 맞지 않습니다. 전부 0이면 행렬의 너비가 같게 유지됩니다."}
+]

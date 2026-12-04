@@ -1,0 +1,12 @@
+{
+  "en": {
+    "hook": "To a model a song, a film and a sentence are the same thing: a row of small pieces.",
+    "mission": "In `code/main.py` call `video_tokens(16, 64, 64, 16, 2)` and then with `tp` set to 4, and compare the attention pairs.",
+    "clip": "A short window slides over a tone that jumps from low to high pitch. Each slice adds one spectrogram column, and the text shows the slice and its loudest pitch from `main.py`."
+  },
+  "ko": {
+    "hook": "모델에게는 노래도 영화도 문장도 똑같아요. 작은 조각의 줄일 뿐이에요.",
+    "mission": "`code/main.py`에서 `video_tokens(16, 64, 64, 16, 2)`를 부르고 `tp`를 4로 바꿔 다시 불러 attention 쌍을 비교해 보세요.",
+    "clip": "낮은 음에서 높은 음으로 뛰는 소리 위로 짧은 창이 미끄러집니다. 조각마다 스펙트로그램 열이 하나씩 더해지고 글자는 `main.py`가 계산한 조각 번호와 가장 센 음높이를 보여 줍니다."
+  }
+}

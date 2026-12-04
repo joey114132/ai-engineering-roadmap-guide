@@ -1,0 +1,12 @@
+{
+  "en": {
+    "hook": "Sixteen GPUs cost sixteen times as much but the step gets only 2.8 times faster. The time the GPUs spend talking never shrinks.",
+    "mission": "In `code/main.py` set `RING_MS` to `5`, run `python3 code/main.py`, and read how the efficiency column changes.",
+    "clip": "A scatter of points on a line, coloured by which worker holds them. A thick line for one worker and a thin line for four workers climb the data together and stay on top of each other. The values come from `main.py`."
+  },
+  "ko": {
+    "hook": "GPU 16개는 값이 16배인데 한 단계는 2.8배만 빨라져요. GPU끼리 말을 주고받는 시간은 줄지 않아요.",
+    "mission": "`code/main.py`에서 `RING_MS`를 `5`로 바꾸고 `python3 code/main.py`를 실행해 효율 열이 어떻게 달라지는지 읽으세요.",
+    "clip": "직선 위에 놓인 점들을 맡은 worker별로 색칠했어요. worker 하나의 굵은 선과 넷의 가는 선이 함께 데이터로 올라가며 계속 겹쳐 있어요. 값은 `main.py`가 계산한 거예요."
+  }
+}

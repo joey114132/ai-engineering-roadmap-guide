@@ -1,0 +1,12 @@
+{
+  "en": {
+    "hook": "Six learning rates, six runs, and one of them explodes. A one-line-per-run log is what lets you say which was best, and why.",
+    "mission": "In `code/main.py` add `0.9` to `LRS`. Predict whether it beats `0.5`, then run `python3 code/main.py` and read the log.",
+    "clip": "Six training runs draw their loss curves one after another. The orange line is the best loss so far, and the last run climbs off the chart. The numbers come from `main.py`."
+  },
+  "ko": {
+    "hook": "learning rate 여섯 개로 실행 여섯 번을 돌리면 그중 하나는 폭발해요. 실행마다 한 줄씩 남긴 기록이 있어야 무엇이 최고였고 왜 그랬는지 말할 수 있어요.",
+    "mission": "`code/main.py`의 `LRS`에 `0.9`를 더하세요. `0.5`보다 좋을지 예측한 다음 `python3 code/main.py`를 실행해 기록을 읽어 보세요.",
+    "clip": "학습 실행 여섯 개가 차례로 loss 곡선을 그립니다. 주황색 선은 지금까지의 최고 loss이고 마지막 실행은 화면 위로 치솟습니다. 숫자는 `main.py`가 계산한 값입니다."
+  }
+}

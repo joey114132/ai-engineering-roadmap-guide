@@ -1,0 +1,74 @@
+[
+ {
+  "id": 1,
+  "stage": "pre",
+  "question": "A RAG answer is wrong. What do you check first?",
+  "options": [
+   "Whether the model is large enough",
+   "Whether the right passage was retrieved, and whether the answer used it",
+   "Whether the question is too long"
+  ],
+  "answer": 1,
+  "explanation": "A wrong answer comes either from retrieval missing the passage or from generation ignoring or inventing, so check both steps."
+ },
+ {
+  "id": 2,
+  "stage": "check",
+  "question": "Gold passages land at ranks 1, 3 and 5. What is recall@3?",
+  "options": [
+   "1 / 3",
+   "2 / 3",
+   "1"
+  ],
+  "answer": 1,
+  "explanation": "Ranks 1 and 3 are within the top 3 and rank 5 is not, so two of three questions count."
+ },
+ {
+  "id": 3,
+  "stage": "check",
+  "question": "In the lesson, the gold passages land at ranks 2, 1, 1, 8 and 1. What is MRR?",
+  "options": [
+   "0.725",
+   "0.6",
+   "0.8"
+  ],
+  "answer": 0,
+  "explanation": "Add 1/2, 1, 1, 1/8 and 1 to get 3.625, and divide by 5 to get 0.725."
+ },
+ {
+  "id": 4,
+  "stage": "check",
+  "question": "What does faithfulness measure?",
+  "options": [
+   "Whether the answer is true in the real world",
+   "How fast the answer arrives",
+   "Whether the retrieved passages support the answer's sentences"
+  ],
+  "answer": 2,
+  "explanation": "Faithfulness compares the answer with the retrieved passages. It says nothing about whether those passages were the right ones."
+ },
+ {
+  "id": 5,
+  "stage": "post",
+  "question": "The broken-order question scores recall 0 and the answer copies the top passage. What is the root cause?",
+  "options": [
+   "The generator invents facts",
+   "The faithfulness threshold is too low",
+   "Retrieval: the question says broken and the passage says damaged, so they share no word"
+  ],
+  "answer": 2,
+  "explanation": "No passage shares a word with the question, so retrieval cannot rank the damaged-items passage. Fix the retriever, for example with a meaning search."
+ },
+ {
+  "id": 6,
+  "stage": "post",
+  "question": "A faithfulness of 1.0 for question one. Is the answer right?",
+  "options": [
+   "Not necessarily: it copies the top passage, which is the wrong one",
+   "Yes, 1.0 means correct",
+   "Yes, because recall@3 is 0.8"
+  ],
+  "answer": 0,
+  "explanation": "Faithfulness only checks grounding in what was retrieved. The top passage for question one is about damaged items, not returns."
+ }
+]

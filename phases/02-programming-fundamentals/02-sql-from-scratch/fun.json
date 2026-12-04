@@ -1,0 +1,12 @@
+{
+  "en": {
+    "hook": "Two tables that each hold half the answer can be joined by a shared id. Then one GROUP BY says which kind of review runs longer.",
+    "mission": "In `code/main.py` change the last entry of `LABEL_OF` from 9 to 3. Predict the new counts per label, then run `python3 code/main.py` and compare `sql` with `mine`.",
+    "clip": "Thirteen reviews fly one by one to the pile of their label. The text under each pile shows the count and the average length so far, computed by `main.py`. The last review points at a label that does not exist, so the join leaves it out."
+  },
+  "ko": {
+    "hook": "답의 절반씩을 가진 두 표는 같은 id로 이어 붙일 수 있어요. 그다음 GROUP BY 하나로 어느 리뷰가 더 긴지 알 수 있어요.",
+    "mission": "`code/main.py`에서 `LABEL_OF`의 마지막 값을 9에서 3으로 바꾸세요. 레이블마다 새 개수를 예측한 다음 `python3 code/main.py`를 실행해 `sql`과 `mine`을 비교하세요.",
+    "clip": "리뷰 열세 개가 하나씩 자기 레이블의 더미로 날아갑니다. 더미 아래 글자는 지금까지의 개수와 평균 길이이고 `main.py`가 계산한 값입니다. 마지막 리뷰는 없는 레이블을 가리켜서 join이 빼 버립니다."
+  }
+}

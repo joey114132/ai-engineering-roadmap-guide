@@ -1,0 +1,20 @@
+[
+ {"id": 1, "stage": "pre", "question": "How does a diffusion model create a new picture?",
+  "options": ["It starts from noise and removes a little of it many times", "It draws every detail in one shot", "It copies a stored picture"], "answer": 0,
+  "explanation": "It starts from pure noise and cleans a little at each step, so the picture emerges gradually."},
+ {"id": 2, "stage": "check", "question": "In the lesson, what weight does the signal have at step 30 of the forward process?",
+  "options": ["About 0.56", "About 0.09", "About 1.0"], "answer": 0,
+  "explanation": "The signal weight sqrt(alpha_bar) is 0.56 at step 30. It is 0.09 only at step 60."},
+ {"id": 3, "stage": "check", "question": "Why can training jump straight to any noise level?",
+  "options": ["One formula mixes the original with noise in the right proportion", "The model stores every noisy picture", "Noise is always added in one step"], "answer": 0,
+  "explanation": "The jump formula gives the noisy value for any step directly, so training never has to walk through every step."},
+ {"id": 4, "stage": "check", "question": "If the true noise is known, what can you compute exactly?",
+  "options": ["The original data", "The next training batch", "The noise schedule"], "answer": 0,
+  "explanation": "Subtracting the scaled noise and dividing by the signal weight recovers the original exactly."},
+ {"id": 5, "stage": "post", "question": "After 60 denoising steps in the lesson, about what share of samples is above zero?",
+  "options": ["About half", "Almost all", "Almost none"], "answer": 0,
+  "explanation": "The samples land on the two data points, +2 and -2, in about equal shares, 49.5% above zero."},
+ {"id": 6, "stage": "post", "question": "What does the denoiser in this lesson do that a real model learns with a neural network?",
+  "options": ["Guesses the noise in a noisy value", "Chooses the noise schedule", "Counts the steps"], "answer": 0,
+  "explanation": "For two data points the guess can be written exactly. A real model learns the same guess from data."}
+]

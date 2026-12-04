@@ -1,0 +1,74 @@
+[
+ {
+  "id": 1,
+  "stage": "pre",
+  "question": "Why is a model's score on its own training rows a weak guide?",
+  "options": [
+   "Training rows are always too easy to count",
+   "The model may have memorized those rows",
+   "The score cannot be computed"
+  ],
+  "answer": 1,
+  "explanation": "A flexible model can match the training rows closely, including their noise, so the score says little about new rows."
+ },
+ {
+  "id": 2,
+  "stage": "check",
+  "question": "With 5-fold cross-validation on 30 rows, how many rows are held out in each fold?",
+  "options": [
+   "5",
+   "6",
+   "25"
+  ],
+  "answer": 1,
+  "explanation": "The 30 rows split into 5 slices of 6, and each slice is held out once."
+ },
+ {
+  "id": 3,
+  "stage": "check",
+  "question": "Cross-validated error is 0.23 for degree 1, 0.15 for degree 4 and 120 for degree 9. Which degree do you pick?",
+  "options": [
+   "Degree 9",
+   "Degree 4",
+   "Degree 1"
+  ],
+  "answer": 1,
+  "explanation": "Degree 4 has the lowest held-out error. Degree 9 matches the training rows but fails on held-out ones."
+ },
+ {
+  "id": 4,
+  "stage": "check",
+  "question": "When should the sealed test rows be scored?",
+  "options": [
+   "After every degree",
+   "Before tuning, to get a start",
+   "Once, after the choice is made"
+  ],
+  "answer": 2,
+  "explanation": "Each look at the test rows leaks information into the choice. One look at the end keeps the score honest."
+ },
+ {
+  "id": 5,
+  "stage": "post",
+  "question": "The best of 300 random guessers scores 0.80 on the rows used to pick it. What should you expect on fresh rows?",
+  "options": [
+   "About 0.50",
+   "About 0.80",
+   "About 1.00"
+  ],
+  "answer": 0,
+  "explanation": "The guessers have no skill, so the winner's 0.80 was luck from picking the best. Fresh rows give about 0.50."
+ },
+ {
+  "id": 6,
+  "stage": "post",
+  "question": "Polynomial degree is set before fitting. What is that kind of setting called?",
+  "options": [
+   "A label",
+   "A residual",
+   "A hyperparameter"
+  ],
+  "answer": 2,
+  "explanation": "A hyperparameter is chosen before fitting and tuned by comparing held-out scores."
+ }
+]

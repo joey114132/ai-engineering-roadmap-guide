@@ -1,0 +1,12 @@
+{
+  "en": {
+    "hook": "Two agents can check each other, but they can also argue forever. A hard round cap and a standard tool server keep a team of agents useful.",
+    "mission": "In `code/main.py` add a rule to `critic` that rejects commas, then run `python3 code/main.py` and watch which writer still passes.",
+    "clip": "A scripted writer and a stubborn writer face the same critic. The first is accepted in round two and the second is stopped at round three. The rounds come from `main.py`."
+  },
+  "ko": {
+    "hook": "agent 둘이 서로 점검할 수 있지만 끝없이 다툴 수도 있어요. 하드 라운드 상한과 표준 tool 서버가 agent 팀을 쓸모 있게 지켜 줘요.",
+    "mission": "`code/main.py`의 `critic`에 쉼표를 거절하는 규칙을 더하고 `python3 code/main.py`를 돌려서 어느 작성자가 여전히 통과하는지 보세요.",
+    "clip": "scripted writer와 stubborn writer가 같은 critic을 만납니다. 앞의 것은 두 번째 라운드에 통과하고 뒤의 것은 세 번째 라운드에서 멈춥니다. 라운드는 `main.py`가 만든 값입니다."
+  }
+}

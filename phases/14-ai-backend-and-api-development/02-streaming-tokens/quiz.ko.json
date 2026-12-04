@@ -1,0 +1,74 @@
+[
+ {
+  "id": 1,
+  "stage": "pre",
+  "question": "모델이 답을 끝내는 데 몇 초가 걸립니다. 스트리밍은 읽는 사람에게 무엇을 바꿉니까?",
+  "options": [
+   "첫 글이 훨씬 일찍 나타난다",
+   "모델이 빨라진다",
+   "답이 짧아진다"
+  ],
+  "answer": 0,
+  "explanation": "전체 일의 양은 같지만 token이 만들어지는 대로 보여 주므로 읽기가 일찍 시작됩니다."
+ },
+ {
+  "id": 2,
+  "stage": "check",
+  "question": "레슨에서 첫 token 전에 0.3초 token마다 0.05초가 들 때 스트리밍하는 20 token 답은 글이 언제 처음 보입니까?",
+  "options": [
+   "0.35초",
+   "1.30초",
+   "0.05초"
+  ],
+  "answer": 0,
+  "explanation": "0.3 + 0.05 = 0.35초입니다. 답 전체는 0.3 + 20 x 0.05 = 1.30초가 필요합니다."
+ },
+ {
+  "id": 3,
+  "stage": "check",
+  "question": "레슨의 형식에서 Server-Sent Event 하나의 끝을 알리는 것은 무엇입니까?",
+  "options": [
+   "빈 줄",
+   "쉼표",
+   "연결 닫기"
+  ],
+  "answer": 0,
+  "explanation": "event는 data 줄 한 줄 이상 뒤에 빈 줄이 붙습니다."
+ },
+ {
+  "id": 4,
+  "stage": "check",
+  "question": "네트워크가 event 한가운데에서 잘린 스트림을 전달합니다. 레슨의 파서는 어떻게 합니까?",
+  "options": [
+   "빈 줄이 올 때까지 바이트를 buffer에 들고 있는다",
+   "잘린 event를 버린다",
+   "반쪽 token을 내보낸다"
+  ],
+  "answer": 0,
+  "explanation": "event는 빈 줄에서만 완성되므로 잘림은 token을 늦출 뿐입니다. 시험은 모든 위치에서 잘라 봅니다."
+ },
+ {
+  "id": 5,
+  "stage": "post",
+  "question": "답이 스트리밍되는 동안에도 client가 서버로 메시지를 보내야 합니다. 어느 전송 방식이 맞습니까?",
+  "options": [
+   "WebSocket",
+   "Server-Sent Events",
+   "둘 다 안 된다"
+  ],
+  "answer": 0,
+  "explanation": "Server-Sent Events는 한 방향입니다. WebSocket은 연결이 열려 있어 양쪽으로 메시지를 보냅니다."
+ },
+ {
+  "id": 6,
+  "stage": "post",
+  "question": "답이 20 token에서 100 token으로 길어집니다. 스트리밍할 때 first-token wait는 어떻게 됩니까?",
+  "options": [
+   "0.35초로 그대로다",
+   "5.30초로 늘어난다",
+   "0으로 줄어든다"
+  ],
+  "answer": 0,
+  "explanation": "첫 token은 여전히 시작 지연에 token 하나만 더하면 됩니다. 답 전체를 기다리면 5.30초가 걸립니다."
+ }
+]

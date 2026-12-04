@@ -1,0 +1,12 @@
+{
+  "en": {
+    "hook": "Cut your documents into slips and the assistant can only quote slips. Cut them too small and it quotes half an answer.",
+    "mission": "In `code/main.py` try 120 characters in `__main__`. Predict recall at 1, then run `python3 code/main.py`.",
+    "clip": "A question scores every chunk, and the bars grow. The best chunk turns blue and is the one cited. Then a football question scores no chunk at all, so the answer is not found. The scores come from `main.py`."
+  },
+  "ko": {
+    "hook": "문서를 쪽지로 자르면 도우미는 쪽지만 인용할 수 있어요. 너무 작게 자르면 답의 절반만 인용해요.",
+    "mission": "`code/main.py`의 `__main__`에서 120자를 시험해 보세요. recall at 1을 예측한 다음 `python3 code/main.py`를 실행하세요.",
+    "clip": "질문 하나가 모든 chunk에 점수를 매기고 막대가 자랍니다. 가장 좋은 chunk가 파랗게 바뀌고 그 chunk가 인용됩니다. 이어서 축구 질문은 어느 chunk에도 점수를 받지 못해서 답은 not found입니다. 점수는 `main.py`가 계산한 값입니다."
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "en": {
+    "hook": "Your model never got slower, yet users wait seconds. When requests arrive faster than one-by-one serving can finish, the line only grows.",
+    "mission": "In `code/main.py` change `arrivals(rate_per_s=60)` to `100`. Predict which of the three setups keeps up, then run `python3 code/main.py`.",
+    "clip": "The same requests reach three servers, and a line shows the latency of the newest request. One-by-one climbs steadily, while batching and two replicas stay low. The numbers come from `main.py`."
+  },
+  "ko": {
+    "hook": "모델은 느려지지 않았는데 사용자는 몇 초씩 기다려요. 한 건씩 처리가 끝내는 속도보다 요청이 빨리 오면 줄은 길어지기만 해요.",
+    "mission": "`code/main.py`에서 `arrivals(rate_per_s=60)`을 `100`으로 바꾸세요. 세 설정 중 어느 것이 따라갈지 예측한 다음 `python3 code/main.py`를 실행하세요.",
+    "clip": "같은 요청이 서버 세 개에 도착하고 선 하나가 가장 최근 요청의 지연을 보여 줍니다. 한 건씩 처리만 꾸준히 오르고 batching과 replica 둘은 낮게 머뭅니다. 숫자는 `main.py`가 계산한 값입니다."
+  }
+}

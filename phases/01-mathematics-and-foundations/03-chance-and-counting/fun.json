@@ -1,0 +1,12 @@
+{
+  "en": {
+    "hook": "A test that catches 99% of the bad ones can still be wrong about most of the things it flags.",
+    "mission": "In `code/main.py` raise the base rate in `bayes(0.02, 0.99, 0.05)` to 0.5. Predict whether a flag now means more or less, then run it and check.",
+    "clip": "Emails arrive one at a time and the line tracks the share of spam among the flagged ones. At first it jumps around, because only a few emails have been flagged. As more arrive it settles near the dashed line, the exact answer from `bayes`. Every number on screen comes from `main.py`."
+  },
+  "ko": {
+    "hook": "나쁜 것의 99%를 잡아내는 검사도 걸러낸 것의 대부분에 대해서는 틀릴 수 있어요.",
+    "mission": "`code/main.py`에서 `bayes(0.02, 0.99, 0.05)`의 기본 비율을 0.5로 올려 보세요. 표시의 의미가 커질지 작아질지 예측한 다음 실행해서 확인하세요.",
+    "clip": "메일이 한 통씩 도착하고 선은 걸러진 메일 중 스팸의 비율을 따라갑니다. 처음에는 걸러진 메일이 몇 통뿐이라서 들쭉날쭉하게 튑니다. 메일이 늘면 점선 근처에서 가라앉는데 그 점선이 `bayes`가 구한 정확한 값입니다. 화면의 모든 숫자는 `main.py`에서 나옵니다."
+  }
+}

@@ -1,0 +1,20 @@
+[
+ {"id": 1, "stage": "pre", "question": "You reword a prompt and one answer looks better. What is the sound next step?",
+  "options": ["Ship it, since it looked better", "Run both prompts on several cases with known answers and compare scores", "Make the prompt longer"], "answer": 1,
+  "explanation": "One answer is an anecdote. Scores over the same cases tell you whether the new wording is really better."},
+ {"id": 2, "stage": "check", "question": "In the lesson, the bare and polite prompts get 0 of 3 and the strict prompt gets 3 of 3. Why?",
+  "options": ["The strict prompt is longer", "Only the strict prompt asks for the name alone, so the answer matches exactly", "The model likes the word strict"], "answer": 1,
+  "explanation": "The stand-in model gives a bare name only when the prompt says 'only'. The other prompts get a full sentence, which is not an exact match."},
+ {"id": 3, "stage": "check", "question": "A chat has 85 words and the window budget is 40. Which messages are dropped first?",
+  "options": ["The newest ones", "The oldest ones after the system message", "Random ones"], "answer": 1,
+  "explanation": "fit keeps the system message, then the newest messages that fit. The oldest are the first to go."},
+ {"id": 4, "stage": "check", "question": "At a budget of 40 the window holds 37 words. Why is it not exactly 40?",
+  "options": ["A fifth filler of 7 words would pass 40, so it is left out", "The system message is not counted", "Words are rounded down"], "answer": 0,
+  "explanation": "37 plus another 7-word message is 44, which is over 40, so fit stops there."},
+ {"id": 5, "stage": "post", "question": "The user's order number was in a dropped message. What is a fix that survives trimming?",
+  "options": ["Copy the fact into the system message", "Lower the temperature", "Ask the user again every turn"], "answer": 0,
+  "explanation": "The system message is never dropped, so a fact pinned there stays in the window. It still costs part of the budget."},
+ {"id": 6, "stage": "post", "question": "From what budget does the whole 85-word chat fit?",
+  "options": ["40 words", "60 words", "85 words"], "answer": 2,
+  "explanation": "The system message 3, the order message 6, ten fillers of 7 and the question of 6 add up to 85."}
+]

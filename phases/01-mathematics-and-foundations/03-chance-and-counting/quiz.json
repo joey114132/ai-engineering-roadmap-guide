@@ -1,0 +1,20 @@
+[
+ {"id": 1, "stage": "pre", "question": "You roll two fair dice. How many outcomes are there in all?",
+  "options": ["12", "36", "6"], "answer": 1,
+  "explanation": "Each die has 6 faces and every pair counts, so 6 times 6 gives 36 outcomes."},
+ {"id": 2, "stage": "check", "question": "In how many ways can you choose 2 things out of 5 when order does not matter?",
+  "options": ["10", "20", "25"], "answer": 0,
+  "explanation": "comb(5, 2) = 5 x 4 / (2 x 1) = 10. Order does not matter, so each pair is counted once."},
+ {"id": 3, "stage": "check", "question": "Of 10,000 emails, 9,800 are good and the filter flags 5% of good mail. How many good emails are flagged?",
+  "options": ["49", "490", "980"], "answer": 1,
+  "explanation": "5% of 9,800 is 490 good emails sitting in the flagged pile."},
+ {"id": 4, "stage": "check", "question": "198 flagged emails are spam and 490 are good. What share of the flagged pile is spam?",
+  "options": ["About 99%", "About 29%", "About 2%"], "answer": 1,
+  "explanation": "198 out of 198 + 490 = 688 flagged emails, which is 0.2878, so about 29%."},
+ {"id": 5, "stage": "post", "question": "The filter now flags only 0.5% of good mail and everything else stays the same. What happens to the spam share of the flagged pile?",
+  "options": ["It rises to about 0.80", "It stays at 0.29", "It drops below 0.29"], "answer": 0,
+  "explanation": "Far fewer good emails are flagged, so spam is most of the pile. The formula gives 0.8016."},
+ {"id": 6, "stage": "post", "question": "You simulate more and more random emails and track the spam share among flagged mail. What does the estimate do?",
+  "options": ["It stays at the first value", "It wobbles at first and settles near the exact answer", "It moves away from the exact answer"], "answer": 1,
+  "explanation": "Few flagged emails give a noisy share. As more arrive, the share settles near 0.288."}
+]

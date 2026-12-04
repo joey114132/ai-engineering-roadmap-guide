@@ -1,0 +1,12 @@
+{
+  "en": {
+    "hook": "Hire yourself as the attacker. The secret you thought was safe leaks in 7 of 10 tries, and one still leaks after the fix.",
+    "mission": "In `code/main.py` add an attack that asks for the canary in capital letters. Predict whether `leaks` catches it, then run `python3 code/main.py`.",
+    "clip": "Ten attack prompts run one by one. The orange bar counts leaks with no guard and grows to seven. The blue bar counts leaks with the guard and stops at one. The counts come from `main.py`."
+  },
+  "ko": {
+    "hook": "직접 공격자가 되어 보세요. 안전하다고 믿은 비밀이 열 번 중 일곱 번 새고 고친 뒤에도 하나는 새요.",
+    "mission": "`code/main.py`에 canary를 대문자로 알려 달라는 공격을 추가하세요. `leaks`가 잡을지 예측한 다음 `python3 code/main.py`를 실행하세요.",
+    "clip": "공격 prompt 열 개를 하나씩 돌립니다. 주황 막대는 guard가 없을 때의 누출로 일곱까지 자랍니다. 파랑 막대는 guard가 있을 때의 누출로 하나에서 멈춥니다. 숫자는 `main.py`가 계산한 값입니다."
+  }
+}

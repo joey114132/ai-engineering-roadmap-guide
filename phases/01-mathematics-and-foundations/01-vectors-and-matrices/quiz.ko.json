@@ -1,0 +1,74 @@
+[
+ {
+  "id": 1,
+  "stage": "pre",
+  "question": "행렬에 vector를 곱하면 무엇이 나옵니까?",
+  "options": [
+   "숫자 하나",
+   "다른 vector",
+   "더 큰 행렬"
+  ],
+  "answer": 1,
+  "explanation": "행렬의 각 행과 vector의 내적이 출력 숫자 하나가 되므로 행마다 숫자가 하나씩 있는 새 vector가 나옵니다."
+ },
+ {
+  "id": 2,
+  "stage": "check",
+  "question": "행렬이 3행 2열입니다. 어떤 vector에 작용할 수 있고 무엇이 나옵니까?",
+  "options": [
+   "길이 3인 vector에 작용하고 길이 2인 vector가 나온다",
+   "길이 2인 vector에 작용하고 길이 3인 vector가 나온다",
+   "길이는 상관없고 길이 3인 vector가 나온다"
+  ],
+  "answer": 1,
+  "explanation": "각 행과 vector를 내적하므로 vector에는 열마다 숫자가 하나씩 필요하고 그 수는 2입니다. 결과에는 행마다 숫자가 하나씩 있으므로 3입니다."
+ },
+ {
+  "id": 3,
+  "stage": "check",
+  "question": "행렬의 eigenvector는 무엇입니까?",
+  "options": [
+   "행렬이 0으로 보내는 vector",
+   "행렬이 가장 큰 각도로 돌리는 vector",
+   "행렬이 늘리기만 해서 자기 직선 위에 머무는 화살표"
+  ],
+  "answer": 2,
+  "explanation": "eigenvector는 출발한 직선 위에 그대로 나옵니다. 행렬은 그 길이만 eigenvalue만큼 바꿉니다."
+ },
+ {
+  "id": 4,
+  "stage": "check",
+  "question": "이 레슨의 행렬은 화살표 (1, 1)을 eigenvalue 2만큼 늘립니다. 화살표 끝은 어디에 닿습니까?",
+  "options": [
+   "(2, 2)",
+   "(1.5, 0.5)",
+   "(1, 1)"
+  ],
+  "answer": 0,
+  "explanation": "v = (1, 1)에서 Av = 2v이므로 끝은 같은 직선을 따라 두 배 멀리 (2, 2)로 갑니다."
+ },
+ {
+  "id": 5,
+  "stage": "post",
+  "question": "이 레슨의 행렬을 화살표에 계속 되풀이해서 적용하면 화살표는 어느 쪽으로 기웁니까?",
+  "options": [
+   "(1, -1) 쪽",
+   "(1, 1) 쪽",
+   "처음 자리에 그대로 있다"
+  ],
+  "answer": 1,
+  "explanation": "한 번 적용할 때마다 (1, 1) 방향 성분은 두 배가 되고 (1, -1) 방향 성분은 그대로여서 화살표는 (1, 1)에 점점 가까워집니다."
+ },
+ {
+  "id": 6,
+  "stage": "post",
+  "question": "layer 하나는 행렬 B를 쓰고 layer 둘은 행렬 A를 씁니다. 두 단계를 한 번에 하는 행렬은 무엇입니까?",
+  "options": [
+   "B 곱하기 A",
+   "A 곱하기 B",
+   "A 더하기 B"
+  ],
+  "answer": 1,
+  "explanation": "vector가 B를 먼저 만나므로 A는 B의 결과에 곱해집니다. 그래서 A 곱하기 B이고 AB는 BA와 다르므로 순서가 중요합니다."
+ }
+]

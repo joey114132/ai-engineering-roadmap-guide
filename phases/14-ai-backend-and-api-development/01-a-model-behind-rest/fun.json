@@ -1,0 +1,12 @@
+{
+  "en": {
+    "hook": "A good API does not just fail. It tells the caller exactly what to change, and the status code is the first word of that message.",
+    "mission": "In `code/main.py` add `DELETE /predictions/1`. Decide which codes it can return, then run `python3 code/main.py`.",
+    "clip": "Nine requests arrive one by one and each gets a status code. Green ones worked, orange ones need the caller to fix something. The tally comes from `main.py`."
+  },
+  "ko": {
+    "hook": "좋은 API는 그냥 실패하지 않아요. 호출한 쪽에게 무엇을 바꿔야 하는지 알려 주고 status code는 그 메시지의 첫 낱말이에요.",
+    "mission": "`code/main.py`에 `DELETE /predictions/1`을 더하세요. 어떤 code를 돌려줄 수 있는지 정한 다음 `python3 code/main.py`를 실행해 보세요.",
+    "clip": "요청 아홉 개가 하나씩 들어오고 각각 status code를 받습니다. 초록은 성공이고 주황은 호출한 쪽이 고쳐야 합니다. 집계는 `main.py`에서 나온 값입니다."
+  }
+}

@@ -1,0 +1,74 @@
+[
+ {
+  "id": 1,
+  "stage": "pre",
+  "question": "검색하기 전에 긴 문서를 chunk로 자르는 이유는 무엇입니까?",
+  "options": [
+   "모델이 파일의 나머지를 잊게 하려고",
+   "조각마다 질문과 비교할 수 있고 prompt에 들어갈 만큼 작게 하려고",
+   "파일이 디스크를 더 차지하게 하려고"
+  ],
+  "answer": 1,
+  "explanation": "chunk는 embedding하고 질문과 비교할 수 있을 만큼 작고 다른 조각과 함께 prompt에 들어갈 만큼 작은 조각입니다."
+ },
+ {
+  "id": 2,
+  "stage": "check",
+  "question": "크기 75와 overlap 15에서 고정 길이 자르기는 문장을 몇 개 가르고 문장 단위 묶기는 몇 개 가릅니까?",
+  "options": [
+   "고정 길이는 0개 문장 단위는 2개",
+   "고정 길이는 2개 문장 단위는 0개",
+   "둘 다 2개"
+  ],
+  "answer": 1,
+  "explanation": "고정 길이 자르기는 문장 두 개의 안쪽에 떨어집니다. 문장 단위 묶기는 문장을 통째로만 넣으므로 가르는 문장이 없습니다."
+ },
+ {
+  "id": 3,
+  "stage": "check",
+  "question": "overlap은 무엇을 합니까?",
+  "options": [
+   "이웃한 chunk에 글을 반복해 넣어서 자르는 자리 근처 문장이 온전히 남을 수 있게 한다",
+   "중복된 문장을 지운다",
+   "chunk 크기를 두 배로 만든다"
+  ],
+  "answer": 0,
+  "explanation": "overlap은 이웃한 chunk가 가장자리를 함께 가지게 해서 한 chunk에서 잘린 문장이 다음 chunk에는 온전히 나올 수 있게 합니다."
+ },
+ {
+  "id": 4,
+  "stage": "check",
+  "question": "두 embedding의 길이가 모두 1입니다. cosine similarity는 어떻게 구합니까?",
+  "options": [
+   "하나에서 다른 하나를 뺀다",
+   "둘이 공유하는 글자를 센다",
+   "두 vector의 내적을 구한다"
+  ],
+  "answer": 2,
+  "explanation": "길이가 1인 vector에서는 내적이 두 vector 사이 각도의 cosine과 같으므로 따로 나눌 필요가 없습니다."
+ },
+ {
+  "id": 5,
+  "stage": "post",
+  "question": "빌리는 책 수를 묻는 질문에서 어느 최고 chunk의 점수가 더 높고 그 이유는 무엇입니까?",
+  "options": [
+   "고정 길이 chunk의 0.48 더 길기 때문",
+   "둘 다 0.60으로 같다",
+   "문장 단위 chunk의 0.71 답 문장이 온전하기 때문"
+  ],
+  "answer": 2,
+  "explanation": "문장 단위 chunk는 답 문장 전체를 담아 0.71입니다. 고정 길이 chunk는 문장 중간에서 시작해 0.48입니다."
+ },
+ {
+  "id": 6,
+  "stage": "post",
+  "question": "검색이 자꾸 답의 절반만 돌려줍니다. 가장 먼저 무엇을 해 봅니까?",
+  "options": [
+   "문장이 끝나는 곳에서 자르거나 overlap을 늘린다",
+   "질문을 더 길게 쓴다",
+   "가장 짧은 chunk를 지운다"
+  ],
+  "answer": 0,
+  "explanation": "절반짜리 답은 답 문장을 가르는 자르기에서 나옵니다. 문장 끝에서 자르거나 overlap을 주면 문장이 온전히 남습니다."
+ }
+]

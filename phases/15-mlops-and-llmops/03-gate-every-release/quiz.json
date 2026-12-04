@@ -1,0 +1,74 @@
+[
+ {
+  "id": 1,
+  "stage": "pre",
+  "question": "Why compare a new model with the current one on the same examples?",
+  "options": [
+   "So the two scores can be compared fairly",
+   "So the new model trains faster",
+   "So the old model can be deleted"
+  ],
+  "answer": 0,
+  "explanation": "Different examples give different scores for reasons unrelated to the model. The same set keeps the comparison fair."
+ },
+ {
+  "id": 2,
+  "stage": "check",
+  "question": "The majority-tuned candidate has overall 0.795 against a baseline of 0.787. Why is it blocked?",
+  "options": [
+   "Its rare slice fell from 0.738 to 0.625",
+   "Its overall score is too high",
+   "Its common slice fell"
+  ],
+  "answer": 0,
+  "explanation": "The average rose a little, but the rare slice dropped by 0.113, far more than the 0.03 allowed. The average hid the damage."
+ },
+ {
+  "id": 3,
+  "stage": "check",
+  "question": "What does run_ci return for a blocked candidate?",
+  "options": [
+   "0",
+   "1",
+   "The overall score"
+  ],
+  "answer": 1,
+  "explanation": "A non-zero exit code is how CI knows to stop. The lesson returns 1 for a block and 0 for a pass."
+ },
+ {
+  "id": 4,
+  "stage": "check",
+  "question": "Why does the rare slice get a wider tolerance of 0.03 than the overall tolerance of 0.01?",
+  "options": [
+   "Rare examples matter less",
+   "One example moves a small slice more, so noise is larger",
+   "The golden set has no rare examples"
+  ],
+  "answer": 1,
+  "explanation": "One example moves the rare score by 0.0125 but the overall score by 0.0025, so a small slice needs more room before a flip counts as a real drop."
+ },
+ {
+  "id": 5,
+  "stage": "post",
+  "question": "The over-tuned candidate has the best rare score, 0.875. Is it released?",
+  "options": [
+   "Yes, the best slice decides",
+   "No, its overall and common scores fell below the baseline",
+   "Yes, ties are allowed"
+  ],
+  "answer": 1,
+  "explanation": "Its overall score is 0.703 against 0.787, and its common slice is 0.659 against 0.800. A gate blocks a drop in any group."
+ },
+ {
+  "id": 6,
+  "stage": "post",
+  "question": "The majority-tuned candidate fixes 40 examples and breaks 37. By how much does overall accuracy change?",
+  "options": [
+   "It rises by 3 / 400",
+   "It falls by 3 / 400",
+   "It does not change"
+  ],
+  "answer": 0,
+  "explanation": "Net change is fixed minus broken, which is 3 examples out of 400. The 37 broken examples are why you read the slices, not only the total."
+ }
+]

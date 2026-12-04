@@ -1,0 +1,12 @@
+{
+  "en": {
+    "hook": "A new model beats the old one on average, and still hurts the users who matter most. A gate checks the slices before the deploy, not after the complaints.",
+    "mission": "In `code/main.py` add a candidate `threshold_model(0.4, 1.0)`. Predict whether the gate passes it, then run `python3 code/main.py`.",
+    "clip": "Three candidates are scored in turn against dashed baseline lines. A bar that falls below its line turns orange, and the verdict reads PASS or BLOCKED. The numbers come from `main.py`."
+  },
+  "ko": {
+    "hook": "새 모델이 평균으로는 옛 모델을 이기는데 가장 중요한 사용자를 해칠 수 있어요. gate는 불만이 오고 나서가 아니라 배포 전에 slice를 확인해요.",
+    "mission": "`code/main.py`에 후보 `threshold_model(0.4, 1.0)`을 더하세요. gate가 통과시킬지 예측한 다음 `python3 code/main.py`를 실행하세요.",
+    "clip": "후보 세 개가 차례로 점선 baseline과 비교되어 점수를 받습니다. 선 아래로 떨어진 막대는 주황색이 되고 판정은 PASS 또는 BLOCKED로 나옵니다. 숫자는 `main.py`가 계산한 값입니다."
+  }
+}

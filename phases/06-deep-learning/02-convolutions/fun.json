@@ -1,0 +1,12 @@
+{
+  "en": {
+    "hook": "One tiny stencil, nine numbers, and it finds every vertical edge in the picture.",
+    "mission": "In `code/main.py` run `conv2d(IMG, V.T)` and predict which edges light up before you look at the numbers.",
+    "clip": "A blue window slides over an image with a bright square, left to right and top to bottom. At each stop the window is multiplied by the kernel and one cell of the feature map fills in. The score under the picture comes from `main.py`."
+  },
+  "ko": {
+    "hook": "숫자 아홉 개짜리 작은 스텐실 하나가 그림의 세로 가장자리를 전부 찾아내요.",
+    "mission": "`code/main.py`에서 `conv2d(IMG, V.T)`를 실행하고 숫자를 보기 전에 어떤 가장자리가 밝아질지 예측하세요.",
+    "clip": "파란 창이 밝은 정사각형이 있는 이미지 위를 왼쪽에서 오른쪽 위에서 아래로 밀립니다. 멈출 때마다 창에 kernel을 곱해서 feature map의 한 칸이 채워집니다. 그림 아래 점수는 `main.py`가 계산한 값입니다."
+  }
+}

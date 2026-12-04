@@ -1,0 +1,12 @@
+{
+  "en": {
+    "hook": "Run the same data through a pipeline twice and nothing doubles. That is the whole trick: keep the raw copy and rebuild the rest.",
+    "mission": "In `code/main.py` add a line with an amount of `-2` to `RAW_CSV`. Predict the rejected count, then run `python3 code/main.py`.",
+    "clip": "Six raw purchase rows sit on the left. Copies slide across the SQL gate, the row with the bad amount turns red and drops out, and four daily totals build up on the right. The counts at the end come from `main.py`."
+  },
+  "ko": {
+    "hook": "같은 데이터를 pipeline에 두 번 넣어도 아무것도 두 배가 되지 않아요. 원본 사본을 남기고 나머지를 다시 만들면 끝이에요.",
+    "mission": "`code/main.py`의 `RAW_CSV`에 금액이 `-2`인 줄을 더하세요. 거절되는 행 수를 예측한 다음 `python3 code/main.py`를 실행하세요.",
+    "clip": "왼쪽에 원본 구매 행 여섯 개가 있습니다. 복사본이 SQL 관문을 건너가고 금액이 잘못된 행은 붉게 변하며 떨어져 나가고 오른쪽에 일별 합계 네 개가 쌓입니다. 끝에 나오는 개수는 `main.py`가 계산한 값입니다."
+  }
+}

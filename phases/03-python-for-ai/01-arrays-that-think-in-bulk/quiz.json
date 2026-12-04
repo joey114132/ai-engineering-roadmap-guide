@@ -1,0 +1,20 @@
+[
+ {"id": 1, "stage": "pre", "question": "A teacher subtracts the class average from every mark with one instruction. What is this like in an array?",
+  "options": ["A loop written by hand", "One operation applied to every row at once", "Sorting the marks"], "answer": 1,
+  "explanation": "Arrays apply one instruction to a whole table, so no per-row code is needed."},
+ {"id": 2, "stage": "check", "question": "Can shapes (6, 2) and (2,) be combined by broadcasting, and what is the result shape?",
+  "options": ["No, the sizes differ", "Yes, the result is (6, 2)", "Yes, the result is (2,)"], "answer": 1,
+  "explanation": "Lined up from the right, 2 matches 2 and the missing size is stretched, so the result is (6, 2)."},
+ {"id": 3, "stage": "check", "question": "Can shapes (3,) and (4,) be combined?",
+  "options": ["Yes, the shorter one is padded", "No, 3 and 4 are neither equal nor 1", "Yes, the result is (4,)"], "answer": 1,
+  "explanation": "Each pair of sizes must be equal or one of them 1. 3 against 4 is neither, so it is a shape error."},
+ {"id": 4, "stage": "check", "question": "In the six-email data, which email is nearest to email 0 in raw units, and why?",
+  "options": ["Email 2, because its links match", "Email 1, because length dominates the distance", "Email 5, because it is longest"], "answer": 1,
+  "explanation": "Length differs by 5 for email 1 and by 70 for email 2, while links are small numbers, so email 1 wins by 9.43 against 70."},
+ {"id": 5, "stage": "post", "question": "After standardizing both columns, which email is nearest to email 0?",
+  "options": ["Email 1", "Email 2", "Email 3"], "answer": 1,
+  "explanation": "Now 8 links count as 2.7 spreads, so email 1 is 2.68 away and email 2 only 0.57."},
+ {"id": 6, "stage": "post", "question": "You compute X - X.mean(axis=1) on a (6, 2) array and get an error. What fixes it?",
+  "options": ["Use keepdims=True so the mean has shape (6, 1)", "Use a for loop", "Transpose X twice"], "answer": 0,
+  "explanation": "The row means have shape (6,), which does not line up with (6, 2). Keeping the dimension makes it (6, 1), which stretches across the columns."}
+]

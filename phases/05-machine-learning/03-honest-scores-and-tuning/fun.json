@@ -1,0 +1,12 @@
+{
+  "en": {
+    "hook": "Pick the best of 300 random guessers and it scores 80%. Test it on new rows and it falls to 50%. Peeking made luck look like skill.",
+    "mission": "In `code/main.py` call `cv_error(xd, yd, 4, k=3)` and compare it with `k=5`. Predict which is larger before you run it.",
+    "clip": "A grey dot cloud with a blue curve on top, and two error lines below. As the degree climbs from 1 to 9 the curve bends to hug the dots, the blue training line flattens, and the orange validation line bottoms out at degree 4 before shooting up."
+  },
+  "ko": {
+    "hook": "무작위 추측기 300개 중 최고를 고르면 80점이 나와요. 새 행으로 시험하면 50점으로 떨어져요. 엿보기가 운을 실력처럼 보이게 했어요.",
+    "mission": "`code/main.py`에서 `cv_error(xd, yd, 4, k=3)`을 부르고 `k=5`와 비교하세요. 돌리기 전에 어느 쪽이 클지 예측하세요.",
+    "clip": "회색 점 구름 위에 파란 곡선이 있고 아래에는 오차선 두 개가 있습니다. 차수가 1에서 9로 오르면 곡선이 점에 붙도록 휘고 파란 훈련선은 평평해지며 주황 검증선은 차수 4에서 바닥을 찍은 뒤 치솟습니다."
+  }
+}

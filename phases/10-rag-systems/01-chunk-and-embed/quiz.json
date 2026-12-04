@@ -1,0 +1,74 @@
+[
+ {
+  "id": 1,
+  "stage": "pre",
+  "question": "Why cut a long document into chunks before searching it?",
+  "options": [
+   "So the model forgets the rest of the file",
+   "So each passage is small enough to compare with a question and fit into a prompt",
+   "So the file takes more disk space"
+  ],
+  "answer": 1,
+  "explanation": "A chunk is a passage small enough to embed and compare with a question, and small enough to fit into a prompt with others."
+ },
+ {
+  "id": 2,
+  "stage": "check",
+  "question": "With size 75 and overlap 15, how many sentences does fixed-size cutting split, and how many does whole-sentence packing split?",
+  "options": [
+   "Fixed splits 0 and packing splits 2",
+   "Fixed splits 2 and packing splits 0",
+   "Both split 2"
+  ],
+  "answer": 1,
+  "explanation": "The fixed cut lands inside two sentences. Packing adds whole sentences only, so it splits none."
+ },
+ {
+  "id": 3,
+  "stage": "check",
+  "question": "What does overlap do?",
+  "options": [
+   "It repeats text in neighbouring chunks, so a sentence near a cut may survive whole",
+   "It removes duplicate sentences",
+   "It doubles the chunk size"
+  ],
+  "answer": 0,
+  "explanation": "Overlap makes neighbouring chunks share their edges, so a sentence cut in one chunk can appear whole in the next."
+ },
+ {
+  "id": 4,
+  "stage": "check",
+  "question": "Two embeddings both have length one. How do you get their cosine similarity?",
+  "options": [
+   "Subtract one from the other",
+   "Count the letters they share",
+   "Take their dot product"
+  ],
+  "answer": 2,
+  "explanation": "For unit vectors the dot product equals the cosine of the angle between them, so no extra division is needed."
+ },
+ {
+  "id": 5,
+  "stage": "post",
+  "question": "For the question about borrowing, which best chunk scores higher, and why?",
+  "options": [
+   "The fixed-size chunk, 0.48, because it is longer",
+   "Both tie at 0.60",
+   "The whole-sentence chunk, 0.71, because the answer sentence is intact"
+  ],
+  "answer": 2,
+  "explanation": "The sentence chunk holds the whole answer sentence and scores 0.71. The fixed chunk starts mid-sentence and scores 0.48."
+ },
+ {
+  "id": 6,
+  "stage": "post",
+  "question": "Your search keeps returning half an answer. What do you try first?",
+  "options": [
+   "Cut at sentence ends or raise the overlap",
+   "Use a longer question",
+   "Delete the shortest chunks"
+  ],
+  "answer": 0,
+  "explanation": "Half answers come from cuts through the answer sentence. Moving the cuts to sentence ends, or overlapping, keeps it whole."
+ }
+]

@@ -1,0 +1,74 @@
+[
+ {
+  "id": 1,
+  "stage": "pre",
+  "question": "Why compare a recommender with a 'most popular' list?",
+  "options": [
+   "It is the fastest model",
+   "It shows whether the model adds anything beyond what everyone likes",
+   "It is required by law"
+  ],
+  "answer": 1,
+  "explanation": "If a model cannot beat the popularity list, personal tastes are adding nothing."
+ },
+ {
+  "id": 2,
+  "stage": "check",
+  "question": "What does the hold-out do?",
+  "options": [
+   "Hides one liked item per user so it can be used as a test",
+   "Deletes users with few likes",
+   "Removes popular items"
+  ],
+  "answer": 0,
+  "explanation": "The hidden item is the answer key. The model must find it without seeing it."
+ },
+ {
+  "id": 3,
+  "stage": "check",
+  "question": "At top 10, how many of the 289 hidden items does item-item hit?",
+  "options": [
+   "126",
+   "174",
+   "119"
+  ],
+  "answer": 1,
+  "explanation": "Item-item hits 174, which is 0.60. Popularity hits 126 and plain SVD hits 119."
+ },
+ {
+  "id": 4,
+  "stage": "check",
+  "question": "How do popularity and item-item compare at top 5?",
+  "options": [
+   "Item-item is far ahead",
+   "They are almost tied: 102 and 104 hits",
+   "Popularity is far ahead"
+  ],
+  "answer": 1,
+  "explanation": "The gap at top 5 is 2 hits out of 289, well inside the noise of about 0.03."
+ },
+ {
+  "id": 5,
+  "stage": "post",
+  "question": "Why is a seen item masked with minus infinity before choosing the top items?",
+  "options": [
+   "So users are never recommended what they already liked",
+   "To speed up sorting",
+   "To raise the hit rate on purpose"
+  ],
+  "answer": 0,
+  "explanation": "A liked item scores high but is useless as a recommendation, so it is excluded."
+ },
+ {
+  "id": 6,
+  "stage": "post",
+  "question": "What happens to a user with no likes?",
+  "options": [
+   "They get an empty list",
+   "They get the popularity list",
+   "They get a random list"
+  ],
+  "answer": 1,
+  "explanation": "Their scores are all zero, so top_k falls back to popularity for them."
+ }
+]

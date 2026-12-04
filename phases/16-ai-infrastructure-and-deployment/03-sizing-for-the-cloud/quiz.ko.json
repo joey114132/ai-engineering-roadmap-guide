@@ -1,0 +1,74 @@
+[
+ {
+  "id": 1,
+  "stage": "pre",
+  "question": "트래픽은 밤에 초당 100개이고 낮 12시에 500개입니다. 낮 12시에 맞춰 용량을 잡으면 무엇을 치릅니까?",
+  "options": [
+   "낮에 놓치는 요청",
+   "밤에 노는 기계 값",
+   "느린 코드"
+  ],
+  "answer": 1,
+  "explanation": "낮 12시 용량이면 낮에는 충분해서 놓치는 요청이 없습니다. 같은 기계 값을 밤새 내는 것이 대가입니다."
+ },
+ {
+  "id": 2,
+  "stage": "check",
+  "question": "하루 평균에 맞춰 잡으면 비용이 120입니다. 무엇이 문제입니까?",
+  "options": [
+   "요청의 27.2퍼센트를 놓칩니다",
+   "피크에 맞추는 것보다 비쌉니다",
+   "reserved로 못 잡습니다"
+  ],
+  "answer": 0,
+  "explanation": "낮 12시에는 부하가 평균 용량을 크게 넘어서 요청의 4분의 1이 넘게 처리할 instance를 못 찾습니다."
+ },
+ {
+  "id": 3,
+  "stage": "check",
+  "question": "지난 시간의 부하를 읽는 autoscaler가 요청을 일부 놓치는 이유는 무엇입니까?",
+  "options": [
+   "항상 용량이 넘쳐서입니다",
+   "부하가 뛰면 용량이 아직 이전 시간에 맞춰져 있어서입니다",
+   "headroom을 무시해서입니다"
+  ],
+  "answer": 1,
+  "explanation": "과거에 반응하기 때문입니다. 아침에 오르는 동안 부하가 지난 시간보다 높아서 용량이 한 번 모자랍니다."
+ },
+ {
+  "id": 4,
+  "stage": "check",
+  "question": "장난감 가격이 on demand 1.0이고 reserved 0.6일 때 instance를 reserved로 잡는 것은 언제 이득입니까?",
+  "options": [
+   "하루의 60퍼센트가 넘게 바쁠 때",
+   "언제나",
+   "밤에만"
+  ],
+  "answer": 0,
+  "explanation": "reserved instance는 매시간 0.6을 냅니다. 시간 단위로 빌리는 쪽이 더 싼 경우는 하루의 60퍼센트보다 덜 바쁠 때뿐입니다."
+ },
+ {
+  "id": 5,
+  "stage": "post",
+  "question": "autoscaling 위에 instance 2대를 reserved로 잡자 비용이 143에서 123.8로 줄었습니다. 놓친 요청은 어떻게 됐습니까?",
+  "options": [
+   "늘었습니다",
+   "1.9퍼센트 그대로입니다",
+   "0이 됐습니다"
+  ],
+  "answer": 1,
+  "explanation": "reserved instance는 scaler가 어차피 켰을 instance를 대신합니다. 시간별 용량이 같아서 가격만 내려갑니다."
+ },
+ {
+  "id": 6,
+  "stage": "post",
+  "question": "이 모델에서 피크용 instance 10대를 모두 reserved로 잡는 것과 on demand autoscaling 중 어느 쪽이 쌉니까?",
+  "options": [
+   "10대 모두 reserved",
+   "on demand autoscaling",
+   "같습니다"
+  ],
+  "answer": 1,
+  "explanation": "10대를 reserved로 잡으면 144이고 on demand autoscaling은 143입니다. 피크용 instance 대부분이 밤에 놀기 때문입니다."
+ }
+]

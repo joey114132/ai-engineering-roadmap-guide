@@ -1,0 +1,12 @@
+{
+  "en": {
+    "hook": "Scale a column with the test rows included and the test looks closer to training than it is. The leak is invisible in the score.",
+    "mission": "In `code/main.py` call `split(len(AGE), seed=1)` in `__main__`. Predict whether the honest and leaky test means still differ, then run it.",
+    "clip": "Twelve ages sit on a line, orange for test and blue for train. The two gaps fill with the train median, then every dot slides to a scaled line using train numbers. The test mean at the end is computed by `main.py`."
+  },
+  "ko": {
+    "hook": "test 행까지 넣고 열을 스케일하면 test가 실제보다 학습에 가까워 보여요. 그 누수는 점수에는 보이지 않아요.",
+    "mission": "`code/main.py`의 `__main__`에서 `split(len(AGE), seed=1)`을 부르세요. 정직한 test 평균과 누수된 test 평균이 여전히 다를지 예측한 다음 실행하세요.",
+    "clip": "나이 열두 개가 한 줄 위에 있고 test는 주황색 train은 파란색입니다. 빈칸 둘을 train median으로 채운 다음 모든 점이 train 숫자로 스케일된 줄로 미끄러집니다. 끝에 나오는 test 평균은 `main.py`가 계산한 값입니다."
+  }
+}

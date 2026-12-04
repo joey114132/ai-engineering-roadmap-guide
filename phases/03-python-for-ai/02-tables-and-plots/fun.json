@@ -1,0 +1,12 @@
+{
+  "en": {
+    "hook": "Two models both average eighty percent. One is steady and the other swings between bad and great. Only a picture of every run tells them apart.",
+    "mission": "In `code/main.py` change the empty score of model B to `0.50`. Predict the new mean, then run `python3 code/main.py` and compare.",
+    "clip": "Two bars of the same height show equal means for model A and model B. Then every run drops in as a dot, one pair at a time. A's dots huddle near the top of its bar, while B's land far above and far below it. The scores come from `main.py`."
+  },
+  "ko": {
+    "hook": "두 모델이 모두 평균 80퍼센트예요. 하나는 꾸준하고 다른 하나는 나쁨과 훌륭함 사이를 오가요. 모든 실행을 그린 그림만이 둘을 갈라 줘요.",
+    "mission": "`code/main.py`에서 모델 B의 빈 점수를 `0.50`으로 바꾸세요. 새 평균을 예측한 다음 `python3 code/main.py`를 실행해 비교하세요.",
+    "clip": "높이가 같은 막대 두 개가 모델 A와 모델 B의 같은 평균을 보여 줍니다. 그다음 실행이 한 쌍씩 점으로 떨어집니다. A의 점은 막대 꼭대기 가까이에 모이고 B의 점은 그 훨씬 위와 훨씬 아래에 놓입니다. 점수는 `main.py`에서 가져온 값입니다."
+  }
+}

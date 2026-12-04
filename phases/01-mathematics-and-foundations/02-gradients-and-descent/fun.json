@@ -1,0 +1,12 @@
+{
+  "en": {
+    "hook": "In fog you can only feel the tilt under your feet, and that is enough to walk to the bottom. Unless your stride is too long.",
+    "mission": "In `code/main.py` change `CURVE` to `[2.0, 20.0]`. Predict the new rate limit from `2 / max(CURVE)`, then run `python3 code/main.py` and check it.",
+    "clip": "Three balls start on the same hillside of one valley. The grey one takes small steps and is still far from the floor. The green one arrives. The orange one takes steps that are too long, so it jumps across the valley and lands higher each time. The loss under the valley is computed by `main.py`."
+  },
+  "ko": {
+    "hook": "안개 속에서는 발밑의 기울기만 느낄 수 있지만 그것만으로 바닥까지 걸어 내려갈 수 있어요. 걸음 폭이 너무 크지만 않다면요.",
+    "mission": "`code/main.py`에서 `CURVE`를 `[2.0, 20.0]`으로 바꾸세요. `2 / max(CURVE)`로 새 학습률 상한을 예측한 다음 `python3 code/main.py`를 실행해 확인하세요.",
+    "clip": "공 세 개가 한 골짜기의 같은 비탈에서 출발합니다. 회색 공은 작은 걸음으로 가서 아직 바닥에서 멉니다. 초록 공은 바닥에 도착합니다. 주황 공은 걸음이 너무 커서 골짜기를 건너뛰고 착지할 때마다 더 높아집니다. 골짜기 아래의 loss는 `main.py`가 계산한 값입니다."
+  }
+}

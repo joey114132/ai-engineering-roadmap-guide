@@ -1,0 +1,12 @@
+{
+  "en": {
+    "hook": "A language model never plans a sentence. It draws one word, then draws the next.",
+    "mission": "In `code/main.py` call `generate('the', 9, T, seed)` with T at 0.1 and at 3, and count how often a word repeats.",
+    "clip": "A sentence grows one word at a time. For each word the bars show the probabilities computed by `main.py`, and the drawn word turns orange. The text above is the sentence so far."
+  },
+  "ko": {
+    "hook": "언어 모델은 문장을 미리 계획하지 않아요. 낱말 하나를 뽑고 다음 낱말을 뽑아요.",
+    "mission": "`code/main.py`에서 `generate('the', 9, T, seed)`를 T 0.1과 3으로 호출하고 낱말이 몇 번 되풀이되는지 세어 보세요.",
+    "clip": "문장이 낱말 하나씩 자랍니다. 낱말마다 막대가 `main.py`가 계산한 확률을 보여 주고 뽑힌 낱말은 주황색으로 바뀝니다. 위의 글은 지금까지 쓴 문장입니다."
+  }
+}

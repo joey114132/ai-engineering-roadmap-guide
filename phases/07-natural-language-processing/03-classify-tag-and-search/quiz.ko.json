@@ -1,0 +1,8 @@
+[
+ {"id": 1, "stage": "pre", "question": "글 전체에 라벨 하나를 붙이는 작업은 무엇입니까?", "options": ["Classification", "Entity tagging", "순위 매기기"], "answer": 0, "explanation": "classification은 글 전체에 라벨을 붙이고 tagging은 낱말마다 붙입니다."},
+ {"id": 2, "stage": "check", "question": "naive Bayes에서 모든 세기에 1을 더하는 이유는 무엇입니까?", "options": ["모델을 빠르게 하려고", "어떤 라벨과 한 번도 같이 안 나온 낱말이 그 라벨의 확률을 0으로 만들지 않게 하려고", "라벨을 정렬하려고"], "answer": 1, "explanation": "더하지 않으면 처음 보는 낱말 하나가 라벨 전체를 0으로 만듭니다."},
+ {"id": 3, "stage": "check", "question": "분류기는 시험 티켓 6개 중 몇 개를 맞힙니까?", "options": ["3개", "4개", "6개"], "answer": 2, "explanation": "시험 티켓 6개 모두 올바르게 분류됩니다."},
+ {"id": 4, "stage": "check", "question": "문서가 6개일 때 idf 가중치가 더 큰 낱말은 무엇입니까?", "options": ["the, 1.34", "refund, 2.25", "둘이 같다"], "answer": 1, "explanation": "더 드문 refund는 2.25이고 the는 1.34입니다."},
+ {"id": 5, "stage": "post", "question": "질의 'get my money back'은 문서와 겹치는 낱말이 없습니다. TF-IDF 검색은 무엇을 돌려줍니까?", "options": ["모든 점수가 0", "refund 문서가 맨 위", "오류"], "answer": 0, "explanation": "겹치는 낱말이 없으면 모든 cosine이 0입니다. 뜻으로 찾으려면 embedding이 필요합니다."},
+ {"id": 6, "stage": "post", "question": "tagger는 처음 보는 이름 Lena를 어떻게 찾습니까?", "options": ["목록에서 Lena를 찾는다", "대문자 여부와 앞 낱말 같은 단서를 쓴다", "무작위로 찍는다"], "answer": 1, "explanation": "이런 자리에서 대문자로 시작하는 낱말은 대개 사람이었다고 배웠기 때문에 처음 보는 이름도 태그가 붙습니다."}
+]

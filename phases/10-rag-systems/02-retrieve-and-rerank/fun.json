@@ -1,0 +1,12 @@
+{
+  "en": {
+    "hook": "Ask for error E1234 and a meaning search hands you a different error. A keyword search finds the right page but misses synonyms.",
+    "mission": "In `code/main.py` change `QUERY` to \"pump pressure\" and run `python3 code/main.py`. Which of the four lists changed most?",
+    "clip": "Seven passages slide between four orders. Doc 3 (a different code) leads the meaning list, doc 0 leads the keyword list, fusion ties them, and the reranker puts doc 0 on top. The orders come from `main.py`."
+  },
+  "ko": {
+    "hook": "에러 E1234를 물으면 뜻 검색은 다른 에러를 내밀고 키워드 검색은 맞는 페이지를 찾지만 동의어는 놓쳐요.",
+    "mission": "`code/main.py`에서 `QUERY`를 \"pump pressure\"로 바꾸고 `python3 code/main.py`를 실행하세요. 네 목록 중 어느 것이 가장 크게 달라졌나요?",
+    "clip": "글 일곱 개가 네 가지 순서 사이를 미끄러집니다. 뜻 목록은 다른 코드의 문서 3이 이끌고 키워드 목록은 문서 0이 이끌며 fusion은 둘을 동점으로 두고 reranker가 문서 0을 맨 위에 올립니다. 순서는 `main.py`가 계산한 값입니다."
+  }
+}

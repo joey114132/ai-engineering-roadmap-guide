@@ -1,0 +1,74 @@
+[
+ {
+  "id": 1,
+  "stage": "pre",
+  "question": "시험 점수를 공부 시간으로 예측하는 일은 어떤 종류일까요?",
+  "options": [
+   "Classification",
+   "Clustering",
+   "Regression"
+  ],
+  "answer": 2,
+  "explanation": "답이 숫자이므로 regression입니다. classification은 범주를 고릅니다."
+ },
+ {
+  "id": 2,
+  "stage": "check",
+  "question": "맞춘 직선의 오차는 0.14이고 평균만 말하는 경우는 1.74입니다. 직선의 오차는 약 몇 배 작을까요?",
+  "options": [
+   "2배",
+   "12배",
+   "120배"
+  ],
+  "answer": 1,
+  "explanation": "1.74를 0.14로 나누면 약 12이므로 직선이 오차를 약 12배 줄입니다."
+ },
+ {
+  "id": 3,
+  "stage": "check",
+  "question": "점 하나가 결정 경계 위에 정확히 놓여 있습니다. sigmoid는 몇 확률을 줄까요?",
+  "options": [
+   "0.5",
+   "0",
+   "1"
+  ],
+  "answer": 0,
+  "explanation": "경계 위에서는 점수가 0이고 0의 sigmoid는 0.5입니다."
+ },
+ {
+  "id": 4,
+  "stage": "check",
+  "question": "threshold를 0.5에서 0.3으로 낮춥니다. recall은 어떻게 될까요?",
+  "options": [
+   "항상 내려간다",
+   "그대로다",
+   "절대 내려가지 않는다"
+  ],
+  "answer": 2,
+  "explanation": "threshold를 낮추면 class 1로 부르는 행이 늘어서 recall은 그대로이거나 오릅니다. 정확도는 내려갈 수 있습니다."
+ },
+ {
+  "id": 5,
+  "stage": "post",
+  "question": "두 범주가 같은 수라서 한쪽만 찍으면 0.50입니다. 모델이 0.96을 얻었습니다. 무엇을 뜻할까요?",
+  "options": [
+   "모델이 완벽하다",
+   "모델이 baseline을 이긴다",
+   "baseline이 틀렸다"
+  ],
+  "answer": 1,
+  "explanation": "0.96은 baseline 0.50보다 훨씬 높아서 모델이 무언가를 배웠다는 뜻입니다. 100개 중 4개는 여전히 틀리므로 완벽하지는 않습니다."
+ },
+ {
+  "id": 6,
+  "stage": "post",
+  "question": "lr이 너무 크면 gradient descent의 오차가 걸음마다 커집니다. 왜 그럴까요?",
+  "options": [
+   "데이터에 잡음이 늘었다",
+   "baseline이 바뀌었다",
+   "걸음이 바닥을 지나쳐 버린다"
+  ],
+  "answer": 2,
+  "explanation": "한 번 고칠 때마다 가장 낮은 곳을 지나쳐 반대편 더 높은 곳에 내려앉아서 오차가 폭발합니다."
+ }
+]

@@ -1,0 +1,20 @@
+[
+ {"id": 1, "stage": "pre", "question": "식당 계산대에 낸 주문서에 음식 이름이 빠져 있어요. 어떻게 해야 할까요?",
+  "options": ["주방이 짐작해서 만들어요", "계산대가 무엇이 빠졌는지 말해 주며 돌려줘요", "아무 말 없이 버려요"], "answer": 1,
+  "explanation": "먼저 주문서를 보고 무엇이 잘못인지 말해 주는 것이 API에서 validation이 하는 일이에요."},
+ {"id": 2, "stage": "check", "question": "weights가 모두 0일 때 장난감 데이터에서 모델의 첫 loss는 얼마일까요?",
+  "options": ["0", "ln 2로 약 0.693", "1"], "answer": 1,
+  "explanation": "모든 확률이 0.5이고 예시마다 ln 2씩 들어서 평균이 0.693이에요."},
+ {"id": 3, "stage": "check", "question": "요청 {\"links\": 5}에는 느낌표 필드가 없어요. handle은 무엇을 돌려줄까요?",
+  "options": ["짐작한 값과 함께 200", "missing field: exclaims라는 오류와 함께 422", "예외를 일으켜요"], "answer": 1,
+  "explanation": "parse가 처음 빠진 필드를 짚고 handle이 그것을 예외가 아닌 422 응답으로 바꿔요."},
+ {"id": 4, "stage": "check", "question": "요청 {\"links\": 5, \"exclaims\": 1}이 spam_probability 0.9863을 돌려줘요. label은 무엇일까요?",
+  "options": ["ok", "spam", "unknown"], "answer": 1,
+  "explanation": "확률이 0.5 이상이면 label은 spam이고 0.9863은 그보다 훨씬 커요."},
+ {"id": 5, "stage": "post", "question": "client가 {\"links\": true, \"exclaims\": 1}을 보내요. Python은 true를 1로 취급해요. 꼼꼼한 API는 어떻게 해야 할까요?",
+  "options": ["링크 1개로 받아들여요", "422로 답해요. true나 false는 링크 수가 아니에요", "멈춰요"], "answer": 1,
+  "explanation": "검사가 일부러 불리언을 거절해요. Python에서는 숫자로 통과해서 client의 실수를 가리기 때문이에요."},
+ {"id": 6, "stage": "post", "question": "저장한 모델을 요청마다 말고 서버를 시작할 때 한 번만 불러오는 이유는 무엇일까요?",
+  "options": ["불러오면 weights가 바뀌어서요", "요청은 weights를 읽기만 하므로 한 번 불러오면 모두 처리해서요", "JSON은 두 번 읽을 수 없어서요"], "answer": 1,
+  "explanation": "학습은 끝났어요. 요청마다 weights를 읽기만 하므로 매번 다시 불러오면 일이 낭비돼요."}
+]

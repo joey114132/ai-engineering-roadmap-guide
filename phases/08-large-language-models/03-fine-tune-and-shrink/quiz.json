@@ -1,0 +1,20 @@
+[
+ {"id": 1, "stage": "pre", "question": "What does LoRA train?",
+  "options": ["Every weight of the model", "Two small matrices added next to a frozen layer", "Only the tokenizer"], "answer": 1,
+  "explanation": "LoRA freezes the model and trains a thin pair of matrices whose product is added to a big one."},
+ {"id": 2, "stage": "check", "question": "For one 4096 by 4096 layer and rank 8, how many numbers does LoRA train?",
+  "options": ["65,536", "16,777,216", "4,096"], "answer": 0,
+  "explanation": "Two matrices of 4096 by 8 give 2 times 4096 times 8, which is 65,536, against 16,777,216 in the full layer."},
+ {"id": 3, "stage": "check", "question": "Why does the rank 1 LoRA stall while rank 2 keeps improving in the lesson?",
+  "options": ["The true change has rank 2, which a rank 1 overlay cannot express", "Rank 1 has a smaller learning rate", "Rank 2 uses more data"], "answer": 0,
+  "explanation": "W1 is W0 plus a rank 2 change. An overlay built from rank 1 can never equal it, so the loss stops at a floor."},
+ {"id": 4, "stage": "check", "question": "A model of 7 billion weights is stored with 4 bits per weight. How much memory do the weights need?",
+  "options": ["14 GB", "7 GB", "3.5 GB"], "answer": 2,
+  "explanation": "7 billion times 4 bits is 3.5 billion bytes, or 3.5 GB. At 16 bits it is 14 GB."},
+ {"id": 5, "stage": "post", "question": "One weight of 30 sits among weights near 1. What does per-tensor 8-bit rounding do?",
+  "options": ["Nothing, since 8 bits is plenty", "Sets a coarse step from the 30, so the small weights round badly", "Drops the 30"], "answer": 1,
+  "explanation": "The step is the largest weight divided by 127, about 0.236, so small weights lose precision. The mean error is 0.061."},
+ {"id": 6, "stage": "post", "question": "What repairs the outlier problem in the lesson?",
+  "options": ["Using a separate step for each block of 64 weights", "Rounding to fewer bits", "Training LoRA longer"], "answer": 0,
+  "explanation": "Each block gets its own step, so the outlier only coarsens its own block. The mean error drops to 0.0085."}
+]

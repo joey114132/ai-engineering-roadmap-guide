@@ -1,0 +1,12 @@
+{
+  "en": {
+    "hook": "Pass a note down a line and the first message dies out. A lock on the note, or a shortcut around the line, saves it.",
+    "mission": "In `code/main.py` call `remembered(lstm_run, 24, bf=logit(0.5))`. Predict whether it beats the plain RNN, then run it.",
+    "clip": "A pulse arrives at step 1 and three curves show how much of it is left. The plain RNN curve drops to zero within a few steps. The gated cell fades slowly, and the attention weight stays near 1. All values come from `main.py`."
+  },
+  "ko": {
+    "hook": "줄을 서서 쪽지를 넘기면 처음 내용은 사라져요. 쪽지에 자물쇠를 달거나 줄을 건너뛰는 지름길을 내면 살아남아요.",
+    "mission": "`code/main.py`에서 `remembered(lstm_run, 24, bf=logit(0.5))`를 부르세요. 단순 RNN보다 나을지 예측한 다음 실행하세요.",
+    "clip": "신호가 1단계에서 도착하고 곡선 세 개가 그 신호가 얼마나 남는지 보여 줍니다. 단순 RNN 곡선은 몇 단계 안에 0으로 떨어집니다. gated cell은 천천히 흐려지고 attention weight는 1 가까이 남습니다. 모든 값은 `main.py`가 계산했습니다."
+  }
+}

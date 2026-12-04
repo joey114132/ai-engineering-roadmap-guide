@@ -1,0 +1,12 @@
+{
+  "en": {
+    "hook": "You do not have to look at every point to find the nearest ones. Look in a few well-chosen groups, then measure what you missed.",
+    "mission": "In `code/main.py` set `LISTS = 6`. Predict recall at one probe, then run `python3 code/main.py` to see.",
+    "clip": "One query opens one, two, then three lists. Opened lists light up, the orange dots are the neighbours found, and black rings are the true ones. Counts come from `main.py`."
+  },
+  "ko": {
+    "hook": "가장 가까운 점을 찾으려고 모든 점을 볼 필요는 없어요. 잘 고른 몇 그룹만 보고 놓친 것이 얼마인지 재면 돼요.",
+    "mission": "`code/main.py`에서 `LISTS = 6`으로 바꾸세요. probe 한 번의 recall을 예측한 다음 `python3 code/main.py`로 확인해 보세요.",
+    "clip": "질의 하나가 list를 한 개 두 개 세 개 엽니다. 연 list는 밝아지고 주황 점은 찾은 이웃이며 검은 고리는 진짜 이웃입니다. 개수는 `main.py`가 계산한 값입니다."
+  }
+}

@@ -1,0 +1,74 @@
+[
+ {
+  "id": 1,
+  "stage": "pre",
+  "question": "Between two API calls, what does the model remember about your chat?",
+  "options": [
+   "Everything in the conversation",
+   "Only the last message",
+   "Nothing; your app must send the history again"
+  ],
+  "answer": 2,
+  "explanation": "Each call is independent, so the app resends the history it wants the model to see."
+ },
+ {
+  "id": 2,
+  "stage": "check",
+  "question": "`trim_history` walks the messages from newest to oldest. Why?",
+  "options": [
+   "So the newest messages are kept when space runs out",
+   "So the oldest messages are kept",
+   "Because lists cannot be read forward"
+  ],
+  "answer": 0,
+  "explanation": "Recent messages matter most, so the budget is filled from the newest backwards."
+ },
+ {
+  "id": 3,
+  "stage": "check",
+  "question": "In the lesson, at which turn does the name message first drop out of what the model sees?",
+  "options": [
+   "Turn 2",
+   "Turn 4",
+   "Turn 6"
+  ],
+  "answer": 1,
+  "explanation": "At turn 4 the history has 7 messages but only 6 fit, so the first message, with the name, is out."
+ },
+ {
+  "id": 4,
+  "stage": "check",
+  "question": "What does the unpinned bot answer at turn 6?",
+  "options": [
+   "Your name is Mina.",
+   "I do not know your name.",
+   "Noted."
+  ],
+  "answer": 1,
+  "explanation": "The name message is gone from the window, so the stand-in model cannot find it."
+ },
+ {
+  "id": 5,
+  "stage": "post",
+  "question": "How does pinning the name fix the answer?",
+  "options": [
+   "It raises the limit to 200",
+   "It stores the fact in the app and adds it to the system prompt each call",
+   "It asks the model to remember harder"
+  ],
+  "answer": 1,
+  "explanation": "The system prompt is sent on every call, so a fact stored there is never trimmed."
+ },
+ {
+  "id": 6,
+  "stage": "post",
+  "question": "Why log characters in and out for each turn?",
+  "options": [
+   "To see how history size and cost grow over a chat",
+   "To make replies shorter",
+   "Because the model requires it"
+  ],
+  "answer": 0,
+  "explanation": "The JSON line shows how much was sent and kept, which is how you notice trimming and cost."
+ }
+]

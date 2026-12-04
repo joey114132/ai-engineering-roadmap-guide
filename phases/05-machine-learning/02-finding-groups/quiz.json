@@ -1,0 +1,74 @@
+[
+ {
+  "id": 1,
+  "stage": "pre",
+  "question": "What makes a method unsupervised?",
+  "options": [
+   "The data has no labels",
+   "No computer is used",
+   "The model is never tested"
+  ],
+  "answer": 0,
+  "explanation": "Unsupervised methods work on data with no answer key and look for structure on their own."
+ },
+ {
+  "id": 2,
+  "stage": "check",
+  "question": "In one k-means round, what happens right after each point picks its nearest centre?",
+  "options": [
+   "The points are deleted",
+   "k is doubled",
+   "Each centre moves to the mean of its points"
+  ],
+  "answer": 2,
+  "explanation": "k-means alternates assigning points and moving each centre to the mean of its group."
+ },
+ {
+  "id": 3,
+  "stage": "check",
+  "question": "The total distance is 1140 for k = 1, 516 for k = 2 and 105 for k = 3. What does the bend at k = 3 suggest?",
+  "options": [
+   "k must be 1",
+   "About 3 groups fit the data",
+   "The data has no structure"
+  ],
+  "answer": 1,
+  "explanation": "Going from 2 to 3 groups cuts the distance by 411, while later steps cut only a few. The bend points to 3."
+ },
+ {
+  "id": 4,
+  "stage": "check",
+  "question": "Could a k-means round ever raise the total distance?",
+  "options": [
+   "Yes, often",
+   "Only with k = 1",
+   "No, it can only stay or fall"
+  ],
+  "answer": 2,
+  "explanation": "Both moves lower or keep the distance: points pick a nearer centre and centres move to their group mean."
+ },
+ {
+  "id": 5,
+  "stage": "post",
+  "question": "PCA on a nearly flat cloud gives shares of 79.9%, 20.0% and 0.1%. How many directions are worth keeping?",
+  "options": [
+   "1",
+   "2",
+   "3"
+  ],
+  "answer": 1,
+  "explanation": "The first two carry 99.9% of the spread, so the third adds almost nothing."
+ },
+ {
+  "id": 6,
+  "stage": "post",
+  "question": "Two k-means runs start from different random centres. What can differ?",
+  "options": [
+   "The early rounds and sometimes the final groups",
+   "The data",
+   "The number of points"
+  ],
+  "answer": 0,
+  "explanation": "The start changes the path, and a bad start can land on a worse answer, so you rerun with several seeds."
+ }
+]

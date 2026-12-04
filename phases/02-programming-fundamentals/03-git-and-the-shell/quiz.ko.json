@@ -1,0 +1,20 @@
+[
+ {"id": 1, "stage": "pre", "question": "셸 명령에서 pipe 기호 |는 무엇을 할까요?",
+  "options": ["한 명령의 출력을 다음 명령에 보내요", "두 명령을 무작위로 실행해요", "출력을 파일에 저장해요"], "answer": 0,
+  "explanation": "pipe는 왼쪽 명령의 출력을 오른쪽 명령의 입력에 이어서 작은 도구를 사슬처럼 이을 수 있게 해요."},
+ {"id": 2, "stage": "check", "question": "commit의 id는 무엇이 정할까요?",
+  "options": ["명령을 입력한 시각", "파일과 부모 id와 메시지의 해시", "하나씩 올라가는 번호"], "answer": 1,
+  "explanation": "id가 내용과 부모 id의 해시라서 어디든 조금만 바뀌어도 id가 바뀌어요."},
+ {"id": 3, "stage": "check", "question": "파일의 글자 하나를 바꿨어요. 160개의 해시 비트 중 대략 몇 개가 바뀔까요?",
+  "options": ["1개", "약 80개", "160개 전부"], "answer": 1,
+  "explanation": "좋은 해시는 어떤 변경에도 비트의 절반쯤을 뒤집어서 160개 중 약 80개가 바뀌어요."},
+ {"id": 4, "stage": "check", "question": "프로젝트에 commit이 4개 있어요. 첫 commit의 메시지만 고쳤어요. commit id는 몇 개 바뀔까요?",
+  "options": ["1개", "2개", "4개 전부"], "answer": 2,
+  "explanation": "각 id에 부모 id가 들어 있어서 변화가 첫 commit에서 뒤의 모든 commit으로 이어져요."},
+ {"id": 5, "stage": "post", "question": "commit 4개 중 마지막 commit의 메시지만 고쳤어요. id는 몇 개 바뀔까요?",
+  "options": ["1개", "4개", "하나도 안 바뀌어요"], "answer": 0,
+  "explanation": "마지막 commit의 id 위에 쌓인 것이 없어서 그 id만 바뀌어요."},
+ {"id": 6, "stage": "post", "question": "바뀌지 않은 파일이 commit 두 개에 들어 있어요. 몇 번 저장될까요?",
+  "options": ["두 번", "한 번이에요. 내용으로 만든 id가 같아서요", "저장되지 않아요"], "answer": 1,
+  "explanation": "파일 id는 내용에서 나오므로 두 commit이 저장된 사본 하나를 가리켜요."}
+]

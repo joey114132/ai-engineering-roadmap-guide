@@ -1,0 +1,74 @@
+[
+ {
+  "id": 1,
+  "stage": "pre",
+  "question": "친구 여덟 명이 우편물 더미의 4분의 1씩 세고 나서 합계를 맞춥니다. 친구가 늘어도 줄지 않는 시간은 무엇입니까?",
+  "options": [
+   "한 더미 세기",
+   "합계 맞추기",
+   "더미 나눠 주기"
+  ],
+  "answer": 1,
+  "explanation": "더미를 더 나눌수록 세는 시간은 짧아집니다. 합계를 맞추려면 모두 말을 주고받아야 해서 그대로입니다."
+ },
+ {
+  "id": 2,
+  "stage": "check",
+  "question": "gradient 평균을 shard 크기로 가중해야 하는 이유는 무엇입니까?",
+  "options": [
+   "큰 shard의 데이터가 더 어지러워서입니다",
+   "그렇지 않으면 크기가 다른 shard에서 batch 하나일 때와 답이 달라져서입니다",
+   "가중하면 all-reduce가 빨라져서입니다"
+  ],
+  "answer": 1,
+  "explanation": "단순 평균은 16행 shard를 240행 shard와 같게 다룹니다. 가중 평균은 전체 batch의 gradient와 정확히 같습니다."
+ },
+ {
+  "id": 3,
+  "stage": "check",
+  "question": "같은 데이터로 worker 하나와 넷이 학습합니다. 두 loss는 어떻게 됩니까?",
+  "options": [
+   "worker 넷의 loss가 더 낮습니다",
+   "단계마다 같습니다",
+   "worker 하나의 loss가 더 낮습니다"
+  ],
+  "answer": 1,
+  "explanation": "가중 평균이 전체 batch의 gradient이므로 둘은 같은 걸음을 밟습니다. parallelism은 속도만 바꾸고 결과는 바꾸지 않습니다."
+ },
+ {
+  "id": 4,
+  "stage": "check",
+  "question": "이 모델에서 GPU 16개의 speedup이 2.8에 그치는 이유는 무엇입니까?",
+  "options": [
+   "계산이 줄지 않아서입니다",
+   "계산은 8 ms로 줄지만 통신이 38 ms 근처에 머물러서입니다",
+   "GPU가 모이면 느려져서입니다"
+  ],
+  "answer": 1,
+  "explanation": "계산은 1/k로 줄지만 all-reduce 비용은 상한을 향해 늘어서 단계의 대부분이 통신이 됩니다."
+ },
+ {
+  "id": 5,
+  "stage": "post",
+  "question": "GPU를 아무리 늘려도 여기서 speedup의 상한은 얼마입니까?",
+  "options": [
+   "16",
+   "3.2",
+   "상한이 없습니다"
+  ],
+  "answer": 1,
+  "explanation": "단계 시간은 all-reduce 상한 40 ms 밑으로 내려가지 못해서 speedup은 128 / 40 = 3.2를 넘지 못합니다."
+ },
+ {
+  "id": 6,
+  "stage": "post",
+  "question": "네트워크를 바꾸지 않고 speedup을 높이는 방법은 무엇입니까?",
+  "options": [
+   "단계마다 더 큰 batch",
+   "더 적은 GPU",
+   "더 작은 모델"
+  ],
+  "answer": 0,
+  "explanation": "batch가 크면 단계당 계산 시간이 늘어서 고정된 통신 비용이 차지하는 몫이 작아집니다."
+ }
+]

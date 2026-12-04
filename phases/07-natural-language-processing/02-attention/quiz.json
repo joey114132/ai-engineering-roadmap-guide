@@ -1,0 +1,8 @@
+[
+ {"id": 1, "stage": "pre", "question": "Why can attention reach a far-away word more easily than a plain recurrent network?", "options": ["Every word scores every other word directly", "It stores fewer words", "It reads the text backward"], "answer": 0, "explanation": "Each query is compared with every key, so distance does not matter."},
+ {"id": 2, "stage": "check", "question": "What do the attention weights for one query add up to?", "options": ["0", "1", "The number of words"], "answer": 1, "explanation": "Softmax turns the scores into weights that sum to 1."},
+ {"id": 3, "stage": "check", "question": "With the lesson's query at the cat side and scale 3, which word gets the largest weight?", "options": ["bird", "dog", "cat"], "answer": 2, "explanation": "The weights are 0.57 for cat, 0.33 for dog and 0.08 for bird."},
+ {"id": 4, "stage": "check", "question": "Why divide the scores by the square root of d?", "options": ["To keep the score variance near 1 as vectors grow", "To make the weights negative", "To remove the keys"], "answer": 0, "explanation": "For size 64 the raw variance is near 64; dividing by 8 brings it to about 1."},
+ {"id": 5, "stage": "post", "question": "What does a causal mask do?", "options": ["Hides the past", "Gives future positions a weight of 0", "Sorts the tokens"], "answer": 1, "explanation": "Future positions get a score of -1e9, so their softmax weight is 0."},
+ {"id": 6, "stage": "post", "question": "Without position codes, what happens if you shuffle the tokens?", "options": ["The outputs are just shuffled the same way", "The model refuses to run", "All weights become 0"], "answer": 0, "explanation": "Plain attention ignores order, so shuffled inputs give shuffled outputs."}
+]

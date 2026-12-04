@@ -1,0 +1,20 @@
+[
+ {"id": 1, "stage": "pre", "question": "A language model writes text by repeating which step?",
+  "options": ["Planning the whole answer, then writing it", "Scoring the possible next tokens and drawing one", "Looking the answer up in a table"], "answer": 1,
+  "explanation": "It scores every possible next token, turns the scores into probabilities, draws one, appends it and repeats."},
+ {"id": 2, "stage": "check", "question": "After 'the', the lesson's model gives cat 1/3 at temperature 1. What does lowering the temperature to 0.5 do?",
+  "options": ["Raises cat to 0.4", "Makes all words equally likely", "Removes mat and log"], "answer": 0,
+  "explanation": "The weights become 4, 4, 1, 1, so cat rises to 0.4 and mat and log fall to 0.1. Nothing is removed and nothing becomes equal."},
+ {"id": 3, "stage": "check", "question": "'the cat sat' is 11 tokens with a letters-only vocabulary and 3 with whole words. What does that show?",
+  "options": ["Token counts depend on the vocabulary, so cost does too", "The model reads letters faster than words", "Spaces are never tokens"], "answer": 0,
+  "explanation": "Each model family has its own vocabulary, so the same text gives different counts, and providers bill by token."},
+ {"id": 4, "stage": "check", "question": "In GPT-2 small, which single table is the biggest?",
+  "options": ["The token table", "The position table", "One block's attention"], "answer": 0,
+  "explanation": "The token table has 50,257 times 768, which is 38,597,376 numbers. The position table has 786,432 and one block's attention has 2,362,368."},
+ {"id": 5, "stage": "post", "question": "Which part holds the most parameters across all 12 blocks?",
+  "options": ["Attention", "The MLPs", "The layer norms"], "answer": 1,
+  "explanation": "The MLPs hold 56.7 million, attention 28.3 million, and the norms almost nothing."},
+ {"id": 6, "stage": "post", "question": "A model keeps repeating the same phrase. Which change should you try first?",
+  "options": ["Raise the temperature a little", "Lower the temperature to near zero", "Shorten the vocabulary"], "answer": 0,
+  "explanation": "A low temperature piles probability on the likeliest words, which causes repeats. A higher one spreads it out."}
+]

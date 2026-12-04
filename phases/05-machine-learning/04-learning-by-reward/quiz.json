@@ -1,0 +1,74 @@
+[
+ {
+  "id": 1,
+  "stage": "pre",
+  "question": "In reinforcement learning, what does the agent get instead of an answer key?",
+  "options": [
+   "A list of correct moves",
+   "A labeled dataset",
+   "A reward after acting"
+  ],
+  "answer": 2,
+  "explanation": "The agent only sees rewards that follow its actions and must work out which actions earned them."
+ },
+ {
+  "id": 2,
+  "stage": "check",
+  "question": "In the corridor, the shortest walk from cell 0 to the goal at cell 5 takes how many steps?",
+  "options": [
+   "5",
+   "4",
+   "6"
+  ],
+  "answer": 0,
+  "explanation": "Each move goes one cell right, so reaching cell 5 from cell 0 takes 5 moves."
+ },
+ {
+  "id": 3,
+  "stage": "check",
+  "question": "With gamma 0.9, the reward arrives on the fifth move from cell 0. What does Q of moving right at cell 0 settle near?",
+  "options": [
+   "1.00",
+   "0.66",
+   "0.50"
+  ],
+  "answer": 1,
+  "explanation": "The reward is discounted four times, and 0.9 to the power of 4 is about 0.66."
+ },
+ {
+  "id": 4,
+  "stage": "check",
+  "question": "Why do Q-values near the goal become useful before Q-values far from it?",
+  "options": [
+   "The reward is seen there first, then values spread backward",
+   "Near cells are always larger numbers by rule",
+   "Far cells are never visited"
+  ],
+  "answer": 0,
+  "explanation": "Only the last move pays directly. Each update then passes some of that value to the cell before it."
+ },
+ {
+  "id": 5,
+  "stage": "post",
+  "question": "A random walk needs 26 steps on average and the learned walk about 6. What does that gap show?",
+  "options": [
+   "The corridor got shorter",
+   "The reward grew",
+   "The agent learned a better policy"
+  ],
+  "answer": 2,
+  "explanation": "Same corridor, same reward. Only the agent changed, so the shorter walks come from what it learned."
+ },
+ {
+  "id": 6,
+  "stage": "post",
+  "question": "If the agent always acts at random (eps = 1.0), what happens to the walk length?",
+  "options": [
+   "It drops to the minimum",
+   "It stays long",
+   "It reaches zero"
+  ],
+  "answer": 1,
+  "explanation": "The agent never follows what it learned, so the walks stay as long as random ones."
+ }
+]

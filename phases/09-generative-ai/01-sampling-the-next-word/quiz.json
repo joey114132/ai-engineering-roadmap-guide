@@ -1,0 +1,20 @@
+[
+ {"id": 1, "stage": "pre", "question": "A model always takes its most likely next word. What tends to happen?",
+  "options": ["The text loops and repeats", "The text becomes random", "The model stops"], "answer": 0,
+  "explanation": "Greedy decoding has no chance to leave a likely loop, so phrases like 'the cat the cat' repeat."},
+ {"id": 2, "stage": "check", "question": "With the lesson's eight scores, how many words does top-p 0.9 keep?",
+  "options": ["Four", "Five", "Eight"], "answer": 1,
+  "explanation": "The top four reach 0.890, which is under 0.9. The fifth brings the total to 0.957, so five words are kept."},
+ {"id": 3, "stage": "check", "question": "After top-p keeps five words, why are the kept probabilities divided by 0.957?",
+  "options": ["To make them add up to one again", "To lower the temperature", "To drop the largest word"], "answer": 0,
+  "explanation": "Removing the tail leaves a total of 0.957. Dividing restores a valid distribution to draw from."},
+ {"id": 4, "stage": "check", "question": "What does top-k with k = 3 keep when the model is very sure of one word?",
+  "options": ["One word", "Three words", "All words"], "answer": 1,
+  "explanation": "Top-k keeps exactly k words, however sure the model is. Top-p adapts and keeps fewer."},
+ {"id": 5, "stage": "post", "question": "Which setting keeps fewer words when the model's probabilities are sharp?",
+  "options": ["Top-k with a fixed k", "Top-p", "Neither"], "answer": 1,
+  "explanation": "A sharp distribution reaches p after few words, so top-p keeps few. Top-k keeps k regardless."},
+ {"id": 6, "stage": "post", "question": "In the lesson, what share of word pairs does greedy repeat over 30 steps (30 word pairs)?",
+  "options": ["About 93%", "About 20%", "None"], "answer": 0,
+  "explanation": "Greedy repeats the pairs 'the cat' and 'cat the' over and over, so about 93% of its pairs were seen before."}
+]

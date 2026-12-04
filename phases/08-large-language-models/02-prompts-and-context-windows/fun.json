@@ -1,0 +1,12 @@
+{
+  "en": {
+    "hook": "Your assistant did not forget. The message with your order number fell off the desk.",
+    "mission": "In `code/main.py` find the smallest budget where `answer(fit(chat(), b)[0])` returns 4417, then try `pin` at budget 20.",
+    "clip": "Chat messages arrive one by one, and the oldest bars turn gray as the window fills. The orange bar is the order number, and `main.py` computes which bars are kept. At the end the same chat is run with the fact pinned in the system message."
+  },
+  "ko": {
+    "hook": "어시스턴트가 잊은 게 아니에요. 주문번호가 적힌 메시지가 책상에서 떨어졌어요.",
+    "mission": "`code/main.py`에서 `answer(fit(chat(), b)[0])`가 4417을 돌려주는 가장 작은 b를 찾고 예산 20에서 `pin`을 써 보세요.",
+    "clip": "대화 메시지가 하나씩 도착하고 창이 차면서 가장 오래된 막대가 회색이 됩니다. 주황색 막대가 주문번호이고 어떤 막대가 남는지는 `main.py`가 계산합니다. 마지막에는 사실을 system message에 고정한 같은 대화를 돌립니다."
+  }
+}

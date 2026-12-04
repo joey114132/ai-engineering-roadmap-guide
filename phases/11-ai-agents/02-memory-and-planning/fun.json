@@ -1,0 +1,12 @@
+{
+  "en": {
+    "hook": "An agent that forgets everything is a cook with no notebook. Give it a way to find the one fact it needs, and a recipe that survives a burnt step.",
+    "mission": "In `code/main.py` raise `half_life` in `Memory.scores` from 4 to 40 and rerun `python3 code/main.py`. Which fact moves, and why?",
+    "clip": "The plan lights up step by step. Train fails once, retries and passes, then report runs. The bars show recall scores 0.90, 0.50 and 0.43 from `main.py`."
+  },
+  "ko": {
+    "hook": "모든 것을 잊는 agent는 수첩 없는 요리사예요. 필요한 사실 하나를 찾는 방법과 한 단계를 태워도 버티는 레시피를 주세요.",
+    "mission": "`code/main.py`의 `Memory.scores`에서 `half_life`를 4에서 40으로 올리고 `python3 code/main.py`를 다시 돌려 보세요. 어느 사실이 움직이고 그 이유는 무엇인가요?",
+    "clip": "계획이 단계별로 켜집니다. train이 한 번 실패하고 다시 시도해 통과한 뒤 report가 돕니다. 막대의 recall 점수 0.90, 0.50, 0.43은 `main.py`가 계산한 값입니다."
+  }
+}

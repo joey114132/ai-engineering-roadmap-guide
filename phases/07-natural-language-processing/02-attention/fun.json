@@ -1,0 +1,12 @@
+{
+  "en": {
+    "hook": "Every word can look at every other word at once, and the numbers decide who gets the glance.",
+    "mission": "In `code/main.py` call `attention` with `scale=0` and with `scale=20` on the same query. Predict the weights first.",
+    "clip": "Six words sit on a ring, with animals on one side and furniture on the other. A query arrow turns around the ring. Orange lines and bars show the attention weights, and the top word and its weight update every frame. All numbers come from `main.py`."
+  },
+  "ko": {
+    "hook": "모든 낱말이 한꺼번에 다른 모든 낱말을 볼 수 있고 숫자가 누가 눈길을 받을지 정해요.",
+    "mission": "`code/main.py`에서 같은 query로 `attention`을 `scale=0`과 `scale=20`으로 불러 보세요. 가중치를 먼저 예측하세요.",
+    "clip": "낱말 여섯 개가 고리 위에 있고 한쪽은 동물이고 다른 쪽은 가구예요. query 화살표가 고리를 따라 돌아요. 주황색 선과 막대가 attention 가중치를 보여 주고 프레임마다 가장 큰 낱말과 그 값이 바뀌어요. 모든 숫자는 `main.py`에서 나와요."
+  }
+}

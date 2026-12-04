@@ -1,0 +1,74 @@
+[
+ {
+  "id": 1,
+  "stage": "pre",
+  "question": "A caller sends a request to an API. What does the status code tell the caller?",
+  "options": [
+   "Whether the request worked and who must fix it if not",
+   "How fast the model is",
+   "Which model version ran"
+  ],
+  "answer": 0,
+  "explanation": "The first digit groups the outcome. 2xx worked, 4xx means the caller must change the request."
+ },
+ {
+  "id": 2,
+  "stage": "check",
+  "question": "Which code does the lesson's API return for a body that is not valid JSON?",
+  "options": [
+   "404",
+   "400",
+   "422"
+  ],
+  "answer": 1,
+  "explanation": "The body cannot even be parsed, so it is a 400. A 422 is for valid JSON of the wrong shape."
+ },
+ {
+  "id": 3,
+  "stage": "check",
+  "question": "A caller sends DELETE to /health, which only accepts GET. What comes back?",
+  "options": [
+   "405 with the allowed method named",
+   "404",
+   "200"
+  ],
+  "answer": 0,
+  "explanation": "The path exists but the method is not allowed, so the reply is 405 and says allow GET."
+ },
+ {
+  "id": 4,
+  "stage": "check",
+  "question": "Of the nine demo requests, how many got a 4xx code?",
+  "options": [
+   "4",
+   "5",
+   "9"
+  ],
+  "answer": 1,
+  "explanation": "One 400, two 404, one 405 and one 422 make five. The other four were 200 or 201."
+ },
+ {
+  "id": 5,
+  "stage": "post",
+  "question": "POST /predictions with the body {} arrives. Which code fits best?",
+  "options": [
+   "201",
+   "422",
+   "405"
+  ],
+  "answer": 1,
+  "explanation": "The body is valid JSON but has no text field, so the shape is wrong. That is a 422 naming the field."
+ },
+ {
+  "id": 6,
+  "stage": "post",
+  "question": "Why does the lesson test `handle` as a plain function before using a real server?",
+  "options": [
+   "It needs no network, so tests are fast and exact",
+   "Servers cannot be tested",
+   "The function is faster than HTTP"
+  ],
+  "answer": 0,
+  "explanation": "A pure function of method, path and body is easy to check. One test then confirms the socket layer gives the same status."
+ }
+]

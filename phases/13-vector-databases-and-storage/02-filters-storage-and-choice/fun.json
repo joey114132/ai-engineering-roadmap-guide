@@ -1,0 +1,12 @@
+{
+  "en": {
+    "hook": "Ask for the five nearest, then throw some away, and you may get two. Filter first and you always get five.",
+    "mission": "In `code/main.py` make `post_filter` fetch `4 * k` neighbours before dropping. Predict the results at a 25% filter, then run `python3 code/main.py`.",
+    "clip": "A filter tightens from keeping every point to keeping two percent. Orange rings are the five nearest and blue squares are the results of filtering first. Counts come from `main.py`."
+  },
+  "ko": {
+    "hook": "가장 가까운 다섯 개를 먼저 찾고 일부를 버리면 두 개만 남을 수 있어요. filter를 먼저 걸면 언제나 다섯 개가 나와요.",
+    "mission": "`code/main.py`에서 `post_filter`가 버리기 전에 `4 * k`개를 가져오게 바꾸세요. filter 25%의 결과를 예측한 다음 `python3 code/main.py`를 실행해 보세요.",
+    "clip": "filter가 모든 점을 남기는 상태에서 2%만 남기는 상태로 조여집니다. 주황 고리는 가장 가까운 다섯 개이고 파란 사각형은 filter를 먼저 건 결과입니다. 개수는 `main.py`가 계산한 값입니다."
+  }
+}

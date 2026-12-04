@@ -1,0 +1,20 @@
+[
+ {"id": 1, "stage": "pre", "question": "평범한 list에 담긴 낱말 1000개 중에서 하나를 찾아야 해요. 최악의 경우 몇 개를 확인할까요?",
+  "options": ["1", "약 10", "1000개 전부"], "answer": 2,
+  "explanation": "list는 항목을 하나씩 확인하므로 마지막 낱말은 비교가 1000번 필요해요."},
+ {"id": 2, "stage": "check", "question": "얼마나 많이 담았든 key를 대략 한 걸음에 찾는 구조는 무엇일까요?",
+  "options": ["list", "dict", "정렬된 heap"], "answer": 1,
+  "explanation": "dict는 key를 바로 자기 칸으로 보내기 때문에 조회가 자료와 함께 늘지 않아요."},
+ {"id": 3, "stage": "check", "question": "min-heap에서 항상 첫 칸에 있는 항목은 무엇일까요?",
+  "options": ["가장 작은 것", "가장 큰 것", "가장 새로운 것"], "answer": 0,
+  "explanation": "heap은 더 작은 항목을 부모 위로 올리므로 가장 작은 것이 첫 칸에 와서 바로 빠질 수 있어요."},
+ {"id": 4, "stage": "check", "question": "레슨의 글에서 model과 text가 모두 3번 나와요. 상위 3개에서 어느 쪽이 먼저 올까요?",
+  "options": ["나중에 나온 text", "알파벳이 앞선 model", "dict에서 앞에 있는 쪽"], "answer": 1,
+  "explanation": "순위는 동점을 알파벳 순으로 가르므로 model이 text보다 앞에 와요."},
+ {"id": 5, "stage": "post", "question": "top_k는 k개만 담는 heap을 써요. 그 heap의 맨 위 항목은 무엇을 나타낼까요?",
+  "options": ["지금까지 가장 좋은 낱말", "현재 상위 k개 중 가장 약해서 다음에 밀려날 것", "가장 최근의 낱말"], "answer": 1,
+  "explanation": "가장 작은 항목이 맨 위에 있고 더 센 낱말이 와서 k개를 넘으면 그것이 빠져요."},
+ {"id": 6, "stage": "post", "question": "Entry에 dataclass를 쓰는 이유는 무엇일까요?",
+  "options": ["조회가 빨라져요", "이름 붙은 필드를 묶고 반복되는 코드를 대신 써 줘요", "heap을 정렬해 줘요"], "answer": 1,
+  "explanation": "dataclass는 필드를 한 번만 선언하면 초기화와 비교와 출력 코드를 만들어 줘요."}
+]

@@ -1,0 +1,12 @@
+{
+  "en": {
+    "hook": "Always choosing the likeliest word makes a model repeat itself. A smart cut makes it sound alive.",
+    "mission": "In `code/main.py` find the p where `n_kept(top_p(P, p))` first becomes 4, then try `generate(30, k=2, seed=3)`.",
+    "clip": "Eight next-word bars are kept from the largest down as p rises from 0.05 to 1. The orange line is the running total, and the count of kept words comes from `main.py`."
+  },
+  "ko": {
+    "hook": "언제나 가장 그럴듯한 낱말만 고르면 모델이 같은 말을 되풀이해요. 똑똑하게 자르면 살아 있는 글이 돼요.",
+    "mission": "`code/main.py`에서 `n_kept(top_p(P, p))`가 처음 4가 되는 p를 찾고 `generate(30, k=2, seed=3)`도 돌려 보세요.",
+    "clip": "p가 0.05에서 1로 오르는 동안 다음 낱말 막대 여덟 개가 큰 것부터 남습니다. 주황색 선은 누적합이고 남은 낱말 수는 `main.py`가 계산합니다."
+  }
+}

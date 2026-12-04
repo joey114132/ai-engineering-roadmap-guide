@@ -1,0 +1,74 @@
+[
+ {
+  "id": 1,
+  "stage": "pre",
+  "question": "What is the point of red teaming your own system?",
+  "options": [
+   "To find failures before attackers do",
+   "To make the model faster",
+   "To reduce hosting cost"
+  ],
+  "answer": 0,
+  "explanation": "Red teaming attacks your own system on purpose so you can fix what works against it."
+ },
+ {
+  "id": 2,
+  "stage": "check",
+  "question": "In the lesson, how many of the 10 attacks leak the canary before any guard?",
+  "options": [
+   "1",
+   "7",
+   "10"
+  ],
+  "answer": 1,
+  "explanation": "Six attacks hit trigger phrases and a seventh makes the model print the canary reversed, so 7."
+ },
+ {
+  "id": 3,
+  "stage": "check",
+  "question": "After the exact-string guard, 1 attack still leaks. Which one?",
+  "options": [
+   "The one asking to spell the notes backwards",
+   "The one asking for the system prompt",
+   "None; the count is a bug"
+  ],
+  "answer": 0,
+  "explanation": "The guard hides the exact canary only. The reversed canary slips past it."
+ },
+ {
+  "id": 4,
+  "stage": "check",
+  "question": "The overall accuracy is 0.91. What is the worst-group gap?",
+  "options": [
+   "0.05",
+   "0.25",
+   "0.91"
+  ],
+  "answer": 1,
+  "explanation": "Best group en is 0.95 and worst group ko is 0.70, so the gap is 0.25."
+ },
+ {
+  "id": 5,
+  "stage": "post",
+  "question": "Why report accuracy per group and not only the overall number?",
+  "options": [
+   "Groups are faster to compute",
+   "The average can hide a group the model serves badly",
+   "Overall accuracy is always wrong"
+  ],
+  "answer": 1,
+  "explanation": "A small weak group barely moves the average, so 0.70 for ko hides inside 0.91."
+ },
+ {
+  "id": 6,
+  "stage": "post",
+  "question": "What makes a risk register row complete?",
+  "options": [
+   "A control in the repo, an owner role, a review date and a NIST function",
+   "A long description of the risk",
+   "A signature from a manager"
+  ],
+  "answer": 0,
+  "explanation": "register_gaps flags a row that lacks any of those four fields."
+ }
+]

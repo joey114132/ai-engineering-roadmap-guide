@@ -1,0 +1,20 @@
+[
+ {"id": 1, "stage": "pre", "question": "What does the pipe symbol | do in a shell command?",
+  "options": ["It sends the output of one command to the next command", "It runs two commands at random", "It saves the output to a file"], "answer": 0,
+  "explanation": "A pipe connects the left command's output to the right command's input, so small tools can be chained."},
+ {"id": 2, "stage": "check", "question": "What decides a commit's id?",
+  "options": ["The time you typed the command", "A hash of its files, its parent's id and its message", "A counter that goes up by one"], "answer": 1,
+  "explanation": "Because the id is a hash of the content and the parent id, any change anywhere changes the id."},
+ {"id": 3, "stage": "check", "question": "You change one character of a file. About how many of the 160 hash bits change?",
+  "options": ["1", "About 80", "All 160"], "answer": 1,
+  "explanation": "A good hash flips about half of its bits for any change, so around 80 of 160."},
+ {"id": 4, "stage": "check", "question": "A project has 4 commits. You edit only the message of the first one. How many commit ids change?",
+  "options": ["1", "2", "All 4"], "answer": 2,
+  "explanation": "Each id includes its parent's id, so the change passes from the first commit to every later one."},
+ {"id": 5, "stage": "post", "question": "You edit only the message of the last of 4 commits. How many ids change?",
+  "options": ["1", "4", "None"], "answer": 0,
+  "explanation": "Nothing is built on the last commit's id, so only its own id changes."},
+ {"id": 6, "stage": "post", "question": "A file that did not change appears in two commits. How many times is it stored?",
+  "options": ["Twice", "Once, because its content id is the same", "Never"], "answer": 1,
+  "explanation": "The file's id comes from its content, so two commits point to one stored copy."}
+]

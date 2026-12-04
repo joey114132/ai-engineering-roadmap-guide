@@ -1,0 +1,20 @@
+[
+ {"id": 1, "stage": "pre", "question": "You scale a column before splitting into train and test. What is the risk?",
+  "options": ["Test rows shape the scaling, so scores look better than they will be", "The column loses its gaps", "Nothing, the order does not matter"], "answer": 0,
+  "explanation": "The mean and spread then include test rows. That is data leakage, and it makes the test look more like the train rows than it is."},
+ {"id": 2, "stage": "check", "question": "Which rows decide the median used to fill a missing age?",
+  "options": ["All twelve rows", "The train rows only", "The test rows only"], "answer": 1,
+  "explanation": "The median is a number the preprocessor learns, so it comes from the train rows. Test rows only receive it."},
+ {"id": 3, "stage": "check", "question": "After standardising with train numbers, what is the mean of the train ages?",
+  "options": ["Zero", "One", "Forty-five"], "answer": 0,
+  "explanation": "Standardising subtracts the train mean and divides by the train spread, so the train rows come out with mean zero and spread one."},
+ {"id": 4, "stage": "check", "question": "The three test ages are scaled with train numbers. Their mean is -1.93. Why is it not 0?",
+  "options": ["A bug in the code", "The test rows are younger than the train rows", "Scaling always gives -1.93"], "answer": 1,
+  "explanation": "The test ages (36, 29, 31) sit below the train mean of 45, so they scale to negative values. Only the train rows are centred."},
+ {"id": 5, "stage": "post", "question": "Fitting on all 12 rows moves the scaled test mean from -1.93 to -1.09. What does this show?",
+  "options": ["Leaking makes the test rows look closer to train than they are", "All 12 rows give a better model", "The test rows became older"], "answer": 0,
+  "explanation": "The all-rows mean is pulled toward the test ages, so the test rows look less unusual. The honest gap is the larger one."},
+ {"id": 6, "stage": "post", "question": "A test row has a city the train rows never saw. What does one-hot encoding return for it?",
+  "options": ["An error", "All zeros in the city columns", "The most common city"], "answer": 1,
+  "explanation": "The city columns come from the train rows, so an unseen city matches none of them. All zeros keeps the matrix the same width."}
+]

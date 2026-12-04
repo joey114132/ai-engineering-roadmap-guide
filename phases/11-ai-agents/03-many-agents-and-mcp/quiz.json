@@ -1,0 +1,74 @@
+[
+ {
+  "id": 1,
+  "stage": "pre",
+  "question": "Why add a critic agent instead of letting the writer judge its own work?",
+  "options": [
+   "A separate checker with written rules catches problems the writer approves",
+   "The critic writes faster",
+   "Two agents always cost less"
+  ],
+  "answer": 0,
+  "explanation": "A writer tends to approve its own draft. A checker with a fixed list of rules does not share that blind spot."
+ },
+ {
+  "id": 2,
+  "stage": "check",
+  "question": "The writer and critic keep disagreeing. What stops the loop?",
+  "options": [
+   "The critic gives up",
+   "Nothing, it runs until they agree",
+   "A hard round cap in code"
+  ],
+  "answer": 2,
+  "explanation": "The cap is set in the loop, so it holds even when the agents never agree. After the cap, the best draft is returned with the open problems."
+ },
+ {
+  "id": 3,
+  "stage": "check",
+  "question": "Which MCP method returns the names, descriptions and input schemas of a server's tools?",
+  "options": [
+   "tools/describe",
+   "tools/call",
+   "tools/list"
+  ],
+  "answer": 2,
+  "explanation": "tools/list returns the tool descriptions. tools/call runs one of them."
+ },
+ {
+  "id": 4,
+  "stage": "check",
+  "question": "find_fact runs but has no fact about volcanoes. How does the server report it?",
+  "options": [
+   "A normal result with isError true",
+   "It crashes",
+   "A protocol error with code -32601"
+  ],
+  "answer": 0,
+  "explanation": "The tool ran and failed, so the reply is a result with isError true and a message the model can read."
+ },
+ {
+  "id": 5,
+  "stage": "post",
+  "question": "A request calls a tool named teleport that the server does not have. What comes back?",
+  "options": [
+   "The word teleport",
+   "An error with code -32602",
+   "A result with isError true"
+  ],
+  "answer": 1,
+  "explanation": "An unknown tool is a protocol error, not a tool failure, so the reply has an error object with code -32602."
+ },
+ {
+  "id": 6,
+  "stage": "post",
+  "question": "The stubborn writer repeats a draft with 2 problems and max_rounds is 3. What does refine return?",
+  "options": [
+   "accepted True after 3 rounds",
+   "accepted False after 3 rounds with all 3 drafts in history",
+   "An error before round 1"
+  ],
+  "answer": 1,
+  "explanation": "The critic never passes the draft, so the loop ends at the cap with accepted False and a history of three rounds."
+ }
+]

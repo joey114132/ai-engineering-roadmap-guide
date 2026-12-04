@@ -1,0 +1,74 @@
+[
+ {
+  "id": 1,
+  "stage": "pre",
+  "question": "A model's inputs slowly change after launch, but the service never errors. What is this called?",
+  "options": [
+   "A crash",
+   "Drift",
+   "A cache miss"
+  ],
+  "answer": 1,
+  "explanation": "Drift is the inputs moving away from what the model was trained on. The service keeps answering, so only a monitor can notice it."
+ },
+ {
+  "id": 2,
+  "stage": "check",
+  "question": "Why does the lesson watch the inputs instead of waiting for accuracy numbers?",
+  "options": [
+   "Inputs are known at once but correct answers arrive later",
+   "Accuracy cannot be computed",
+   "Inputs are always more important"
+  ],
+  "answer": 0,
+  "explanation": "The true answer may come weeks after the prediction. The inputs are in hand when the request arrives, so drift can be flagged first."
+ },
+ {
+  "id": 3,
+  "stage": "check",
+  "question": "The PSI of a sample against itself is what?",
+  "options": [
+   "Zero",
+   "One",
+   "The number of bins"
+  ],
+  "answer": 0,
+  "explanation": "Every bin has the same share on both sides, so every term (q - p) * ln(q / p) is zero."
+ },
+ {
+  "id": 4,
+  "stage": "check",
+  "question": "In the lesson's stream, which window first goes over the 0.2 threshold?",
+  "options": [
+   "Window 5, with PSI 0.12",
+   "Window 6, with PSI 0.47",
+   "Window 11, with PSI 3.88"
+  ],
+  "answer": 1,
+  "explanation": "The mean starts moving at window 5, and PSI there is 0.12, still under the line. Window 6 reaches 0.47 and alerts first."
+ },
+ {
+  "id": 5,
+  "stage": "post",
+  "question": "The live mean stays at 0 but the spread doubles. What does PSI do?",
+  "options": [
+   "Stays near zero because the mean did not move",
+   "Rises above the threshold because the shape changed",
+   "Becomes negative"
+  ],
+  "answer": 1,
+  "explanation": "PSI compares bin shares, not means. More values in the outer bins change the shares, so a wider spread raises the score."
+ },
+ {
+  "id": 6,
+  "stage": "post",
+  "question": "A live value lands far beyond the largest training value. What does PSI do with it?",
+  "options": [
+   "Drops it",
+   "Counts it in the outer bin, which raises PSI",
+   "Raises an error"
+  ],
+  "answer": 1,
+  "explanation": "Values past the edges go to the outer bins, so they are counted and push those shares far from the reference."
+ }
+]

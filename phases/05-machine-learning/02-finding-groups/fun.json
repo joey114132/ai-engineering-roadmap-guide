@@ -1,0 +1,12 @@
+{
+  "en": {
+    "hook": "Nobody told k-means there were three groups. It found them from the shape of the points alone.",
+    "mission": "In `code/main.py` call `kmeans(X, 3, seed=5)` and print each round's distance. Predict how many rounds it needs before it stops changing.",
+    "clip": "Ninety grey points sit in three clouds with three stars. Points take the colour of the nearest star, and the stars slide into the middle of their clouds over a few rounds. The title shows the total distance from `main.py`."
+  },
+  "ko": {
+    "hook": "세 군집이라고 k-means에게 알려 준 사람은 없어요. 점들의 모양만 보고 찾아냈어요.",
+    "mission": "`code/main.py`에서 `kmeans(X, 3, seed=5)`를 부르고 회차마다 거리를 출력하세요. 변화가 멈출 때까지 몇 회차가 걸릴지 먼저 예측하세요.",
+    "clip": "회색 점 90개가 구름 셋으로 놓여 있고 별 세 개가 있습니다. 점은 가장 가까운 별의 색을 띠고 별은 몇 회차에 걸쳐 자기 구름의 한가운데로 미끄러집니다. 제목의 총거리는 `main.py`가 계산한 값입니다."
+  }
+}

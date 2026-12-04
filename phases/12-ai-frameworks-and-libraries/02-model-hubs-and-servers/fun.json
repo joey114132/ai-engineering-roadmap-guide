@@ -1,0 +1,12 @@
+{
+  "en": {
+    "hook": "A server that makes short replies wait for the longest one wastes its GPU. Refill each seat the moment it empties.",
+    "mission": "In `code/main.py` set `SLOTS = 2`. Predict the static and continuous totals, then run `python3 code/main.py`.",
+    "clip": "The same six replies fill three slots under static batches and under continuous batching. Grey hatching is a slot waiting. Step counts and busy shares come from `main.py`."
+  },
+  "ko": {
+    "hook": "짧은 답이 가장 긴 답을 기다리게 만드는 서버는 GPU를 낭비해요. 자리가 비는 순간 바로 다시 채우면 돼요.",
+    "mission": "`code/main.py`에서 `SLOTS = 2`로 바꾸세요. 정적과 연속 합계를 예측한 다음 `python3 code/main.py`를 실행해 보세요.",
+    "clip": "같은 여섯 답이 정적 batch와 연속 batching에서 slot 세 개를 채웁니다. 회색 빗금은 기다리는 slot입니다. 단계 수와 busy 비율은 `main.py`가 계산한 값입니다."
+  }
+}

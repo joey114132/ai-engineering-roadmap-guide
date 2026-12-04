@@ -1,0 +1,8 @@
+[
+ {"id": 1, "stage": "pre", "question": "What does autograd record while the model computes?", "options": ["Every operation, as a graph", "Only the final answer", "The training labels"], "answer": 0, "explanation": "It stores each operation and its inputs so the graph can be walked backward later."},
+ {"id": 2, "stage": "check", "question": "In the lesson the neuron output is 0.537. What is the tanh slope used on the way back?", "options": ["0.537", "1 - 0.537 squared, about 0.712", "1"], "answer": 1, "explanation": "The slope of tanh is 1 minus its output squared, which is about 0.712."},
+ {"id": 3, "stage": "check", "question": "A value x is used twice in x times x. At x = 3, what is its gradient?", "options": ["3", "9", "6"], "answer": 2, "explanation": "Both paths add: x from each side, so 3 + 3 = 6."},
+ {"id": 4, "stage": "check", "question": "How many independent dot products are in a 64 by 64 matmul?", "options": ["64", "4096", "524288"], "answer": 1, "explanation": "There is one dot product per output cell, so 64 times 64 is 4096. The 524288 is the total operations."},
+ {"id": 5, "stage": "post", "question": "Why does a GPU suit a matmul?", "options": ["Its dot products do not depend on each other", "It stores gradients", "It has more memory than a CPU always"], "answer": 0, "explanation": "Since no dot product waits for another, thousands of lanes can run them together."},
+ {"id": 6, "stage": "post", "question": "You call backward() twice without zeroing the gradients. What happens?", "options": ["Gradients add up and become too large", "The graph is deleted", "Nothing changes"], "answer": 0, "explanation": "Each node adds into its grad, so a second pass doubles the values unless they were reset."}
+]

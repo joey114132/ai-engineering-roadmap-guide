@@ -1,0 +1,12 @@
+{
+  "en": {
+    "hook": "Two patches of the same size can fool your test runner into running old code. The fix is one flag, and you will find out why.",
+    "mission": "In `code/main.py` remove the `-B` flag, run the tests, and see which ones fail. Then put it back.",
+    "clip": "Six rows are six bugs and three cells are three attempts. Cells open one at a time, orange for fail and blue for pass. Each row stops at its first pass. The counts at the end come from `main.py`."
+  },
+  "ko": {
+    "hook": "크기가 같은 패치 둘이 테스트 실행기를 속여 옛 코드를 돌리게 할 수 있어요. 고치는 방법은 플래그 하나이고 왜 그런지 알게 될 거예요.",
+    "mission": "`code/main.py`에서 `-B` 플래그를 빼고 테스트를 돌려 어느 것이 실패하는지 보세요. 그다음 다시 넣으세요.",
+    "clip": "여섯 줄은 버그 여섯 개이고 세 칸은 시도 세 번입니다. 칸이 하나씩 열리고 실패는 주황이고 통과는 파랑입니다. 한 줄은 첫 번째 통과에서 멈춥니다. 끝의 숫자는 `main.py`가 계산한 값입니다."
+  }
+}

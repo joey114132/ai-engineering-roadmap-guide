@@ -1,0 +1,8 @@
+[
+ {"id": 1, "stage": "pre", "question": "이미지 모델이 작은 kernel 하나를 그림 전체에 다시 쓰는 이유는 무엇입니까?", "options": ["적은 weight로 같은 무늬를 어디서나 찾을 수 있어서", "이미지가 작아져서", "색이 사라져서"], "answer": 0, "explanation": "공유하는 kernel 하나는 자기 weight 몇 개만 있으면 되고 무늬가 어디에 나타나든 반응합니다."},
+ {"id": 2, "stage": "check", "question": "8 by 8 이미지에 3 by 3 kernel을 stride 1이고 padding 없이 적용합니다. feature map의 크기는 얼마입니까?", "options": ["8 by 8", "6 by 6", "3 by 3"], "answer": 1, "explanation": "각 방향의 크기는 (8 - 3) / 1 + 1 = 6입니다."},
+ {"id": 3, "stage": "check", "question": "이 레슨의 kernel은 오른쪽 픽셀에서 왼쪽 픽셀을 뺍니다. 밝은 정사각형에서 어디가 0점입니까?", "options": ["왼쪽 가장자리", "평평한 안쪽", "오른쪽 가장자리"], "answer": 1, "explanation": "평평하고 밝은 안쪽에서는 왼쪽과 오른쪽 픽셀이 같아서 차이가 0입니다."},
+ {"id": 4, "stage": "check", "question": "8 by 8 이미지를 같은 6 by 6 지도로 바꾸는 dense layer에는 weight가 몇 개 필요하고 kernel에는 몇 개 있습니까?", "options": ["2304개 대 9개", "9개 대 2304개", "36개 대 64개"], "answer": 0, "explanation": "dense layer는 입력 64개를 출력 36개에 모두 연결하므로 2304개입니다. 공유 kernel은 9개입니다."},
+ {"id": 5, "stage": "post", "question": "밝은 정사각형을 한 열 오른쪽으로 옮깁니다. 가장자리 지도는 어떻게 됩니까?", "options": ["무작위가 된다", "같이 한 열 오른쪽으로 옮겨진다", "사라진다"], "answer": 1, "explanation": "같은 kernel이 모든 위치에서 돌기 때문에 물체를 따라 반응도 움직입니다."},
+ {"id": 6, "stage": "post", "question": "3 by 3 kernel을 그대로 두고 padding 1과 stride 1을 씁니다. 8 by 8 이미지의 지도 크기는 얼마입니까?", "options": ["6 by 6", "8 by 8", "10 by 10"], "answer": 1, "explanation": "(8 + 2 - 3) / 1 + 1 = 8이므로 padding이 크기를 지켜 줍니다."}
+]

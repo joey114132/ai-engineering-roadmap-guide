@@ -1,0 +1,12 @@
+{
+  "en": {
+    "hook": "A model that can only wipe away a little static can still paint something that never existed.",
+    "mission": "In `code/main.py` run `sample(4000)` and count how many end above zero, then try cutting `T` to 10.",
+    "clip": "Three hundred dots sit on two values. Sixty noise steps scatter them, then sixty denoising steps from `main.py` gather them back. The text shows the step and the signal weight."
+  },
+  "ko": {
+    "hook": "지직거림을 조금씩만 지울 줄 아는 모델이 세상에 없던 그림을 그려 내요.",
+    "mission": "`code/main.py`에서 `sample(4000)`을 돌려 0보다 큰 것이 몇 개인지 세고 `T`를 10으로 줄여 보세요.",
+    "clip": "점 삼백 개가 두 값에 있습니다. 노이즈 60단계가 흩뜨리고 `main.py`의 지우기 60단계가 다시 모읍니다. 글자는 단계와 신호 가중치를 보여 줍니다."
+  }
+}

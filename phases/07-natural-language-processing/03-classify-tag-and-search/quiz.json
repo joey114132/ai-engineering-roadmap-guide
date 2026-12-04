@@ -1,0 +1,8 @@
+[
+ {"id": 1, "stage": "pre", "question": "Which job gives one label to a whole text?", "options": ["Classification", "Entity tagging", "Ranking"], "answer": 0, "explanation": "Classification labels the whole text; tagging labels each word."},
+ {"id": 2, "stage": "check", "question": "Why add 1 to every count in naive Bayes?", "options": ["To make the model faster", "So a word never seen with a label does not give it zero chance", "To sort the labels"], "answer": 1, "explanation": "Without it one unseen word would zero a whole label."},
+ {"id": 3, "stage": "check", "question": "How many of the 6 held-out tickets does the classifier get right?", "options": ["3", "4", "6"], "answer": 2, "explanation": "All 6 held-out tickets are labelled correctly."},
+ {"id": 4, "stage": "check", "question": "With 6 documents, which word gets the larger idf weight?", "options": ["the, 1.34", "refund, 2.25", "both are equal"], "answer": 1, "explanation": "The rarer word refund weighs 2.25 against 1.34 for the."},
+ {"id": 5, "stage": "post", "question": "The query 'get my money back' shares no word with the documents. What does TF-IDF search return?", "options": ["Every score is 0", "The refund document first", "An error"], "answer": 0, "explanation": "No shared word means no overlap, so every cosine is 0. Meaning-based search needs embeddings."},
+ {"id": 6, "stage": "post", "question": "How does the tagger find the unseen name Lena?", "options": ["It looks Lena up in a list", "It uses clues such as capitalisation and the word before", "It guesses at random"], "answer": 1, "explanation": "It learned that capitalised words in these positions were usually people, so unseen names still get tagged."}
+]

@@ -1,0 +1,74 @@
+[
+ {
+  "id": 1,
+  "stage": "pre",
+  "question": "hub의 main 브랜치에 새 파일이 올라옵니다. 전에 저장해 둔 commit id는 어떻게 됩니까?",
+  "options": [
+   "새 파일을 가리키게 된다",
+   "여전히 옛 파일을 가리킨다",
+   "삭제된다"
+  ],
+  "answer": 1,
+  "explanation": "commit id는 저장된 버전 하나를 정확히 가리키므로 나중에 push해도 브랜치만 움직이고 id는 그대로입니다."
+ },
+ {
+  "id": 2,
+  "stage": "check",
+  "question": "8과 2와 2와 7과 2와 2 token인 답을 slot 세 개의 정적 batch로 실행합니다. 몇 단계가 걸립니까?",
+  "options": [
+   "9",
+   "15",
+   "23"
+  ],
+  "answer": 1,
+  "explanation": "각 batch는 가장 긴 답에서 끝납니다. 첫 batch는 8이고 둘째는 7이라 15입니다."
+ },
+ {
+  "id": 3,
+  "stage": "check",
+  "question": "짧은 답이 끝나면 continuous batching은 무엇을 합니까?",
+  "options": [
+   "batch의 다른 답들이 끝나기를 기다린다",
+   "그 slot을 다음 대기 답으로 다시 채운다",
+   "전력을 아끼려고 GPU를 멈춘다"
+  ],
+  "answer": 1,
+  "explanation": "scheduler가 비워진 slot을 다음 대기 요청에 바로 줍니다."
+ },
+ {
+  "id": 4,
+  "stage": "check",
+  "question": "레슨의 숫자에서 continuous batching의 slot 단계 중 일하는 비율은 얼마입니까?",
+  "options": [
+   "51%",
+   "85%",
+   "100%"
+  ],
+  "answer": 1,
+  "explanation": "일한 양은 23 token 단계이고 9단계와 slot 세 개로 나누면 23 / 27이라 약 85%입니다."
+ },
+ {
+  "id": 5,
+  "stage": "post",
+  "question": "paged KV block이 가장 긴 답만큼 모두에게 예약하는 방식보다 메모리를 덜 잡는 이유는 무엇입니까?",
+  "options": [
+   "숫자를 압축하기 때문이다",
+   "답이 자란 만큼의 block만 가져가기 때문이다",
+   "cache를 아예 건너뛰기 때문이다"
+  ],
+  "answer": 1,
+  "explanation": "block은 답이 자랄 때마다 나눠 주므로 낭비가 답당 block 하나 미만으로 남습니다."
+ },
+ {
+  "id": 6,
+  "stage": "post",
+  "question": "여섯 답의 길이가 모두 같습니다. 정적 batching과 continuous batching을 비교하면 어떻습니까?",
+  "options": [
+   "continuous가 더 빠르다",
+   "비긴다",
+   "정적이 더 빠르다"
+  ],
+  "answer": 1,
+  "explanation": "모든 batch가 같은 단계에 끝나서 놀고 있는 slot이 없고 다시 채워도 얻는 것이 없습니다."
+ }
+]

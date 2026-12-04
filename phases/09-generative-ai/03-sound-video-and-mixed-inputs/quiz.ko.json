@@ -1,0 +1,20 @@
+[
+ {"id": 1, "stage": "pre", "question": "token을 읽는 모델은 소리 녹음을 어떻게 받아들입니까?",
+  "options": ["소리를 짧은 조각으로 잘라 숫자 조각으로 바꾼다", "모델이 소리를 직접 듣는다", "소리를 먼저 글로만 바꾼다"], "answer": 0,
+  "explanation": "모델은 숫자를 읽으므로 소리를 짧은 창으로 자르고 숫자의 줄로 바꿉니다."},
+ {"id": 2, "stage": "check", "question": "초당 표본 8,000개와 창 256과 간격 128이면 1초는 조각 몇 개입니까?",
+  "options": ["61개", "31개", "125개"], "answer": 0,
+  "explanation": "1 + floor((8,000 - 256) / 128) = 61개입니다. 나눗셈은 60.5라 내림합니다."},
+ {"id": 3, "stage": "check", "question": "64 곱하기 64 이미지를 16 곱하기 16 patch로 자르면 patch는 몇 개입니까?",
+  "options": ["16개", "4개", "64개"], "answer": 0,
+  "explanation": "가로 4개와 세로 4개이므로 patch가 16개입니다."},
+ {"id": 4, "stage": "check", "question": "프레임 16장짜리 영상이 64 곱하기 64 프레임에 16 곱하기 16 patch를 쓰고 patch가 프레임 2장에 걸치면 token은 몇 개입니까?",
+  "options": ["128개", "256개", "16개"], "answer": 0,
+  "explanation": "시간 묶음 8개 곱하기 patch 16개로 128개입니다. 프레임마다 patch를 하나씩 쓰면 256개입니다."},
+ {"id": 5, "stage": "post", "question": "token 수를 절반으로 줄이면 attention 쌍 수는 몇 배가 됩니까?",
+  "options": ["4분의 1", "절반", "그대로"], "answer": 0,
+  "explanation": "쌍의 수는 길이의 제곱이라 token이 절반이면 쌍은 4분의 1입니다. 65,536쌍이 16,384쌍이 됩니다."},
+ {"id": 6, "stage": "post", "question": "글 token 12개와 patch 16개짜리 이미지 2장이 한 줄이 되면 attention 쌍은 몇 개입니까?",
+  "options": ["1,936쌍", "44쌍", "256쌍"], "answer": 0,
+  "explanation": "줄의 길이는 12 + 32 = 44개이고 44 곱하기 44는 1,936입니다."}
+]

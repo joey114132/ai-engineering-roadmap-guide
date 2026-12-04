@@ -1,0 +1,20 @@
+[
+ {"id": 1, "stage": "pre", "question": "언어 모델은 어떤 단계를 반복해서 글을 씁니까?",
+  "options": ["답 전체를 먼저 계획한 다음 쓴다", "다음에 올 token마다 점수를 매기고 하나를 뽑는다", "표에서 답을 찾아본다"], "answer": 1,
+  "explanation": "가능한 다음 token마다 점수를 매기고 확률로 바꾼 다음 하나를 뽑아 덧붙이고 다시 반복합니다."},
+ {"id": 2, "stage": "check", "question": "'the' 다음에 이 레슨의 모델은 temperature 1에서 cat에 1/3을 줍니다. temperature를 0.5로 낮추면 어떻게 됩니까?",
+  "options": ["cat이 0.4로 올라간다", "모든 낱말의 확률이 같아진다", "mat과 log가 사라진다"], "answer": 0,
+  "explanation": "가중치가 4, 4, 1, 1이 되어 cat은 0.4로 오르고 mat과 log는 0.1로 내려갑니다. 사라지거나 같아지지 않습니다."},
+ {"id": 3, "stage": "check", "question": "'the cat sat'은 글자만 쓰는 어휘에서 11 token이고 낱말 단위 어휘에서는 3 token입니다. 무엇을 보여 줍니까?",
+  "options": ["token 수는 어휘에 따라 달라지고 비용도 그렇다", "모델은 글자를 낱말보다 빨리 읽는다", "공백은 token이 되지 않는다"], "answer": 0,
+  "explanation": "모델 계열마다 어휘가 달라서 같은 글도 token 수가 달라지고 제공 업체는 token 기준으로 요금을 매깁니다."},
+ {"id": 4, "stage": "check", "question": "GPT-2 small에서 가장 큰 단일 표는 무엇입니까?",
+  "options": ["token table", "position table", "block 하나의 attention"], "answer": 0,
+  "explanation": "token table은 50,257 곱하기 768이라 38,597,376개입니다. position table은 786,432개 block 하나의 attention은 2,362,368개입니다."},
+ {"id": 5, "stage": "post", "question": "block 12개 전체에서 parameter가 가장 많은 부분은 어디입니까?",
+  "options": ["Attention", "MLP", "layer norm"], "answer": 1,
+  "explanation": "MLP가 5,670만 개 attention이 2,830만 개이고 norm은 거의 없습니다."},
+ {"id": 6, "stage": "post", "question": "모델이 같은 구절을 계속 되풀이합니다. 먼저 무엇을 바꿔 봐야 합니까?",
+  "options": ["temperature를 조금 높인다", "temperature를 0 가까이 낮춘다", "어휘를 줄인다"], "answer": 0,
+  "explanation": "temperature가 낮으면 확률이 가장 그럴듯한 낱말에 쏠려 되풀이가 생기고 높이면 확률이 퍼집니다."}
+]

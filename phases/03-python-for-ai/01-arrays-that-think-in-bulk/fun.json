@@ -1,0 +1,12 @@
+{
+  "en": {
+    "hook": "One column is measured in hundreds and another in single digits, so a raw distance listens to only one of them. Standardize first, and the nearest neighbour changes.",
+    "mission": "In `code/main.py` add a third column to `X`, for example the number of exclamation marks. Predict whether email 0's nearest neighbour changes, then run `python3 code/main.py`.",
+    "clip": "Six emails sit as points, with email 0 in orange and the line showing its nearest neighbour. At first the points are squashed along one axis and email 1 is nearest. Then each column is rescaled and the points spread out, and the line jumps to email 2. The picture is computed from `main.py`."
+  },
+  "ko": {
+    "hook": "한 열은 수백 단위이고 다른 열은 한 자리 수라서 원래 거리는 한쪽 말만 들어요. 먼저 표준화하면 가장 가까운 이웃이 바뀌어요.",
+    "mission": "`code/main.py`에서 `X`에 세 번째 열(예를 들어 느낌표 개수)을 더해 보세요. 이메일 0의 가장 가까운 이웃이 바뀔지 예측한 다음 `python3 code/main.py`를 실행하세요.",
+    "clip": "이메일 여섯 통이 점으로 놓여 있고 이메일 0은 주황이며 선이 가장 가까운 이웃을 보여 줍니다. 처음에는 점이 한 축으로 눌려 있어서 이메일 1이 가장 가깝습니다. 그다음 열마다 크기를 맞추면 점이 퍼지고 선이 이메일 2로 옮겨 갑니다. 그림은 `main.py`로 계산한 값입니다."
+  }
+}

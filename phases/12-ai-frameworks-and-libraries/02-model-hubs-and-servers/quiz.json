@@ -1,0 +1,74 @@
+[
+ {
+  "id": 1,
+  "stage": "pre",
+  "question": "A hub branch called main gets a new upload. What happens to a commit id you saved earlier?",
+  "options": [
+   "It now points at the new files",
+   "It still points at the old files",
+   "It is deleted"
+  ],
+  "answer": 1,
+  "explanation": "A commit id names one exact saved version, so later pushes move the branch but not the id."
+ },
+ {
+  "id": 2,
+  "stage": "check",
+  "question": "Replies of 8, 2, 2, 7, 2, 2 tokens run in static batches of three slots. How many steps do they take?",
+  "options": [
+   "9",
+   "15",
+   "23"
+  ],
+  "answer": 1,
+  "explanation": "Each batch ends at its longest reply: 8 for the first batch and 7 for the second, so 15."
+ },
+ {
+  "id": 3,
+  "stage": "check",
+  "question": "What does continuous batching do when a short reply finishes?",
+  "options": [
+   "Waits for the other replies in the batch",
+   "Refills that slot with the next waiting reply",
+   "Stops the GPU to save power"
+  ],
+  "answer": 1,
+  "explanation": "The scheduler gives the freed slot to the next waiting request right away."
+ },
+ {
+  "id": 4,
+  "stage": "check",
+  "question": "With the lesson's numbers, what share of slot-steps is busy under continuous batching?",
+  "options": [
+   "51%",
+   "85%",
+   "100%"
+  ],
+  "answer": 1,
+  "explanation": "The work is 23 token-steps over 9 steps and 3 slots, so 23 / 27, about 85%."
+ },
+ {
+  "id": 5,
+  "stage": "post",
+  "question": "Why do paged KV blocks hold less memory than reserving the longest reply for everyone?",
+  "options": [
+   "They compress the numbers",
+   "A reply takes only the blocks it has grown into",
+   "They skip the cache entirely"
+  ],
+  "answer": 1,
+  "explanation": "Blocks are handed out as a reply grows, so waste stays under one block per reply."
+ },
+ {
+  "id": 6,
+  "stage": "post",
+  "question": "All six replies have the same length. How do static and continuous batching compare?",
+  "options": [
+   "Continuous is faster",
+   "They tie",
+   "Static is faster"
+  ],
+  "answer": 1,
+  "explanation": "Every batch ends at the same step, so no slot sits idle and refilling gains nothing."
+ }
+]

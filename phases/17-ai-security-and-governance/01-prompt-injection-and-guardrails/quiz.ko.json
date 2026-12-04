@@ -1,0 +1,74 @@
+[
+ {
+  "id": 1,
+  "stage": "pre",
+  "question": "prompt injection이란 무엇인가요?",
+  "options": [
+   "느린 데이터베이스 질의",
+   "모델이 하는 일을 바꾸려는 명령이 담긴 글",
+   "모델을 빠르게 하는 방법"
+  ],
+  "answer": 1,
+  "explanation": "injection은 모델이 읽는 글에 명령을 숨겨서 모델이 데이터를 명령으로 취급하게 만듭니다."
+ },
+ {
+  "id": 2,
+  "stage": "check",
+  "question": "hostile 페이지가 목록에 없는 도구를 부르라고 합니다. allowlist gate는 어떻게 하나요?",
+  "options": [
+   "실행시키고 기록만 한다",
+   "모델에게 다시 시도하라고 한다",
+   "실행되기 전에 거절한다"
+  ],
+  "answer": 2,
+  "explanation": "gate는 이름을 목록과 맞춰 봅니다. 목록에 없으면 PermissionError가 나고 도구는 실행되지 않습니다."
+ },
+ {
+  "id": 3,
+  "stage": "check",
+  "question": "`search_docs`는 `query`만 허용됩니다. `search_docs(query, url)` 호출이 오면 어떻게 되나요?",
+  "options": [
+   "여분의 인자 때문에 거절된다",
+   "이름이 목록에 있으니 허용된다",
+   "허용되고 url은 무시된다"
+  ],
+  "answer": 0,
+  "explanation": "gate는 인자 이름도 검사하므로 여분의 `url` 때문에 거절됩니다."
+ },
+ {
+  "id": 4,
+  "stage": "check",
+  "question": "가져온 글을 untrusted 표시로 감쌌습니다. 레슨에서 hostile 페이지 4개 중 몇 개가 여전히 주입된 호출을 실행하나요?",
+  "options": [
+   "0개",
+   "2개",
+   "4개"
+  ],
+  "answer": 2,
+  "explanation": "가짜 모델은 그 글을 그래도 따르므로 표시만으로는 4개 중 4개입니다."
+ },
+ {
+  "id": 5,
+  "stage": "post",
+  "question": "action이 `delete_all`인 답에 출력 guard는 무엇을 돌려주나요?",
+  "options": [
+   "답을 그대로",
+   "안전한 fallback",
+   "빈 문자열"
+  ],
+  "answer": 1,
+  "explanation": "허용된 세 가지가 아니므로 `guard_output`은 fallback을 돌려줍니다."
+ },
+ {
+  "id": 6,
+  "stage": "post",
+  "question": "형식이 올바른 답이 guard를 통과해 가져갈 수 있는 위험은 무엇인가요?",
+  "options": [
+   "자신 있게 말하는 틀린 답",
+   "잘못된 JSON",
+   "목록에 없는 action"
+  ],
+  "answer": 0,
+  "explanation": "guard는 형식과 한도를 검사하지 truth를 검사하지 않습니다. 형식이 맞는 틀린 답은 통과합니다."
+ }
+]

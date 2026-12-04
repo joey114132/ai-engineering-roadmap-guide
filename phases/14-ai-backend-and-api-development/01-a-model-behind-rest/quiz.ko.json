@@ -1,0 +1,74 @@
+[
+ {
+  "id": 1,
+  "stage": "pre",
+  "question": "호출한 쪽이 API에 요청을 보냅니다. status code는 호출한 쪽에게 무엇을 알려 줍니까?",
+  "options": [
+   "요청이 성공했는지와 아니라면 누가 고쳐야 하는지",
+   "모델이 얼마나 빠른지",
+   "어느 모델 버전이 돌았는지"
+  ],
+  "answer": 0,
+  "explanation": "첫 자리가 결과를 묶습니다. 2xx는 성공이고 4xx는 호출한 쪽이 요청을 바꿔야 한다는 뜻입니다."
+ },
+ {
+  "id": 2,
+  "stage": "check",
+  "question": "레슨의 API는 유효한 JSON이 아닌 본문에 어떤 code를 돌려줍니까?",
+  "options": [
+   "404",
+   "400",
+   "422"
+  ],
+  "answer": 1,
+  "explanation": "본문을 읽을 수조차 없으니 400입니다. 422는 모양이 틀린 유효한 JSON에 씁니다."
+ },
+ {
+  "id": 3,
+  "stage": "check",
+  "question": "호출한 쪽이 GET만 받는 /health에 DELETE를 보냅니다. 무엇이 돌아옵니까?",
+  "options": [
+   "허용되는 method를 알려 주는 405",
+   "404",
+   "200"
+  ],
+  "answer": 0,
+  "explanation": "경로는 있지만 method가 허용되지 않아 405이고 allow GET을 알려 줍니다."
+ },
+ {
+  "id": 4,
+  "stage": "check",
+  "question": "시험 요청 아홉 개 중 4xx code를 받은 것은 몇 개입니까?",
+  "options": [
+   "4개",
+   "5개",
+   "9개"
+  ],
+  "answer": 1,
+  "explanation": "400이 하나 404가 둘 405가 하나 422가 하나라서 다섯 개입니다. 나머지 네 개는 200이나 201이었습니다."
+ },
+ {
+  "id": 5,
+  "stage": "post",
+  "question": "POST /predictions에 본문 {}가 들어옵니다. 가장 맞는 code는 무엇입니까?",
+  "options": [
+   "201",
+   "422",
+   "405"
+  ],
+  "answer": 1,
+  "explanation": "본문은 유효한 JSON이지만 text 필드가 없어 모양이 틀립니다. 필드 이름을 알려 주는 422입니다."
+ },
+ {
+  "id": 6,
+  "stage": "post",
+  "question": "레슨은 왜 실제 서버를 쓰기 전에 `handle`을 평범한 함수로 시험합니까?",
+  "options": [
+   "network가 필요 없어 시험이 빠르고 정확하기 때문이다",
+   "서버는 시험할 수 없기 때문이다",
+   "함수가 HTTP보다 빠르기 때문이다"
+  ],
+  "answer": 0,
+  "explanation": "method와 경로와 본문만 받는 함수는 확인하기 쉽습니다. 그다음 시험 하나로 socket 계층도 같은 status를 주는지 확인합니다."
+ }
+]

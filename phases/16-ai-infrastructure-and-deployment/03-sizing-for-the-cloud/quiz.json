@@ -1,0 +1,74 @@
+[
+ {
+  "id": 1,
+  "stage": "pre",
+  "question": "Traffic is 100 requests a second at night and 500 at noon. What does sizing for noon cost you?",
+  "options": [
+   "Dropped requests at noon",
+   "Money for idle machines at night",
+   "Slower code"
+  ],
+  "answer": 1,
+  "explanation": "Noon capacity is enough at noon, so nothing drops there. The cost is paying for the same machines all night."
+ },
+ {
+  "id": 2,
+  "stage": "check",
+  "question": "Sizing for the daily average costs 120. What is the catch?",
+  "options": [
+   "It drops 27.2 percent of requests",
+   "It costs more than peak sizing",
+   "It cannot be reserved"
+  ],
+  "answer": 0,
+  "explanation": "At noon the load is far above the average capacity, so over a quarter of requests find no instance."
+ },
+ {
+  "id": 3,
+  "stage": "check",
+  "question": "Why does an autoscaler that reads last hour's load drop some requests?",
+  "options": [
+   "It is always overprovisioned",
+   "When load jumps, capacity is still sized for the previous hour",
+   "It ignores headroom"
+  ],
+  "answer": 1,
+  "explanation": "It reacts to the past. During the morning ramp the load is higher than last hour's, so capacity is short once."
+ },
+ {
+  "id": 4,
+  "stage": "check",
+  "question": "With toy prices 1.0 on demand and 0.6 reserved, when does reserving an instance pay off?",
+  "options": [
+   "When it is busy over 60 percent of the day",
+   "Always",
+   "Only at night"
+  ],
+  "answer": 0,
+  "explanation": "A reserved instance costs 0.6 for every hour. Renting by the hour costs less only when it is busy under 60 percent of the day."
+ },
+ {
+  "id": 5,
+  "stage": "post",
+  "question": "Reserving 2 instances on top of autoscaling cut the cost from 143 to 123.8. What changed in dropped requests?",
+  "options": [
+   "It rose",
+   "It stayed at 1.9 percent",
+   "It fell to zero"
+  ],
+  "answer": 1,
+  "explanation": "The reserved instances replace instances the scaler would have run anyway, so capacity per hour is unchanged and only the price falls."
+ },
+ {
+  "id": 6,
+  "stage": "post",
+  "question": "Which is cheaper in this model, reserving all 10 peak instances or autoscaling on demand?",
+  "options": [
+   "Reserving all 10",
+   "Autoscaling on demand",
+   "They cost the same"
+  ],
+  "answer": 1,
+  "explanation": "Reserving 10 costs 144, while autoscaling on demand costs 143, because most peak instances sit idle at night."
+ }
+]

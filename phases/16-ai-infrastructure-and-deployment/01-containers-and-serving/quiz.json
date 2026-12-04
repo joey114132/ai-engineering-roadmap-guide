@@ -1,0 +1,74 @@
+[
+ {
+  "id": 1,
+  "stage": "pre",
+  "question": "A server needs 25 ms per request and requests arrive faster than 40 per second. What happens to the line?",
+  "options": [
+   "It stays the same length",
+   "It grows without end",
+   "It empties itself"
+  ],
+  "answer": 1,
+  "explanation": "The server can finish at most 40 requests per second, so any faster arrival rate adds to the line and never lets it shrink."
+ },
+ {
+  "id": 2,
+  "stage": "check",
+  "question": "Why does batching raise the number of requests served per second?",
+  "options": [
+   "Each request needs less compute inside the model",
+   "The setup cost of a call is shared by every request in the batch",
+   "Requests skip the queue"
+  ],
+  "answer": 1,
+  "explanation": "Each call pays 20 ms of setup once. Sharing it across a batch of 8 means each request pays only an eighth of it."
+ },
+ {
+  "id": 3,
+  "stage": "check",
+  "question": "With max_batch 8 and max_wait 10, one request arrives alone. How long does it wait for company?",
+  "options": [
+   "Until 8 requests arrive",
+   "At most 10 ms",
+   "It does not wait"
+  ],
+  "answer": 1,
+  "explanation": "The batch closes when it is full or when 10 ms pass, whichever comes first, so a lone request waits no longer than 10 ms."
+ },
+ {
+  "id": 4,
+  "stage": "check",
+  "question": "At 60 requests a second, what is the p95 latency one by one against batch 8?",
+  "options": [
+   "4486 ms against 72 ms",
+   "72 ms against 4486 ms",
+   "Both are near 25 ms"
+  ],
+  "answer": 0,
+  "explanation": "One by one falls behind because it can only serve 40 per second. Batching serves about 133, so its line stays short."
+ },
+ {
+  "id": 5,
+  "stage": "post",
+  "question": "A new replica is still loading its model. What should Kubernetes do with traffic?",
+  "options": [
+   "Send it requests at once, they will queue",
+   "Hold requests back until the readiness check passes",
+   "Restart it every second"
+  ],
+  "answer": 1,
+  "explanation": "A replica that cannot answer yet would make requests wait for the load time. The readiness check keeps traffic on the replicas that are ready."
+ },
+ {
+  "id": 6,
+  "stage": "post",
+  "question": "Why can a second replica fix the line without batching?",
+  "options": [
+   "Two copies serve 80 requests per second in total",
+   "It makes each request faster",
+   "It deletes old requests"
+  ],
+  "answer": 0,
+  "explanation": "Each replica serves 40 per second, so two serve 80, which is above the 60 arriving. The cost is a second machine."
+ }
+]

@@ -1,0 +1,20 @@
+[
+ {"id": 1, "stage": "pre", "question": "At a restaurant counter, an order form is missing the dish name. What should happen?",
+  "options": ["The kitchen guesses", "The counter hands it back and says what is missing", "The form is thrown away silently"], "answer": 1,
+  "explanation": "Checking the form first and saying what is wrong is what validation does for an API."},
+ {"id": 2, "stage": "check", "question": "With all weights at zero, what is the model's first loss on the toy data?",
+  "options": ["0", "ln 2, about 0.693", "1"], "answer": 1,
+  "explanation": "Every probability is 0.5 and each example costs ln 2, so the average is 0.693."},
+ {"id": 3, "stage": "check", "question": "The request {\"links\": 5} has no exclamation field. What does handle return?",
+  "options": ["200 with a guess", "422 with the error missing field: exclaims", "It raises an exception"], "answer": 1,
+  "explanation": "parse names the first missing field and handle turns that into a 422 reply instead of an exception."},
+ {"id": 4, "stage": "check", "question": "The request {\"links\": 5, \"exclaims\": 1} returns spam_probability 0.9863. What label comes back?",
+  "options": ["ok", "spam", "unknown"], "answer": 1,
+  "explanation": "The label is spam when the probability is at least 0.5, and 0.9863 is well above it."},
+ {"id": 5, "stage": "post", "question": "A client sends {\"links\": true, \"exclaims\": 1}. Python treats true as 1. What should a careful API do?",
+  "options": ["Accept it as 1 link", "Reply 422, because a true or false value is not a number of links", "Crash"], "answer": 1,
+  "explanation": "The check rejects booleans on purpose, because they pass as numbers in Python and hide a client mistake."},
+ {"id": 6, "stage": "post", "question": "Why load the saved model once at server start, not on every request?",
+  "options": ["Loading changes the weights", "Requests only read the weights, so one load serves them all", "JSON cannot be read twice"], "answer": 1,
+  "explanation": "Training is done. Each request only reads the weights, so reloading for each one is wasted work."}
+]

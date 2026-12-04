@@ -1,0 +1,12 @@
+{
+  "en": {
+    "hook": "Your fancy model scores 0.41. A sign saying 'most popular' scores 0.44. Ship the sign.",
+    "mission": "In `code/main.py` change the SVD `rank` to 2, then 8. Predict which one beats popularity at top 10, then run `python3 code/main.py`.",
+    "clip": "One user's liked items are blue and one liked item is hidden in a dashed box. Orange marks show each method's top ten in turn, and the verdict says hit or miss. At the end the hit rate over all users appears. The numbers come from `main.py`."
+  },
+  "ko": {
+    "hook": "멋진 모델은 0.41점이고 '가장 인기 있는'이라고 적은 팻말은 0.44점이에요. 팻말을 내보내세요.",
+    "mission": "`code/main.py`에서 SVD `rank`를 2로 바꾸고 이어서 8로 바꾸세요. 상위 10개에서 인기 순위를 넘는 것을 예측한 다음 `python3 code/main.py`를 실행하세요.",
+    "clip": "사용자 한 명의 좋아요는 파랗고 좋아한 항목 하나는 점선 상자에 숨겨져 있습니다. 주황 표시가 방법별 상위 열 개를 차례로 보여 주고 판정이 적중인지 아닌지 알려 줍니다. 끝에 전체 사용자의 적중률이 뜹니다. 숫자는 `main.py`가 계산한 값입니다."
+  }
+}

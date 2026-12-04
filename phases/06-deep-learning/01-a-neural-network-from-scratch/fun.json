@@ -1,0 +1,12 @@
+{
+  "en": {
+    "hook": "A single line cannot split XOR, yet a few dials with one hidden layer learn it in a blink.",
+    "mission": "In `code/main.py` call `init(hidden=1)` and train. Predict the accuracy first, then run it and compare with the 4 of 4 you get at `hidden=4`.",
+    "clip": "A colored map shows where the network says yes. At first it is nearly flat. As training runs the red region bends until each yes corner is inside it and each no corner is outside. The step, loss and correct count come from `main.py`."
+  },
+  "ko": {
+    "hook": "직선 하나로는 XOR을 가를 수 없지만 hidden layer가 있는 다이얼 몇 개는 순식간에 배워요.",
+    "mission": "`code/main.py`에서 `init(hidden=1)`로 학습시키세요. 정확도를 먼저 예측한 다음 실행해서 `hidden=4`에서 얻는 4개 중 4개와 비교하세요.",
+    "clip": "색칠한 지도가 네트워크가 참이라고 답하는 곳을 보여 줍니다. 처음에는 거의 밋밋하지만 학습이 진행되면서 빨간 영역이 휘어 참인 모서리는 안에 거짓인 모서리는 밖에 놓입니다. step, loss, 맞힌 개수는 `main.py`가 계산한 값입니다."
+  }
+}

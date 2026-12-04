@@ -1,0 +1,74 @@
+[
+ {
+  "id": 1,
+  "stage": "pre",
+  "question": "API가 호출자의 key를 저장합니다. 데이터베이스에 두기에 가장 안전한 것은 무엇입니까?",
+  "options": [
+   "각 key의 hash",
+   "각 key의 평문",
+   "아무것도 두지 않는다"
+  ],
+  "answer": 0,
+  "explanation": "hash는 서버가 key를 읽어 낼 수 없는 채로 확인만 하게 해 주므로 데이터베이스가 유출되어도 쓸 수 있는 key가 풀리지 않습니다."
+ },
+ {
+  "id": 2,
+  "stage": "check",
+  "question": "읽기 범위만 가진 유효한 key가 POST endpoint에 요청을 보냅니다. 레슨은 어떤 code를 돌려줍니까?",
+  "options": [
+   "403",
+   "401",
+   "200"
+  ],
+  "answer": 0,
+  "explanation": "아는 key라서 401이 아닙니다. 그 범위로는 POST를 쓸 수 없으니 403입니다."
+ },
+ {
+  "id": 3,
+  "stage": "check",
+  "question": "큐에서 lease는 작업에 무슨 일을 합니까?",
+  "options": [
+   "작업자가 기한까지 끝내지 못하면 작업을 다시 풀어 준다",
+   "작업을 더 빠르게 한다",
+   "한 번 시도한 뒤 작업을 지운다"
+  ],
+  "answer": 0,
+  "explanation": "lease가 끝난 running 작업은 다른 작업자가 가져갈 수 있고 죽은 작업자의 작업을 되살리는 방법이 이것입니다."
+ },
+ {
+  "id": 4,
+  "stage": "check",
+  "question": "작업 6개를 돌리다가 작업자가 3번을 쥔 채 죽습니다. 메모리 큐는 몇 개를 끝냅니까?",
+  "options": [
+   "2개",
+   "6개",
+   "3개"
+  ],
+  "answer": 0,
+  "explanation": "1번과 2번은 끝났습니다. 메모리에 있던 큐는 프로세스와 함께 사라지므로 3번부터 6번까지 잃습니다."
+ },
+ {
+  "id": 5,
+  "stage": "post",
+  "question": "같은 crash에서 데이터베이스 큐는 3번 작업에 시도를 몇 번 씁니까?",
+  "options": [
+   "2번",
+   "1번",
+   "3번"
+  ],
+  "answer": 0,
+  "explanation": "첫 시도는 crash로 끝납니다. lease 5초가 지난 뒤 두 번째 시도가 끝냅니다."
+ },
+ {
+  "id": 6,
+  "stage": "post",
+  "question": "MAX_TRIES를 1로 바꾸고 같은 crash를 되풀이합니다. 3번 작업은 어떻게 됩니까?",
+  "options": [
+   "dead로 표시된다",
+   "그래도 끝난다",
+   "영원히 돈다"
+  ],
+  "answer": 0,
+  "explanation": "한 번 시도하면 한도에 닿으므로 다음 claim에서 dead가 됩니다. 나머지 다섯 개는 끝납니다."
+ }
+]

@@ -1,0 +1,12 @@
+{
+  "en": {
+    "hook": "Your chatbot forgets your name after four turns, and nothing is wrong with the model. The history window slid past it.",
+    "mission": "In `code/main.py` raise `MAX_CHARS` to 200. Predict at which turn the name stops being kept, then run `python3 code/main.py`.",
+    "clip": "Message blocks pile up, blue for you and gray for the bot. The box is what the model sees, and by turn six it has slid past the name. The last reply streams word by word, then the pinned version answers correctly. The numbers come from `main.py`."
+  },
+  "ko": {
+    "hook": "챗봇은 네 턴 뒤에 이름을 잊어요. 모델 탓이 아니에요. 기록 창이 이름을 지나 미끄러졌을 뿐이에요.",
+    "mission": "`code/main.py`에서 `MAX_CHARS`를 200으로 올리세요. 이름이 어느 턴부터 남지 않을지 예측한 다음 `python3 code/main.py`를 실행하세요.",
+    "clip": "메시지 블록이 쌓입니다. 파랑은 나이고 회색은 봇입니다. 상자는 모델이 보는 범위이고 여섯 번째 턴에는 이름을 지나 미끄러져 있습니다. 마지막 답이 단어씩 스트리밍된 다음 고정한 사실을 쓴 봇이 맞게 답합니다. 숫자는 `main.py`가 계산한 값입니다."
+  }
+}

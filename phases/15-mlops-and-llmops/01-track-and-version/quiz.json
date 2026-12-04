@@ -1,0 +1,74 @@
+[
+ {
+  "id": 1,
+  "stage": "pre",
+  "question": "Why write down the settings next to each run's score?",
+  "options": [
+   "So the log file looks complete",
+   "So you can repeat the best run later",
+   "So training runs faster"
+  ],
+  "answer": 1,
+  "explanation": "A score without its settings cannot be reproduced. The record lets you rebuild the run that scored best."
+ },
+ {
+  "id": 2,
+  "stage": "check",
+  "question": "What does the lesson's log_run write for each run?",
+  "options": [
+   "One JSON line with the settings, the scores and the data hash",
+   "The whole trained model",
+   "Only the best score so far"
+  ],
+  "answer": 0,
+  "explanation": "Each run appends one line holding its params, its metrics and the hash of its data, so any run can be found and compared later."
+ },
+ {
+  "id": 3,
+  "stage": "check",
+  "question": "The lesson tries six learning rates. Which one is logged as best?",
+  "options": [
+   "0.02",
+   "0.5",
+   "1.2"
+  ],
+  "answer": 1,
+  "explanation": "Learning rate 0.5 ends with the lowest loss, about 0.0103. Learning rate 1.2 is logged too, with a loss near 3e11, because it diverged."
+ },
+ {
+  "id": 4,
+  "stage": "check",
+  "question": "Why does the lesson keep the run with lr 1.2 in the log?",
+  "options": [
+   "Failing runs are evidence of what not to try",
+   "The log cannot delete lines",
+   "It is secretly the best run"
+  ],
+  "answer": 0,
+  "explanation": "A diverged run shows where the limit of the learning rate is. Dropping it would let someone try it again next week."
+ },
+ {
+  "id": 5,
+  "stage": "post",
+  "question": "You save weights-A twice and then weights-a once. How many versions does the registry hold?",
+  "options": [
+   "Three",
+   "Two",
+   "One"
+  ],
+  "answer": 1,
+  "explanation": "Identical bytes share one fingerprint, so the second save of weights-A is still version 1. One changed letter gives a new fingerprint and version 2."
+ },
+ {
+  "id": 6,
+  "stage": "post",
+  "question": "A teammate overwrites model.bin with new weights under the same file name. What tells you the file changed?",
+  "options": [
+   "Its hash is different",
+   "Its file name is different",
+   "Its size is the same"
+  ],
+  "answer": 0,
+  "explanation": "The name stayed the same but the bytes did not, so the fingerprint differs. A registry keyed by hash exposes the swap."
+ }
+]

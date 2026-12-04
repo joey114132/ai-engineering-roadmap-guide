@@ -1,0 +1,20 @@
+[
+ {"id": 1, "stage": "pre", "question": "How does a model that reads tokens take in a sound recording?",
+  "options": ["The sound is cut into short slices and turned into pieces", "The model listens to it directly", "The sound is first turned into words only"], "answer": 0,
+  "explanation": "A model reads numbers, so the sound is sliced into short windows and converted into rows of numbers."},
+ {"id": 2, "stage": "check", "question": "With 8,000 samples per second, a window of 256 and a hop of 128, how many slices does one second give?",
+  "options": ["61", "31", "125"], "answer": 0,
+  "explanation": "1 + floor((8,000 - 256) / 128) = 61 slices (the division gives 60.5, rounded down)."},
+ {"id": 3, "stage": "check", "question": "A 64 by 64 image is cut into 16 by 16 patches. How many patches is that?",
+  "options": ["16", "4", "64"], "answer": 0,
+  "explanation": "It is 4 patches across and 4 down, so 16 patches."},
+ {"id": 4, "stage": "check", "question": "A 16-frame video uses 16 by 16 patches on 64 by 64 frames, each patch spanning 2 frames. How many tokens?",
+  "options": ["128", "256", "16"], "answer": 0,
+  "explanation": "There are 8 time groups times 16 patches, which is 128. One patch per frame would give 256."},
+ {"id": 5, "stage": "post", "question": "Halving the number of tokens changes the attention pairs by what factor?",
+  "options": ["A quarter", "Half", "No change"], "answer": 0,
+  "explanation": "Pairs are the length squared, so half the tokens give a quarter of the pairs: 16,384 instead of 65,536."},
+ {"id": 6, "stage": "post", "question": "Twelve text tokens and two images of 16 patches each form one sequence. How many attention pairs?",
+  "options": ["1,936", "44", "256"], "answer": 0,
+  "explanation": "The sequence has 12 + 32 = 44 tokens, and 44 times 44 is 1,936."}
+]

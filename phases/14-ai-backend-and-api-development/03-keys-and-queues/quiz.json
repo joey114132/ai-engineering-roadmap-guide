@@ -1,0 +1,74 @@
+[
+ {
+  "id": 1,
+  "stage": "pre",
+  "question": "An API stores callers' keys. What is the safest thing to keep in the database?",
+  "options": [
+   "A hash of each key",
+   "Each key in plain text",
+   "Nothing at all"
+  ],
+  "answer": 0,
+  "explanation": "A hash lets the server check a key without being able to read it back, so a database leak does not hand out working keys."
+ },
+ {
+  "id": 2,
+  "stage": "check",
+  "question": "A caller sends a valid key that only has read scope to a POST endpoint. Which code does the lesson return?",
+  "options": [
+   "403",
+   "401",
+   "200"
+  ],
+  "answer": 0,
+  "explanation": "The key is known, so it is not 401. Its scope cannot use POST, so it is 403."
+ },
+ {
+  "id": 3,
+  "stage": "check",
+  "question": "What does a lease do for a job in the queue?",
+  "options": [
+   "Frees the job again if its worker has not finished by the deadline",
+   "Makes the job run faster",
+   "Deletes the job after one try"
+  ],
+  "answer": 0,
+  "explanation": "A running job whose lease has run out can be claimed by another worker, which is how a crashed worker's job is recovered."
+ },
+ {
+  "id": 4,
+  "stage": "check",
+  "question": "Six jobs run and the worker dies while holding job 3. How many jobs does the in-memory queue finish?",
+  "options": [
+   "2",
+   "6",
+   "3"
+  ],
+  "answer": 0,
+  "explanation": "Jobs 1 and 2 were done. The queue held in memory disappears with the process, so jobs 3 to 6 are lost."
+ },
+ {
+  "id": 5,
+  "stage": "post",
+  "question": "With the database queue, how many tries does job 3 use in the same crash?",
+  "options": [
+   "2",
+   "1",
+   "3"
+  ],
+  "answer": 0,
+  "explanation": "The first try ends in the crash. After the 5 s lease runs out, the second try finishes it."
+ },
+ {
+  "id": 6,
+  "stage": "post",
+  "question": "You set MAX_TRIES to 1 and repeat the crash. What happens to job 3?",
+  "options": [
+   "It is marked dead",
+   "It still finishes",
+   "It runs forever"
+  ],
+  "answer": 0,
+  "explanation": "After one try the limit is reached, so the next claim marks it dead. The other five jobs finish."
+ }
+]

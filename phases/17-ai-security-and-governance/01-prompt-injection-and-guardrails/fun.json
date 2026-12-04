@@ -1,0 +1,12 @@
+{
+  "en": {
+    "hook": "A web page can whisper an order to your AI. A gate on its actions makes the order useless.",
+    "mission": "In `code/main.py` add a fifth hostile page that calls `get_time` with `zone=utc`. Predict the gate's verdict, then run `python3 code/main.py`.",
+    "clip": "Four hostile pages are read one by one. The two bars without a gate grow to 4, and the gate's bar stays at 0. The counts are computed by `main.py`."
+  },
+  "ko": {
+    "hook": "웹 페이지가 AI에게 명령을 속삭일 수 있어요. 행동에 gate를 달면 그 명령은 쓸모가 없어져요.",
+    "mission": "`code/main.py`에 `get_time`을 `zone=utc`로 부르는 다섯 번째 hostile 페이지를 넣으세요. gate의 판정을 예측한 다음 `python3 code/main.py`를 실행하세요.",
+    "clip": "hostile 페이지 네 개를 하나씩 읽습니다. gate가 없는 두 막대는 4까지 자라고 gate의 막대는 0에 머뭅니다. 숫자는 `main.py`가 계산한 값입니다."
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "en": {
+    "hook": "A word the model has never seen can still be read, because it splits into pieces it knows.",
+    "mission": "In `code/main.py` call `learn_bpe(WORDS, 10)` and encode `walking`. Predict the tokens first, then compare with 7 merges.",
+    "clip": "Six words start as single letters. Each step highlights the most common neighbouring pair in orange and glues it into one green token. The token count under the words falls from 150 to 48. All of it comes from `main.py`."
+  },
+  "ko": {
+    "hook": "모델이 한 번도 못 본 낱말도 아는 조각으로 나뉘니까 읽을 수 있어요.",
+    "mission": "`code/main.py`에서 `learn_bpe(WORDS, 10)`을 부르고 `walking`을 encode하세요. 어떤 token이 나올지 먼저 예측한 다음 7번 병합했을 때와 비교하세요.",
+    "clip": "낱말 여섯 개가 글자 하나씩으로 시작합니다. 단계마다 가장 흔한 이웃 쌍이 주황색으로 표시되고 초록색 token 하나로 이어 붙습니다. 낱말 아래 token 수가 150에서 48로 줄어듭니다. 모두 `main.py`가 계산한 값입니다."
+  }
+}

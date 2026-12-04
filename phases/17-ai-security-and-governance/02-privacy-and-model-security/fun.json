@@ -1,0 +1,12 @@
+{
+  "en": {
+    "hook": "A marker pen that hides phone numbers also hides your dates. And a model file you download may run code when you open it.",
+    "mission": "In `code/main.py` add a log line with a card number. Predict whether the patterns catch it, then run `python3 code/main.py`.",
+    "clip": "Six log lines pass the redactor one by one. The blue bar counts items hidden correctly, the orange bar harmless text damaged and the gray bar personal data missed. The counts come from `main.py`."
+  },
+  "ko": {
+    "hook": "전화번호를 가리는 마커는 날짜도 가려요. 그리고 내려받은 모델 파일은 열 때 코드를 실행할 수 있어요.",
+    "mission": "`code/main.py`에 카드 번호가 든 로그 줄을 추가하세요. 패턴이 잡을지 예측한 다음 `python3 code/main.py`를 실행하세요.",
+    "clip": "로그 여섯 줄이 redactor를 하나씩 지나갑니다. 파랑 막대는 제대로 가린 것, 주황 막대는 해가 없는 글을 망친 것, 회색 막대는 놓친 개인 정보를 셉니다. 숫자는 `main.py`가 계산한 값입니다."
+  }
+}

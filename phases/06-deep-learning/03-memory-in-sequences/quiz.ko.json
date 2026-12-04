@@ -1,0 +1,8 @@
+[
+ {"id": 1, "stage": "pre", "question": "단순한 순환 신경망이 앞쪽 낱말을 잊는 이유는 무엇입니까?", "options": ["메모가 매 단계 다시 쓰이면서 줄어든다", "기억이 아예 없다", "낱말을 무작위 순서로 읽는다"], "answer": 0, "explanation": "hidden state가 유일한 기억인데 단계마다 새 입력과 섞이므로 이른 신호가 흐려집니다."},
+ {"id": 2, "stage": "check", "question": "이 레슨에서 신호가 단순 RNN 12단계 뒤에 0.0003을 남깁니다. 무슨 뜻입니까?", "options": ["신호가 거의 사라졌다", "신호가 두 배가 됐다", "신호가 그대로 남았다"], "answer": 0, "explanation": "0.0003은 1단계의 0.762에 비해 아주 작으므로 기억이 거의 사라진 것입니다."},
+ {"id": 3, "stage": "check", "question": "forget gate 0.95는 매 단계 무엇을 합니까?", "options": ["기억의 95퍼센트를 지운다", "옛 기억의 95퍼센트를 남긴다", "기억을 두 배로 늘린다"], "answer": 1, "explanation": "옛 기억에 gate를 곱하므로 매 단계 95퍼센트가 살아남습니다."},
+ {"id": 4, "stage": "check", "question": "forget gate 0.95일 때 24단계 뒤에 신호는 대략 얼마나 남습니까?", "options": ["약 0.28", "약 0.0003", "정확히 0"], "answer": 0, "explanation": "gated cell은 24단계에서 약 0.28을 남기고 단순 RNN은 0에 가깝습니다."},
+ {"id": 5, "stage": "post", "question": "attention이 20단계 앞의 낱말에 쉽게 닿는 이유는 무엇입니까?", "options": ["그 낱말을 한 걸음에 직접 보기 때문에", "문장을 20번 되풀이해서", "사이의 낱말을 지워서"], "answer": 0, "explanation": "attention은 앞의 모든 낱말에 한꺼번에 가중치를 주므로 거리가 걸음 수를 늘리지 않습니다. 단순 RNN은 19걸음이 필요합니다."},
+ {"id": 6, "stage": "post", "question": "forget gate를 0.5로 두면 24단계 뒤에 기억은 어떻게 됩니까?", "options": ["강하게 남는다", "거의 사라진다", "커진다"], "answer": 1, "explanation": "한 단계마다 절반만 남기면 아주 적은 몫만 남으므로 1에서 먼 gate는 빨리 잊습니다."}
+]

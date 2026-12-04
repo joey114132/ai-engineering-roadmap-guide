@@ -1,0 +1,12 @@
+{
+  "en": {
+    "hook": "Your model keeps answering, and no error fires, while its inputs slide away from what it learned. One number per window is enough to catch it.",
+    "mission": "In `code/main.py` change `THRESHOLD` to `0.5`. Predict which window alerts first, then run `python3 code/main.py` to check.",
+    "clip": "A live histogram slides to the right of the grey training shape, one window at a time. Below it the PSI bars climb, and each turns orange once it passes the dashed threshold. The numbers come from `main.py`."
+  },
+  "ko": {
+    "hook": "모델은 계속 답하고 오류도 안 나는데 입력은 학습한 것에서 멀어지고 있어요. 창마다 숫자 하나면 그걸 잡을 수 있어요.",
+    "mission": "`code/main.py`에서 `THRESHOLD`를 `0.5`로 바꾸세요. 어느 창이 가장 먼저 경보를 낼지 예측한 다음 `python3 code/main.py`로 확인하세요.",
+    "clip": "실시간 히스토그램이 회색 학습 분포의 오른쪽으로 창마다 한 칸씩 밀려납니다. 아래에서는 PSI 막대가 올라가고 점선 문턱을 넘으면 주황색이 됩니다. 숫자는 `main.py`가 계산한 값입니다."
+  }
+}

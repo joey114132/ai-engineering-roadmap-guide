@@ -1,0 +1,12 @@
+{
+  "en": {
+    "hook": "The answer takes just as long to write, but the reader starts at 0.35 s instead of 1.30 s. Streaming is a trick about waiting.",
+    "mission": "In `code/main.py` call `timeline(20, 0.3, 0.1)` and predict both numbers before you run it.",
+    "clip": "One answer shown two ways. The top box fills only at the end, the bottom box fills token by token from 0.35 s. Times come from `timeline` in `main.py`."
+  },
+  "ko": {
+    "hook": "답을 쓰는 시간은 똑같지만 읽는 사람은 1.30초가 아니라 0.35초에 읽기 시작해요. 스트리밍은 기다림에 관한 요령이에요.",
+    "mission": "`code/main.py`에서 `timeline(20, 0.3, 0.1)`을 호출하고 실행하기 전에 두 숫자를 예측해 보세요.",
+    "clip": "같은 답을 두 방식으로 보여 줍니다. 위 상자는 끝에서야 채워지고 아래 상자는 0.35초부터 token 단위로 채워집니다. 시간은 `main.py`의 `timeline`에서 나온 값입니다."
+  }
+}

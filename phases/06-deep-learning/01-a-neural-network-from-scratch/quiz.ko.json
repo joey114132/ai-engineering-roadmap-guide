@@ -1,0 +1,8 @@
+[
+ {"id": 1, "stage": "pre", "question": "XOR 점들을 직선 하나로 가를 수 없는 이유는 무엇입니까?", "options": ["참인 두 점이 서로 반대편 모서리에 있어서", "점이 너무 적어서", "점들이 너무 가까워서"], "answer": 0, "explanation": "참인 두 모서리를 한쪽에 몰아넣는 직선은 거짓 모서리 하나도 같이 잡아서 한 모서리는 항상 틀립니다."},
+ {"id": 2, "stage": "check", "question": "hidden layer는 네트워크에 무엇을 줍니까?", "options": ["더 많은 데이터", "공간을 휘어서 직선 하나로 점들을 가를 수 있게 하는 힘", "더 빠른 컴퓨터"], "answer": 1, "explanation": "hidden unit이 tanh 같은 휘어짐으로 입력의 모양을 바꾸고 출력층이 바뀐 점들을 가릅니다."},
+ {"id": 3, "stage": "check", "question": "backpropagation은 무엇을 계산합니까?", "options": ["각 weight가 loss에 대해 지는 잘못의 몫", "다음 학습 예제", "가장 좋은 learning rate"], "answer": 0, "explanation": "loss에서 시작해 chain rule을 거꾸로 돌려서 모든 weight의 기울기를 구합니다."},
+ {"id": 4, "stage": "check", "question": "이 레슨에서 learning rate 0.5로 3000 step을 돌리면 loss가 0.0016이 됩니다. 추측은 어떤 모습입니까?", "options": ["4개 중 4개 맞음", "4개 중 3개 맞음", "아직 동전 던지기 수준"], "answer": 0, "explanation": "loss는 0.671에서 0.0016으로 내려가고 XOR 4가지 경우를 모두 맞힙니다."},
+ {"id": 5, "stage": "post", "question": "learning rate를 60으로 했더니 loss가 시작점보다 높아졌습니다. 무슨 일이 일어난 것입니까?", "options": ["매 걸음이 내리막 방향을 지나쳐 버린다", "네트워크가 더 빨리 배웠다", "데이터가 바뀌었다"], "answer": 0, "explanation": "걸음이 너무 크면 골짜기를 건너뛰어서 loss가 내려가지 않고 올라갑니다."},
+ {"id": 6, "stage": "post", "question": "손으로 쓴 역전파의 기울기가 (L(w+e) - L(w-e)) / 2e와 다릅니다. 어떻게 해야 합니까?", "options": ["공식을 믿고 그대로 학습한다", "역전파부터 고친다", "learning rate를 올린다"], "answer": 1, "explanation": "finite difference는 느리지만 믿을 만한 확인입니다. 값이 다르면 역전파에 버그가 있는 것입니다."}
+]

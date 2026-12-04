@@ -1,0 +1,74 @@
+[
+ {
+  "id": 1,
+  "stage": "pre",
+  "question": "Eight friends each count a quarter of a pile, then compare tallies. What takes time that does not shrink with more friends?",
+  "options": [
+   "Counting one stack",
+   "Comparing tallies",
+   "Dealing out the pile"
+  ],
+  "answer": 1,
+  "explanation": "Counting gets shorter as the pile is split further. Comparing tallies needs everyone to talk, so it stays."
+ },
+ {
+  "id": 2,
+  "stage": "check",
+  "question": "Why must the gradient average be weighted by shard size?",
+  "options": [
+   "Larger shards have noisier data",
+   "Otherwise uneven shards give a different answer from one big batch",
+   "Weights make the all-reduce faster"
+  ],
+  "answer": 1,
+  "explanation": "A plain mean treats a 16-row shard like a 240-row one. The weighted mean equals the full-batch gradient exactly."
+ },
+ {
+  "id": 3,
+  "stage": "check",
+  "question": "One worker and four workers train on the same data. What do their losses do?",
+  "options": [
+   "The four-worker loss is lower",
+   "They are equal at every step",
+   "The one-worker loss is lower"
+  ],
+  "answer": 1,
+  "explanation": "The weighted average is the full-batch gradient, so both take identical steps. Parallelism changes speed, not the result."
+ },
+ {
+  "id": 4,
+  "stage": "check",
+  "question": "In this model, why does 16 GPUs give a speedup of only 2.8?",
+  "options": [
+   "Compute does not shrink",
+   "Communication stays near 38 ms while compute drops to 8 ms",
+   "GPUs run slower in groups"
+  ],
+  "answer": 1,
+  "explanation": "Compute falls as 1/k but the all-reduce cost rises toward a ceiling, so communication dominates the step."
+ },
+ {
+  "id": 5,
+  "stage": "post",
+  "question": "What is the speedup ceiling here, however many GPUs are added?",
+  "options": [
+   "16",
+   "3.2",
+   "It has no ceiling"
+  ],
+  "answer": 1,
+  "explanation": "The step can never drop below the 40 ms all-reduce ceiling, so the speedup stays under 128 / 40 = 3.2."
+ },
+ {
+  "id": 6,
+  "stage": "post",
+  "question": "Which change raises the speedup without changing the network?",
+  "options": [
+   "A larger batch per step",
+   "Fewer GPUs",
+   "A smaller model"
+  ],
+  "answer": 0,
+  "explanation": "A larger batch raises compute time per step, so the fixed communication cost is a smaller share of it."
+ }
+]

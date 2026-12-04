@@ -1,0 +1,12 @@
+{
+  "en": {
+    "hook": "A help bot gives a bad answer. Was the right page never found, or found and ignored? One score cannot say, so grade each step.",
+    "mission": "In `code/main.py` add a sixth question that uses a synonym of a passage word, and predict its gold rank before you run `python3 code/main.py`.",
+    "clip": "Five test questions are scored one at a time. Recall@1 ends at 0.60, recall@3 at 0.80 and MRR at 0.725, and the invented line holds faithfulness at 0.50. The numbers come from `main.py`."
+  },
+  "ko": {
+    "hook": "도움말 봇이 나쁜 답을 냈어요. 맞는 페이지를 못 찾았을까요 찾고도 무시했을까요? 점수 하나로는 알 수 없으니 단계마다 채점해요.",
+    "mission": "`code/main.py`에 passage의 낱말과 동의어를 쓰는 여섯 번째 질문을 더하고 `python3 code/main.py`를 돌리기 전에 gold passage 순위를 예측해 보세요.",
+    "clip": "시험 질문 다섯 개를 하나씩 채점합니다. recall@1은 0.60 recall@3은 0.80 MRR은 0.725로 끝나고 지어낸 문장 때문에 충실도는 0.50에 머뭅니다. 숫자는 `main.py`가 계산한 값입니다."
+  }
+}

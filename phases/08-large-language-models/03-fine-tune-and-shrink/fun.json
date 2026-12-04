@@ -1,0 +1,12 @@
+{
+  "en": {
+    "hook": "You can teach a giant model with a sliver of numbers, then round it to fit your laptop.",
+    "mission": "In `code/main.py` change `with_outlier(size=30.0)` to 3.0 and compare `quant_error(w, 8)` with the block version.",
+    "clip": "The same sorted weights are rounded to fewer and fewer bits. The blue staircase gets coarser, and the title, mean error and memory for 7 billion weights come from `main.py`."
+  },
+  "ko": {
+    "hook": "아주 작은 숫자 묶음만 훈련해서 거대한 모델을 가르치고 노트북에 들어가게 반올림할 수 있어요.",
+    "mission": "`code/main.py`에서 `with_outlier(size=30.0)`를 3.0으로 바꾸고 `quant_error(w, 8)`를 블록 방식과 비교해 보세요.",
+    "clip": "정렬한 같은 가중치를 점점 적은 비트로 반올림합니다. 파란 계단이 거칠어지고 제목과 평균 오차와 가중치 70억 개의 메모리는 `main.py`가 계산한 값입니다."
+  }
+}

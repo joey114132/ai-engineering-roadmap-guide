@@ -1,0 +1,12 @@
+{
+  "en": {
+    "hook": "A table can look fine and still hide missing ages as the text \"n/a\". Clean it and the holes show up.",
+    "mission": "In `code/main.py` add a row with age `\"-5\"` to `RAW`. Predict the missing-age count, then run `python3 code/main.py` and compare.",
+    "clip": "A six-row table is cleaned in four steps. A repeated row is dropped, text becomes numbers, impossible ages go blank and city names get one spelling. Changed cells turn green, and the counts under the table come from `main.py`."
+  },
+  "ko": {
+    "hook": "표는 멀쩡해 보여도 \"n/a\"라는 글자 뒤에 결측 나이를 숨기고 있을 수 있어요. 정리하면 빈칸이 드러나요.",
+    "mission": "`code/main.py`의 `RAW`에 나이가 `\"-5\"`인 행을 더하세요. 결측 나이 개수를 예측한 다음 `python3 code/main.py`를 실행해 비교하세요.",
+    "clip": "여섯 행짜리 표를 네 단계로 정리합니다. 반복된 행을 지우고 글자를 숫자로 바꾸고 불가능한 나이를 비우고 도시 철자를 하나로 맞춥니다. 바뀐 칸은 초록색이 되고 표 아래 숫자는 `main.py`가 계산한 값입니다."
+  }
+}

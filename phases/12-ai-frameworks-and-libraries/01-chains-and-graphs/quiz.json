@@ -1,0 +1,74 @@
+[
+ {
+  "id": 1,
+  "stage": "pre",
+  "question": "A chain of steps runs. What is true of its order?",
+  "options": [
+   "It always runs the same steps in the same order",
+   "It repeats a step when the answer is weak",
+   "It picks the next step from the state"
+  ],
+  "answer": 0,
+  "explanation": "A chain is a fixed line: each step runs once and passes its result on."
+ },
+ {
+  "id": 2,
+  "stage": "check",
+  "question": "In the lesson, the first search covers 1 of 3 keys. After the chain runs, how many keys are missing?",
+  "options": [
+   "0",
+   "2",
+   "3"
+  ],
+  "answer": 1,
+  "explanation": "The chain runs draft and check once, so 3 minus 1 leaves 2 keys missing."
+ },
+ {
+  "id": 3,
+  "stage": "check",
+  "question": "What does a graph have that a chain does not?",
+  "options": [
+   "An edge chosen from the state, so it can go back",
+   "More boxes",
+   "A faster model"
+  ],
+  "answer": 0,
+  "explanation": "A conditional edge lets the check send the run back to revise."
+ },
+ {
+  "id": 4,
+  "stage": "check",
+  "question": "How many steps does the lesson graph run, and which node runs last?",
+  "options": [
+   "4 steps, revise",
+   "6 steps, check",
+   "6 steps, revise"
+  ],
+  "answer": 1,
+  "explanation": "Draft, check, revise, check, revise, check is 6 steps, and the last check finds nothing missing."
+ },
+ {
+  "id": 5,
+  "stage": "post",
+  "question": "Why must every loop in a graph have a max_steps cap?",
+  "options": [
+   "A check that never passes would run forever",
+   "It makes each node faster",
+   "The state would grow too large to print"
+  ],
+  "answer": 0,
+  "explanation": "If the check never passes, nothing else stops the loop, so a cap returns control."
+ },
+ {
+  "id": 6,
+  "stage": "post",
+  "question": "A task is: translate a sentence, then print it. Which shape fits?",
+  "options": [
+   "A graph with a loop",
+   "A chain, since each step runs once",
+   "A graph with three checks"
+  ],
+  "answer": 1,
+  "explanation": "Nothing in the task can show that an earlier step fell short, so a fixed chain is enough."
+ }
+]

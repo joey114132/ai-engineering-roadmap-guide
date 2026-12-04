@@ -1,0 +1,74 @@
+[
+ {
+  "id": 1,
+  "stage": "pre",
+  "question": "문서가 질문을 다루지 않을 때 지식 도우미는 어떻게 해야 하나요?",
+  "options": [
+   "기억에서 추측한다",
+   "not found라고 말한다",
+   "가장 가까운 chunk를 그래도 쓴다"
+  ],
+  "answer": 1,
+  "explanation": "틀린 추측은 답이 없는 것보다 나쁘므로 not found라고 말해야 합니다."
+ },
+ {
+  "id": 2,
+  "stage": "check",
+  "question": "chunk를 겹치게 자르는 이유는 무엇인가요?",
+  "options": [
+   "색인을 작게 하려고",
+   "자르는 자리에 걸친 답이 한 chunk에 온전히 나오게 하려고",
+   "중복 낱말을 없애려고"
+  ],
+  "answer": 1,
+  "explanation": "겹침은 한 chunk의 끝을 다음 chunk의 시작에 되풀이해서 경계에 있는 구절이 갈라지지 않게 합니다."
+ },
+ {
+  "id": 3,
+  "stage": "check",
+  "question": "80자로 자르면 질문 6개 중 답이 1등 chunk에 들어 있는 비율은 얼마인가요?",
+  "options": [
+   "0.50",
+   "0.83",
+   "1.00"
+  ],
+  "answer": 0,
+  "explanation": "80자에서 recall at 1은 0.50이고 recall at 3은 0.83입니다."
+ },
+ {
+  "id": 4,
+  "stage": "check",
+  "question": "200자로 자르면 chunk가 9개입니다. recall 값은 얼마인가요?",
+  "options": [
+   "둘 다 1.00",
+   "0.50과 0.83",
+   "둘 다 0.83"
+  ],
+  "answer": 0,
+  "explanation": "큰 chunk는 답 구절을 온전히 담으므로 여기서는 두 recall이 모두 1.00입니다."
+ },
+ {
+  "id": 5,
+  "stage": "post",
+  "question": "답의 끝에 붙은 `[warranty#0]`은 무슨 뜻인가요?",
+  "options": [
+   "답하는 데 0초가 걸렸다",
+   "warranty 문서의 0번 chunk에서 나온 글이다",
+   "보증이 끝났다"
+  ],
+  "answer": 1,
+  "explanation": "그 표시는 답을 읽어 온 문서와 chunk 번호를 가리킵니다."
+ },
+ {
+  "id": 6,
+  "stage": "post",
+  "question": "축구 질문은 모든 chunk에서 점수가 0.00입니다. 도우미는 무엇을 돌려주나요?",
+  "options": [
+   "not found",
+   "shipping chunk",
+   "citation이 붙은 빈 답"
+  ],
+  "answer": 0,
+  "explanation": "가장 좋은 점수가 하한 0.15보다 낮으므로 답은 not found입니다."
+ }
+]

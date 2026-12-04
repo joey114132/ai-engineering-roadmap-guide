@@ -1,0 +1,20 @@
+[
+ {"id": 1, "stage": "pre", "question": "Two classes have the same average mark. What can you not tell from the average alone?",
+  "options": ["Whether the marks are spread out or bunched together", "Which class has more students", "Which class is older"], "answer": 0,
+  "explanation": "An average is a single summary. It says nothing about how the values are distributed."},
+ {"id": 2, "stage": "check", "question": "The table has 17 runs and one model B score is empty. How many B scores does group return?",
+  "options": ["9", "8", "17"], "answer": 1,
+  "explanation": "Model B has 9 rows, and the empty cell becomes NaN, which group drops, so 8 scores remain."},
+ {"id": 3, "stage": "check", "question": "Model A's eight scores sum to 6.40. What is its mean?",
+  "options": ["0.80", "0.64", "0.08"], "answer": 0,
+  "explanation": "6.40 divided by 8 is 0.80. Model B's eight valid scores also sum to 6.40, so its mean is the same."},
+ {"id": 4, "stage": "check", "question": "The widest gap between neighbouring sorted scores is 0.02 for model A and 0.34 for model B. What does this show?",
+  "options": ["B's scores form two separate clusters", "A is broken", "Both have the same spread"], "answer": 0,
+  "explanation": "A 0.34 hole in the middle of the values means the runs split into a low group and a high group."},
+ {"id": 5, "stage": "post", "question": "Which picture best shows that model B splits into two groups of runs?",
+  "options": ["A bar of its mean", "Every run as a dot, or a histogram", "A table with only the mean"], "answer": 1,
+  "explanation": "A mean bar hides the split. Dots for every run or a histogram show the two clusters."},
+ {"id": 6, "stage": "post", "question": "You replace the empty score with 0 instead of skipping it. What happens to model B's mean?",
+  "options": ["It stays 0.80", "It falls to about 0.71, because a score that was never measured now counts as 0", "It rises"], "answer": 1,
+  "explanation": "The sum stays 6.40 but it is divided by 9 instead of 8, giving 0.711. A missing value is not a zero."}
+]

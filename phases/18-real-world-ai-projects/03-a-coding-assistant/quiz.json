@@ -1,0 +1,74 @@
+[
+ {
+  "id": 1,
+  "stage": "pre",
+  "question": "Which part of a coding assistant should your app control rather than the model?",
+  "options": [
+   "Which files can be written and which command runs",
+   "The wording of the patch",
+   "The name of the bug"
+  ],
+  "answer": 0,
+  "explanation": "The model only proposes text. The app limits the files it can touch and the command that runs."
+ },
+ {
+  "id": 2,
+  "stage": "check",
+  "question": "What does `Sandbox.path` do with `../evil.txt`?",
+  "options": [
+   "Writes it next to the folder",
+   "Raises PermissionError",
+   "Silently drops the write"
+  ],
+  "answer": 1,
+  "explanation": "The resolved path is outside the task folder, so the call is refused loudly."
+ },
+ {
+  "id": 3,
+  "stage": "check",
+  "question": "In the lesson, how many of the six tasks pass on the first attempt?",
+  "options": [
+   "3",
+   "5",
+   "6"
+  ],
+  "answer": 0,
+  "explanation": "add, first_word and vowels pass first, so pass@1 is 3 of 6."
+ },
+ {
+  "id": 4,
+  "stage": "check",
+  "question": "How many of the six tasks pass within three attempts?",
+  "options": [
+   "3",
+   "5",
+   "6"
+  ],
+  "answer": 1,
+  "explanation": "is_even passes on try 2 and clamp on try 3, so pass@3 is 5 of 6. median never passes."
+ },
+ {
+  "id": 5,
+  "stage": "post",
+  "question": "Why does `run_tests` pass `-B` to Python?",
+  "options": [
+   "To make pytest faster",
+   "So a cached .pyc cannot run the old code after a patch",
+   "To hide the output"
+  ],
+  "answer": 1,
+  "explanation": "Equal-size patches written within one second can reuse a stale .pyc, so the old bug seems to survive."
+ },
+ {
+  "id": 6,
+  "stage": "post",
+  "question": "Why does the loop have a timeout and an attempt cap?",
+  "options": [
+   "So a hanging patch or endless retries cannot run forever",
+   "So tests run in color",
+   "Because pytest requires it"
+  ],
+  "answer": 0,
+  "explanation": "A patch can hang and a model can keep failing. The limits end the run either way."
+ }
+]

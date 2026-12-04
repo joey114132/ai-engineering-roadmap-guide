@@ -1,0 +1,12 @@
+{
+  "en": {
+    "hook": "Pull a rubber sheet and every arrow on it tilts, except the ones lying along the pull. Those only grow.",
+    "mission": "In `code/main.py` change `A` to `[[1, 0], [0, 2]]`. Predict which two arrows keep their line, then run `python3 code/main.py` and check `eig2`.",
+    "clip": "A pinned square grid is pulled along one diagonal. The green arrow lies along the pull and only grows, and its off-the-line number stays at zero. The blue arrow starts off the pull, so it tilts as it grows. The numbers under the grid are computed by `main.py`."
+  },
+  "ko": {
+    "hook": "고무판을 잡아당기면 판 위의 화살표는 모두 기울지만 당기는 방향에 놓인 화살표만은 길어지기만 해요.",
+    "mission": "`code/main.py`에서 `A`를 `[[1, 0], [0, 2]]`로 바꾸세요. 어느 두 화살표가 자기 직선을 지킬지 예측한 다음 `python3 code/main.py`를 실행해 `eig2`의 결과와 비교하세요.",
+    "clip": "핀으로 고정한 정사각형 격자를 한 대각선 방향으로 잡아당깁니다. 초록 화살표는 당기는 방향에 놓여 있어서 길어지기만 하고 직선에서 벗어난 값은 0으로 남습니다. 파란 화살표는 당기는 방향에서 벗어나 시작해서 길어지면서 기웁니다. 격자 아래 숫자는 `main.py`가 계산한 값입니다."
+  }
+}

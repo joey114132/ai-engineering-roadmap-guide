@@ -1,0 +1,12 @@
+{
+  "en": {
+    "hook": "You can sort tickets, spot names and search a help centre with nothing but counting.",
+    "mission": "In `code/main.py` search for `refund card invoice`, then drop `invoice`. Predict which document comes first each time.",
+    "clip": "Six help pages are bars. The query grows from one word to three. Bars slide to new ranks and the score on each bar updates. Update card overtakes refund policy once invoice joins the query. All scores come from `main.py`."
+  },
+  "ko": {
+    "hook": "세는 것만으로 티켓을 나누고 이름을 짚고 도움말을 검색할 수 있어요.",
+    "mission": "`code/main.py`에서 `refund card invoice`를 검색한 다음 `invoice`를 빼 보세요. 매번 어느 문서가 맨 위일지 먼저 예측하세요.",
+    "clip": "도움말 페이지 여섯 개가 막대예요. 질의가 한 낱말에서 세 낱말로 늘어나요. 막대가 새 순위로 미끄러지고 막대마다 점수가 바뀌어요. invoice가 질의에 들어오면 update card가 refund policy를 앞질러요. 모든 점수는 `main.py`에서 나와요."
+  }
+}

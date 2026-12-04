@@ -1,0 +1,74 @@
+[
+ {
+  "id": 1,
+  "stage": "pre",
+  "question": "Why is comparing a query with every stored vector a problem at large scale?",
+  "options": [
+   "It gives wrong answers",
+   "The work grows with every vector added",
+   "It needs a GPU"
+  ],
+  "answer": 1,
+  "explanation": "Brute force is exact, but it checks every point, so the cost grows in step with the data."
+ },
+ {
+  "id": 2,
+  "stage": "check",
+  "question": "In the lesson, how does the index decide which lists to open?",
+  "options": [
+   "It opens the lists whose centres are nearest the query",
+   "It opens lists at random",
+   "It opens the biggest lists"
+  ],
+  "answer": 0,
+  "explanation": "A query ranks the centres by distance and opens the nearest few lists."
+ },
+ {
+  "id": 3,
+  "stage": "check",
+  "question": "What does recall measure here?",
+  "options": [
+   "How fast the search runs",
+   "The share of the true nearest neighbours the search found",
+   "How many lists exist"
+  ],
+  "answer": 1,
+  "explanation": "Recall compares the search's answer with the exact top-k from brute force."
+ },
+ {
+  "id": 4,
+  "stage": "check",
+  "question": "With one probe the index averages 56 distance checks. What is the mean recall, and what does two probes give?",
+  "options": [
+   "0.88, then 0.99",
+   "1.00, then 1.00",
+   "0.99, then 0.88"
+  ],
+  "answer": 0,
+  "explanation": "One probe finds 0.88 of the neighbours. A second probe catches most border cases and reaches 0.99."
+ },
+ {
+  "id": 5,
+  "stage": "post",
+  "question": "The search probes all 12 lists. What happens?",
+  "options": [
+   "It returns exactly the brute-force answer",
+   "It returns nothing",
+   "It returns a random answer"
+  ],
+  "answer": 0,
+  "explanation": "Every point is a candidate, so the top-k is the true top-k. It costs 12 extra checks to rank the centres."
+ },
+ {
+  "id": 6,
+  "stage": "post",
+  "question": "A new product line makes your recall at one probe fall. What is the cheapest fix to try first?",
+  "options": [
+   "Raise the probe count and measure again",
+   "Delete the index",
+   "Switch to brute force at once"
+  ],
+  "answer": 0,
+  "explanation": "More probes raise recall at a known price in work, and measuring shows if the price is acceptable."
+ }
+]
