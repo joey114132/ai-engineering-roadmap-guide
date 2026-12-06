@@ -2,6 +2,8 @@
 
 A free course that takes you from the maths behind machine learning to shipping AI systems. It has 56 short lessons in English and Korean. Each lesson builds its idea from scratch in a small Python file, then shows that same code running as an animation.
 
+**[Read it online](https://ai-engineering-from-scratch.robotics-site.workers.dev)**, nothing to install. Progress is saved in your browser. For how robots work, see the sister course [Robotics Engineering from Scratch](https://github.com/joey114132/robotics-engineering-from-scratch).
+
 <p>
 <a href="phases/06-deep-learning/01-a-neural-network-from-scratch/assets/clip.mp4"><img src="phases/06-deep-learning/01-a-neural-network-from-scratch/assets/clip.gif" width="32%" alt="A small network learns XOR"></a>
 <a href="phases/07-natural-language-processing/02-attention/assets/clip.mp4"><img src="phases/07-natural-language-processing/02-attention/assets/clip.gif" width="32%" alt="Attention weights for one query"></a>
