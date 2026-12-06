@@ -154,4 +154,4 @@ The [stages/](stages/) folder holds the longer reference guide behind the lesson
 
 ## Licence
 
-Text, figures and code are released under [CC BY 4.0](LICENSE), the only licence file in this repository. The topic list is credited to its author above.
+Text and figures: [CC BY 4.0](LICENSE). The code may be used freely. The topic list is credited to its author above.
