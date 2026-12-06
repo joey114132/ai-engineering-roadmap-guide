@@ -32,15 +32,15 @@ The model keeps nothing between calls, so your code owns the history, the limit 
 
 *The box is what the model sees. By the last turn the name has slid out of it.*
 
-![One chat turn from history to log](../assets/diagram-chat-turn.png)
+![One chat turn from history to log](../assets/diagram-chat-turn.gif)
 
 *The model keeps nothing between calls.*
 
-![Trimming forgets and pinning remembers](../assets/diagram-pin-fact.png)
+![Trimming forgets and pinning remembers](../assets/diagram-pin-fact.gif)
 
 *A pinned fact survives trimming.*
 
-![Characters sent per turn against the limit](../assets/fig-history-window.png)
+![Characters sent per turn against the limit](../assets/fig-history-window.gif)
 
 *From turn 4 the name is gone from what the model sees.*
 

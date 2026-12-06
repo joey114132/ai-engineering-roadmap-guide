@@ -34,15 +34,15 @@ Many AI systems score or flag things, so you must know what a flag means when th
 
 *Each email is random, so the estimate wobbles first and then settles near the exact value.*
 
-![Two dice counted to get one sixth](../assets/diagram-two-counts.png)
+![Two dice counted to get one sixth](../assets/diagram-two-counts.gif)
 
 *Count the ways, count all outcomes, then divide.*
 
-![Ten thousand emails split into flagged piles](../assets/diagram-flagged-pile.png)
+![Ten thousand emails split into flagged piles](../assets/diagram-flagged-pile.gif)
 
 *Flagged mail is mostly good mail, because good mail is far more common.*
 
-![Flagged spam share against the base rate for two filters](../assets/fig-flagged-share.png)
+![Flagged spam share against the base rate for two filters](../assets/fig-flagged-share.gif)
 
 *A rarer event makes a flag mean less, and a pickier filter makes it mean more.*
 

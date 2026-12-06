@@ -34,15 +34,15 @@ Real AI APIs check a key on every request and push slow work into a queue, so on
 
 *The memory queue ends with 2 jobs done. The database queue ends with all 6.*
 
-![The checks that decide 401, 403 or 200](../assets/diagram-keys.png)
+![The checks that decide 401, 403 or 200](../assets/diagram-keys.gif)
 
 *No known key is 401. A known key without permission is 403.*
 
-![A request saves a job and replies at once](../assets/diagram-queue.png)
+![A request saves a job and replies at once](../assets/diagram-queue.gif)
 
 *The worker claims the job with a lease.*
 
-![Jobs finished or lost after a worker crash](../assets/fig-crash-survival.png)
+![Jobs finished or lost after a worker crash](../assets/fig-crash-survival.gif)
 
 *What is written to disk survives a restart.*
 

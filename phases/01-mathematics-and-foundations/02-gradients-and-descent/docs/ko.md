@@ -34,15 +34,15 @@ gradient descent는 아래쪽으로 한 걸음씩 되풀이해서 내려가 loss
 
 *회색은 기어가고 초록은 도착하고 주황은 걸음마다 더 멀리 튀어 나갑니다.*
 
-![기울기를 재고 걷는 되풀이 흐름](../assets/diagram-descent-loop.png)
+![기울기를 재고 걷는 되풀이 흐름](../assets/diagram-descent-loop.gif)
 
 *이 되풀이에는 지금 서 있는 곳의 기울기만 있으면 됩니다.*
 
-![한 골짜기를 세 가지 걸음 폭으로 내려가는 결과](../assets/diagram-step-sizes.png)
+![한 골짜기를 세 가지 걸음 폭으로 내려가는 결과](../assets/diagram-step-sizes.gif)
 
 *너무 작으면 226걸음 0.1이면 21걸음 0.3이면 끝내 도착하지 못합니다.*
 
-![학습률 네 가지의 걸음별 loss](../assets/fig-loss-by-rate.png)
+![학습률 네 가지의 걸음별 loss](../assets/fig-loss-by-rate.gif)
 
 *0.25 아래에서는 loss가 줄고 그 위에서는 폭발합니다.*
 

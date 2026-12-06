@@ -29,7 +29,7 @@ def main():
     for w, c in ((0, BLUE), (len(windows) - 1, ORANGE)):
         ax2.hist(windows[w], bins=bins, density=True, alpha=0.5, color=c, label=f"window {w}")
     ax2.set_xlabel("feature value")
-    ax2.set_ylabel("share of requests")
+    ax2.set_ylabel("density of requests")
     ax2.set_title("The last window sits far right")
     ax2.legend(frameon=False, fontsize=11)
     fig.tight_layout()

@@ -34,15 +34,15 @@ A layer is a matrix, so what a matrix does to arrows is what a layer does to dat
 
 *A pinned grid is pulled along one diagonal. Green only grows, and blue tilts.*
 
-![A layer applies one matrix to an input vector](../assets/diagram-layer-flow.png)
+![A layer applies one matrix to an input vector](../assets/diagram-layer-flow.gif)
 
 *One matrix acts on every vector that enters.*
 
-![Arrows along two directions keep their line](../assets/diagram-eigen-cases.png)
+![Arrows along two directions keep their line](../assets/diagram-eigen-cases.gif)
 
 *Only two directions keep their line.*
 
-![Turn and stretch against input direction](../assets/fig-turn-and-stretch.png)
+![Turn and stretch against input direction](../assets/fig-turn-and-stretch.gif)
 
 *The turn is zero at exactly two directions, where stretch is extreme.*
 

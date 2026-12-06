@@ -34,15 +34,15 @@ Split first: 30 development rows and 30 sealed test rows. Inside the development
 
 *From degree 1 to 9 the training error flattens near 0.08 while validation error bottoms out at degree 4 and then climbs to 120.*
 
-![Development rows and sealed test rows](../assets/diagram-split-plan.png)
+![Development rows and sealed test rows](../assets/diagram-split-plan.gif)
 
 *The test rows are opened once.*
 
-![Try a degree, score it on held-out folds, keep the best](../assets/diagram-tuning-loop.png)
+![Try a degree, score it on held-out folds, keep the best](../assets/diagram-tuning-loop.gif)
 
 *Every degree gets the same five-fold test.*
 
-![Training and validation error by degree, and the peeking effect](../assets/fig-validation-and-peeking.png)
+![Training and validation error by degree, and the peeking effect](../assets/fig-validation-and-peeking.gif)
 
 *The best of 300 random guessers scores 0.80 on the rows used to pick it, but only 0.50 on fresh rows.*
 

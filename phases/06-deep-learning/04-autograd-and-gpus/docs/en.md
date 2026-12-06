@@ -34,15 +34,15 @@ PyTorch and TensorFlow record the graph, walk it backward, and hand the independ
 
 *Blue values go forward, then orange gradients come back.*
 
-![Autograd computes forward and then walks back](../assets/diagram-autograd.png)
+![Autograd computes forward and then walks back](../assets/diagram-autograd.gif)
 
 *The framework writes the backward pass for you.*
 
-![A matmul splits into independent dot products](../assets/diagram-gpu-parallel.png)
+![A matmul splits into independent dot products](../assets/diagram-gpu-parallel.gif)
 
 *Each dot product can run on its own lane.*
 
-![Loop and vectorised matmul time against size](../assets/fig-loop-vs-vector.png)
+![Loop and vectorised matmul time against size](../assets/fig-loop-vs-vector.gif)
 
 *One vectorised call beats a Python loop at every size.*
 

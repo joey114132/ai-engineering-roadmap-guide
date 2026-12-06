@@ -35,15 +35,15 @@ Real AI products search millions of vectors, so they accept a small loss of reca
 
 *Probing more lists lights up more points, and the search finds all five true neighbours.*
 
-![Points are grouped into lists by their nearest centre](../assets/diagram-build.png)
+![Points are grouped into lists by their nearest centre](../assets/diagram-build.gif)
 
 *Build once, ahead of any query.*
 
-![A query ranks the centres and scans only the nearest lists](../assets/diagram-search.png)
+![A query ranks the centres and scans only the nearest lists](../assets/diagram-search.gif)
 
 *Each query looks in only a few lists.*
 
-![Recall and distance checks against lists probed](../assets/fig-recall-and-work.png)
+![Recall and distance checks against lists probed](../assets/fig-recall-and-work.gif)
 
 *Recall jumps by three lists while the work stays small.*
 

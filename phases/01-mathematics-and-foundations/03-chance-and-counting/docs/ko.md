@@ -34,15 +34,15 @@ probability는 원하는 경우의 수를 모든 경우의 수로 나눈 값이�
 
 *메일은 하나하나가 무작위라서 추정값은 처음에 흔들리다가 정확한 값 근처에서 가라앉습니다.*
 
-![주사위 두 개를 세어 6분의 1을 얻는 흐름](../assets/diagram-two-counts.png)
+![주사위 두 개를 세어 6분의 1을 얻는 흐름](../assets/diagram-two-counts.gif)
 
 *가능한 경우를 세고 모든 경우를 센 다음 나눕니다.*
 
-![메일 만 통을 걸러진 더미로 나눈 모습](../assets/diagram-flagged-pile.png)
+![메일 만 통을 걸러진 더미로 나눈 모습](../assets/diagram-flagged-pile.gif)
 
 *정상 메일이 훨씬 흔하므로 걸러진 메일은 대부분 정상 메일입니다.*
 
-![기본 비율에 따른 걸러진 스팸 비율](../assets/fig-flagged-share.png)
+![기본 비율에 따른 걸러진 스팸 비율](../assets/fig-flagged-share.gif)
 
 *대상이 드물수록 표시의 의미는 작아지고 필터가 까다로울수록 의미는 커집니다.*
 

@@ -34,15 +34,15 @@ Nearly every model input is an array, so speed and correct shapes decide whether
 
 *After each column is rescaled, the nearest neighbour of email 0 changes from email 1 to email 2.*
 
-![One row of means used on every row](../assets/diagram-stretch-mean.png)
+![One row of means used on every row](../assets/diagram-stretch-mean.gif)
 
 *The mean row is stretched down every row, not copied.*
 
-![The broadcasting rule](../assets/diagram-broadcast-rule.png)
+![The broadcasting rule](../assets/diagram-broadcast-rule.gif)
 
 *Sizes must be equal or 1, checked from the right.*
 
-![Distances before and after standardizing](../assets/fig-nearest-before-after.png)
+![Distances before and after standardizing](../assets/fig-nearest-before-after.gif)
 
 *Raw distances follow length. Standardized distances count both columns.*
 

@@ -34,15 +34,15 @@
 
 *요청 1과 2는 모델에 닿아 200을 받고 요청 3은 필드가 빠져 422를 받습니다.*
 
-![요청 하나가 거치는 길](../assets/diagram-request-path.png)
+![요청 하나가 거치는 길](../assets/diagram-request-path.gif)
 
 *잘못된 입력은 검사에서 바로 답하고 모델에는 닿지 않습니다.*
 
-![한 번 학습하고 여러 번 쓰는 흐름](../assets/diagram-train-once.png)
+![한 번 학습하고 여러 번 쓰는 흐름](../assets/diagram-train-once.gif)
 
 *학습이 끝나면 weights를 저장하고 서버가 한 번 불러옵니다.*
 
-![학습 loss와 서비스하는 확률 곡선](../assets/fig-train-and-serve.png)
+![학습 loss와 서비스하는 확률 곡선](../assets/fig-train-and-serve.gif)
 
 *학습으로 loss가 0.69에서 0.01로 내려갑니다. 링크가 많을수록 서비스하는 확률이 오릅니다.*
 

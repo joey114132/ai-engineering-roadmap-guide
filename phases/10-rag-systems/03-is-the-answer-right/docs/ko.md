@@ -33,15 +33,15 @@ RAG 시스템은 두 곳에서 틀릴 수 있어요. 노트를 펼쳐 놓고 시
 
 *질문 다섯 개를 거치며 합계가 쌓입니다. 지어낸 문장 하나가 충실도 점수를 절반으로 깎습니다.*
 
-![단계마다 따로 매기는 점수](../assets/diagram-score-steps.png)
+![단계마다 따로 매기는 점수](../assets/diagram-score-steps.gif)
 
 *검색과 답변은 점수가 따로 있습니다.*
 
-![어느 단계가 틀렸나](../assets/diagram-triage.png)
+![어느 단계가 틀렸나](../assets/diagram-triage.gif)
 
 *틀린 답 세 종류에는 고치는 곳도 세 곳입니다.*
 
-![gold passage 순위와 충실도](../assets/fig-retrieval-and-faithfulness.png)
+![gold passage 순위와 충실도](../assets/fig-retrieval-and-faithfulness.gif)
 
 *주문이 망가졌을 때를 묻는 질문은 맞는 글을 끝내 찾지 못합니다.*
 

@@ -34,15 +34,15 @@ XOR은 두 입력 중 정확히 하나만 켜졌을 때 참입니다. 그림으�
 
 *빨간 영역이 휘어서 네 모서리가 각자 자기 편에 놓입니다.*
 
-![추측은 앞으로 가고 잘못의 몫은 뒤로 돌아오는 학습 한 단계](../assets/diagram-train-step.png)
+![추측은 앞으로 가고 잘못의 몫은 뒤로 돌아오는 학습 한 단계](../assets/diagram-train-step.gif)
 
 *추측은 앞으로 가고 잘못의 몫은 되돌아옵니다.*
 
-![hidden layer가 있으면 직선 하나로 XOR을 나눈다](../assets/diagram-why-hidden.png)
+![hidden layer가 있으면 직선 하나로 XOR을 나눈다](../assets/diagram-why-hidden.gif)
 
 *hidden layer가 없으면 직선 하나로는 4개 중 3개까지만 맞힙니다.*
 
-![학습률 세 가지에서 단계에 따른 loss](../assets/fig-learning-rate.png)
+![학습률 세 가지에서 단계에 따른 loss](../assets/fig-learning-rate.gif)
 
 *너무 작으면 느리고 너무 크면 loss가 치솟습니다.*
 

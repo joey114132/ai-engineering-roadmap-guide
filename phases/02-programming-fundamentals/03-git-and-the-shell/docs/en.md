@@ -34,15 +34,15 @@ AI work changes code, data and settings constantly, so you need a history that c
 
 *Four commits each hold their parent's id. Editing the first message changes all four ids.*
 
-![Where a change travels in git](../assets/diagram-git-places.png)
+![Where a change travels in git](../assets/diagram-git-places.gif)
 
 *You edit, stage with add, and seal with commit.*
 
-![Three shell tools joined by pipes](../assets/diagram-shell-pipe.png)
+![Three shell tools joined by pipes](../assets/diagram-shell-pipe.gif)
 
 *Each tool reads the previous one's text.*
 
-![Hash bits changed by editing one character](../assets/fig-hash-bits.png)
+![Hash bits changed by editing one character](../assets/fig-hash-bits.gif)
 
 *Editing one character flips about half of the 160 hash bits.*
 

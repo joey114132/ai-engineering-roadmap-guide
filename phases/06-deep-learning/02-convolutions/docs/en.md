@@ -34,15 +34,15 @@ Image models reuse one small kernel everywhere, so they need far fewer weights a
 
 *The blue window slides and each score fills one cell.*
 
-![One window times the kernel gives one number](../assets/diagram-slide.png)
+![One window times the kernel gives one number](../assets/diagram-slide.gif)
 
 *Multiply the window by the kernel and add.*
 
-![A small CNN stacks convolution, pooling and a classifier](../assets/diagram-cnn-stack.png)
+![A small CNN stacks convolution, pooling and a classifier](../assets/diagram-cnn-stack.gif)
 
 *Nine shared weights replace thousands.*
 
-![Image, edge map and pooled map side by side](../assets/fig-feature-maps.png)
+![Image, edge map and pooled map side by side](../assets/fig-feature-maps.gif)
 
 *Left edges score positive and right edges negative.*
 

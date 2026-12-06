@@ -34,15 +34,15 @@ layer는 행렬이므로 행렬이 화살표에 하는 일이 곧 layer가 데�
 
 *핀으로 고정한 격자를 한 대각선 방향으로 잡아당깁니다. 초록은 길어지기만 하고 파랑은 기웁니다.*
 
-![layer가 입력 vector에 행렬 하나를 적용하는 흐름](../assets/diagram-layer-flow.png)
+![layer가 입력 vector에 행렬 하나를 적용하는 흐름](../assets/diagram-layer-flow.gif)
 
 *행렬 하나가 들어오는 모든 vector에 작용합니다.*
 
-![두 방향의 화살표는 자기 직선을 지킨다](../assets/diagram-eigen-cases.png)
+![두 방향의 화살표는 자기 직선을 지킨다](../assets/diagram-eigen-cases.gif)
 
 *두 방향만 자기 직선을 지킵니다.*
 
-![입력 방향에 따른 회전과 늘어남](../assets/fig-turn-and-stretch.png)
+![입력 방향에 따른 회전과 늘어남](../assets/fig-turn-and-stretch.gif)
 
 *회전은 정확히 두 방향에서 0이고 그 방향에서 늘어남이 극단입니다.*
 

@@ -32,15 +32,15 @@ Cut each input into pieces, count the pieces, and watch the cost, because every 
 
 *A short window slides over the wave, and each slice adds one column showing which pitch is loudest.*
 
-![Text, sound and image pieces join into one sequence for one model](../assets/diagram-one-sequence.png)
+![Text, sound and image pieces join into one sequence for one model](../assets/diagram-one-sequence.gif)
 
 *Each kind of input becomes tokens, and the model sees one row.*
 
-![Counting video tokens by sharing time](../assets/diagram-video-tokens.png)
+![Counting video tokens by sharing time](../assets/diagram-video-tokens.gif)
 
 *Letting a patch span two frames halves the tokens.*
 
-![Spectrogram of a tone that changes pitch, and relative video cost](../assets/fig-spectrogram-and-tokens.png)
+![Spectrogram of a tone that changes pitch, and relative video cost](../assets/fig-spectrogram-and-tokens.gif)
 
 *The spectrogram shows the pitch jump, and sharing time cuts tokens to half and attention pairs to a quarter.*
 

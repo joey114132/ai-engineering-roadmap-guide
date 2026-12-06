@@ -34,15 +34,15 @@ AI 작업은 코드와 데이터와 설정이 계속 바뀌므로 몰래 고쳐 
 
 *commit 네 개는 각자 부모의 id를 품고 있습니다. 첫 메시지를 고치면 id 네 개가 모두 바뀝니다.*
 
-![git에서 변경이 지나가는 자리](../assets/diagram-git-places.png)
+![git에서 변경이 지나가는 자리](../assets/diagram-git-places.gif)
 
 *고치고 add로 올려 두고 commit으로 봉합니다.*
 
-![pipe로 이은 셸 도구 세 개](../assets/diagram-shell-pipe.png)
+![pipe로 이은 셸 도구 세 개](../assets/diagram-shell-pipe.gif)
 
 *각 도구가 앞 도구의 글자를 읽습니다.*
 
-![글자 하나를 고칠 때 바뀌는 해시 비트](../assets/fig-hash-bits.png)
+![글자 하나를 고칠 때 바뀌는 해시 비트](../assets/fig-hash-bits.gif)
 
 *글자 하나를 고치면 160비트 중 절반쯤이 뒤집힙니다.*
 

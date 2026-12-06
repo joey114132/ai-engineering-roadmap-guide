@@ -32,15 +32,15 @@ The model may only repeat what retrieval hands it, so the quality of the chunks 
 
 *A question scores every chunk. A football question scores none, so the answer is not found.*
 
-![Documents become chunks, vectors and a cited answer](../assets/diagram-rag-pipeline.png)
+![Documents become chunks, vectors and a cited answer](../assets/diagram-rag-pipeline.gif)
 
 *Only the chunks answer, never memory.*
 
-![A score floor decides between an answer and not found](../assets/diagram-not-found.png)
+![A score floor decides between an answer and not found](../assets/diagram-not-found.gif)
 
 *A wrong guess is worse than no answer.*
 
-![Recall for two chunk sizes](../assets/fig-recall-by-chunk-size.png)
+![Recall for two chunk sizes](../assets/fig-recall-by-chunk-size.gif)
 
 *Cutting 80 characters loses half the answers at the top spot.*
 

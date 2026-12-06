@@ -33,15 +33,15 @@
 
 *문서 3이 먼저 시작하고 문서 0이 따라붙다가 reranker가 문서 0을 맨 위에 올립니다.*
 
-![질문이 pipeline을 지나는 흐름](../assets/diagram-hybrid-pipeline.png)
+![질문이 pipeline을 지나는 흐름](../assets/diagram-hybrid-pipeline.gif)
 
 *두 검색이 나란히 돌고 합치기와 재정렬이 이어집니다.*
 
-![두 검색이 서로의 빈틈을 메운다](../assets/diagram-search-gaps.png)
+![두 검색이 서로의 빈틈을 메운다](../assets/diagram-search-gaps.gif)
 
 *뜻 검색은 코드를 놓치고 키워드 검색은 코드를 잡습니다.*
 
-![단계마다 문서 세 개의 순위](../assets/fig-rank-by-step.png)
+![단계마다 문서 세 개의 순위](../assets/fig-rank-by-step.gif)
 
 *문서 0과 문서 3은 reranker가 가를 때까지 자리를 바꿉니다.*
 

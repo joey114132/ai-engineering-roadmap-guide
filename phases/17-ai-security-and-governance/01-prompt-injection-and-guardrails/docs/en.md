@@ -34,15 +34,15 @@ A model cannot reliably tell data from instructions, so limit what its proposed 
 
 *Four hostile pages are read. The gate's bar stays at zero.*
 
-![A gate sits between the model's proposal and the tool](../assets/diagram-gate-flow.png)
+![A gate sits between the model's proposal and the tool](../assets/diagram-gate-flow.gif)
 
 *The gate checks the call, not the model's mood.*
 
-![Three proposed calls and their verdicts](../assets/diagram-gate-verdicts.png)
+![Three proposed calls and their verdicts](../assets/diagram-gate-verdicts.gif)
 
 *Unknown tools and extra arguments are refused.*
 
-![Injected calls executed by each defence](../assets/fig-attacks-by-defence.png)
+![Injected calls executed by each defence](../assets/fig-attacks-by-defence.gif)
 
 *Markers alone stop nothing. The gate stops all four.*
 

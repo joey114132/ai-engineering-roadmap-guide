@@ -34,15 +34,15 @@ convolution은 작은 창을 그림 위로 밀면서 모든 자리에 점수를 
 
 *파란 창이 밀리면서 점수가 한 칸씩 채워집니다.*
 
-![창과 kernel을 곱하면 숫자 하나가 나온다](../assets/diagram-slide.png)
+![창과 kernel을 곱하면 숫자 하나가 나온다](../assets/diagram-slide.gif)
 
 *창에 kernel을 곱해서 더합니다.*
 
-![작은 CNN은 convolution과 pooling과 분류기를 쌓는다](../assets/diagram-cnn-stack.png)
+![작은 CNN은 convolution과 pooling과 분류기를 쌓는다](../assets/diagram-cnn-stack.gif)
 
 *공유하는 weight 9개가 수천 개를 대신합니다.*
 
-![이미지와 가장자리 지도와 pooling 지도를 나란히 놓은 그림](../assets/fig-feature-maps.png)
+![이미지와 가장자리 지도와 pooling 지도를 나란히 놓은 그림](../assets/fig-feature-maps.gif)
 
 *왼쪽 가장자리는 양수이고 오른쪽 가장자리는 음수입니다.*
 

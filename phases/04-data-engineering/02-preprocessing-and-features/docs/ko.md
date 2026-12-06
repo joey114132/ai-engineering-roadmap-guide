@@ -34,15 +34,15 @@ preprocessing은 빈칸을 채우고 열들을 같은 눈금으로 맞추는 일
 
 *빈칸은 train median으로 채우고 모든 점은 train 숫자로 스케일됩니다.*
 
-![train에서 배우고 test에 다시 쓰는 흐름](../assets/diagram-fit-on-train.png)
+![train에서 배우고 test에 다시 쓰는 흐름](../assets/diagram-fit-on-train.gif)
 
 *test 행은 숫자를 받기만 하고 숫자를 바꾸지 못합니다.*
 
-![원래 열이 특성이 되는 과정](../assets/diagram-columns-to-features.png)
+![원래 열이 특성이 되는 과정](../assets/diagram-columns-to-features.gif)
 
 *원래 열 하나가 모델이 쓸 수 있는 열 하나 이상이 됩니다.*
 
-![train과 test 행의 비교와 정직한 평균과 누수된 평균](../assets/fig-leak-gap.png)
+![train과 test 행의 비교와 정직한 평균과 누수된 평균](../assets/fig-leak-gap.gif)
 
 *모든 행으로 맞추면 test 평균이 -1.93에서 -1.09로 끌려 올라와서 차이가 가려집니다.*
 

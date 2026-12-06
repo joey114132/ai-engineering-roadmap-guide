@@ -32,15 +32,15 @@
 
 *짧은 창이 파형 위를 미끄러지고 조각마다 가장 센 음높이를 보여 주는 열이 하나씩 더해집니다.*
 
-![글과 소리와 이미지 조각이 한 줄이 되어 모델 하나로 들어가는 그림](../assets/diagram-one-sequence.png)
+![글과 소리와 이미지 조각이 한 줄이 되어 모델 하나로 들어가는 그림](../assets/diagram-one-sequence.gif)
 
 *입력 종류마다 token이 되고 모델은 한 줄을 봅니다.*
 
-![시간을 나눠 쓰는 영상 token 세기](../assets/diagram-video-tokens.png)
+![시간을 나눠 쓰는 영상 token 세기](../assets/diagram-video-tokens.gif)
 
 *patch 하나가 프레임 두 장에 걸치게 하면 token이 절반이 됩니다.*
 
-![음높이가 바뀌는 소리의 스펙트로그램과 영상 비용 비교](../assets/fig-spectrogram-and-tokens.png)
+![음높이가 바뀌는 소리의 스펙트로그램과 영상 비용 비교](../assets/fig-spectrogram-and-tokens.gif)
 
 *스펙트로그램은 음높이가 뛰는 모습을 보여 주고 시간을 나눠 쓰면 token은 절반 attention 쌍은 4분의 1이 됩니다.*
 

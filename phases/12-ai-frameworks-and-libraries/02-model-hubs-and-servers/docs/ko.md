@@ -34,15 +34,15 @@ model server는 의자가 몇 개 없는 카페와 같아요. 한 팀이 모두 
 
 *같은 여섯 답이 정적 batching에서는 15단계에 끝나고 연속 batching에서는 9단계에 끝납니다.*
 
-![브랜치 이름이 고정된 commit id로 이어지는 흐름](../assets/diagram-hub.png)
+![브랜치 이름이 고정된 commit id로 이어지는 흐름](../assets/diagram-hub.gif)
 
 *브랜치가 아니라 commit id를 고정합니다.*
 
-![scheduler가 slot을 다시 채우고 KV block을 나눠 주는 흐름](../assets/diagram-server.png)
+![scheduler가 slot을 다시 채우고 KV block을 나눠 주는 흐름](../assets/diagram-server.gif)
 
 *scheduler는 매 단계 일합니다.*
 
-![답마다 끝나는 단계와 KV 메모리 사용량 비교](../assets/fig-latency-and-memory.png)
+![답마다 끝나는 단계와 KV 메모리 사용량 비교](../assets/fig-latency-and-memory.gif)
 
 *짧은 답은 일찍 나가고 block은 메모리를 덜 잡습니다.*
 

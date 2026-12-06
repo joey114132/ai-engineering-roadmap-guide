@@ -34,15 +34,15 @@ You cannot defend against an attack you never tried, and one average hides the g
 
 *Ten attacks run. The guard cuts leaks from seven to one.*
 
-![The red-team loop from attacks to a rerun](../assets/diagram-red-team-loop.png)
+![The red-team loop from attacks to a rerun](../assets/diagram-red-team-loop.gif)
 
 *Keep the attack that still works.*
 
-![One risk row with control, owner and date](../assets/diagram-risk-row.png)
+![One risk row with control, owner and date](../assets/diagram-risk-row.gif)
 
 *Every risk row points at a control, an owner and a date.*
 
-![Accuracy by group against the overall average](../assets/fig-group-accuracy.png)
+![Accuracy by group against the overall average](../assets/fig-group-accuracy.gif)
 
 *The overall 0.91 hides a 0.70 group.*
 

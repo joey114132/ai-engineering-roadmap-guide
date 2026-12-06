@@ -32,15 +32,15 @@
 
 *상자는 모델이 보는 범위입니다. 마지막 턴에는 이름이 그 밖으로 밀려나 있습니다.*
 
-![기록에서 로그까지 한 턴의 흐름](../assets/diagram-chat-turn.png)
+![기록에서 로그까지 한 턴의 흐름](../assets/diagram-chat-turn.gif)
 
 *모델은 호출 사이에 아무것도 기억하지 않습니다.*
 
-![자르면 잊고 고정하면 기억하는 흐름](../assets/diagram-pin-fact.png)
+![자르면 잊고 고정하면 기억하는 흐름](../assets/diagram-pin-fact.gif)
 
 *고정한 사실은 잘려도 남습니다.*
 
-![턴마다 보낸 글자 수와 한도](../assets/fig-history-window.png)
+![턴마다 보낸 글자 수와 한도](../assets/fig-history-window.gif)
 
 *4번째 턴부터 모델이 보는 글에서 이름이 사라집니다.*
 

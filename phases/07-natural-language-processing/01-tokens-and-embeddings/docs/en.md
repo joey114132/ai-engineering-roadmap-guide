@@ -34,15 +34,15 @@ Every language model starts here: tokens decide what the model sees, and embeddi
 
 *Each merge glues the most common pair, and the token count falls.*
 
-![Text is split into tokens, then looked up as vectors](../assets/diagram-text-to-vectors.png)
+![Text is split into tokens, then looked up as vectors](../assets/diagram-text-to-vectors.gif)
 
 *Tokens are looked up as vectors.*
 
-![BPE counts pairs, glues one, and repeats](../assets/diagram-bpe-loop.png)
+![BPE counts pairs, glues one, and repeats](../assets/diagram-bpe-loop.gif)
 
 *One loop builds the whole vocabulary.*
 
-![Token count against merges, and a map of word vectors](../assets/fig-merges-and-map.png)
+![Token count against merges, and a map of word vectors](../assets/fig-merges-and-map.gif)
 
 *Animals and foods separate on the map.*
 

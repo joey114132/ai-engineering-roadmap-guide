@@ -34,15 +34,15 @@ Real chat products stream every answer, so the first-token wait, not the total t
 
 *Streaming shows text at 0.35 s. Waiting for the whole answer shows it at 1.30 s.*
 
-![A token travels from the model to the screen as a server-sent event](../assets/diagram-sse.png)
+![A token travels from the model to the screen as a server-sent event](../assets/diagram-sse.gif)
 
 *Each event ends with a blank line.*
 
-![The WebSocket handshake](../assets/diagram-handshake.png)
+![The WebSocket handshake](../assets/diagram-handshake.gif)
 
 *Both sides agree on a key, then send frames.*
 
-![Seconds until the reader sees text, with and without streaming](../assets/fig-first-token-wait.png)
+![Seconds until the reader sees text, with and without streaming](../assets/fig-first-token-wait.gif)
 
 *Longer answers cost more to wait for. Streaming does not.*
 

@@ -34,15 +34,15 @@ A capped writer and critic loop gives a second opinion, and an MCP server gives 
 
 *The scripted writer is accepted in round two. The stubborn one is stopped at round three.*
 
-![Writer and critic](../assets/diagram-writer-critic.png)
+![Writer and critic](../assets/diagram-writer-critic.gif)
 
 *The critic sends feedback back to the writer.*
 
-![An agent talks to an MCP server](../assets/diagram-mcp.png)
+![An agent talks to an MCP server](../assets/diagram-mcp.gif)
 
 *The agent lists tools first, then calls one.*
 
-![Problems per round and three kinds of reply](../assets/fig-rounds-and-replies.png)
+![Problems per round and three kinds of reply](../assets/fig-rounds-and-replies.gif)
 
 *A failed tool is a result. An unknown tool is a protocol error.*
 

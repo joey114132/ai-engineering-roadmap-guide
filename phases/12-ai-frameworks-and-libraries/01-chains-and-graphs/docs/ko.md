@@ -34,15 +34,15 @@ graph는 국을 맛보고 간이 모자라면 냄비로 돌아가는 요리사�
 
 *graph는 여섯 단계를 실행하고 답은 키워드 0개에서 3개로 늘어납니다.*
 
-![chain이 상자 세 개를 한 번씩 실행하는 흐름](../assets/diagram-chain.png)
+![chain이 상자 세 개를 한 번씩 실행하는 흐름](../assets/diagram-chain.gif)
 
 *chain에는 되돌아가는 길이 없습니다.*
 
-![graph가 check에서 revise로 갔다가 돌아오는 흐름](../assets/diagram-graph.png)
+![graph가 check에서 revise로 갔다가 돌아오는 흐름](../assets/diagram-graph.gif)
 
 *check가 다시 고칠지 끝낼지를 고릅니다.*
 
-![단계마다 채운 키워드 수를 chain과 graph로 비교한 그림](../assets/fig-keys-covered.png)
+![단계마다 채운 키워드 수를 chain과 graph로 비교한 그림](../assets/fig-keys-covered.gif)
 
 *chain은 키워드 1개에서 멈추고 graph는 3개까지 갑니다.*
 

@@ -34,15 +34,15 @@ red teaming은 자물쇠 전문가를 불러 내 가게의 창문을 하나씩 �
 
 *공격 열 개를 돌립니다. guard는 누출을 일곱에서 하나로 줄입니다.*
 
-![공격에서 다시 실행까지 이어지는 red team 고리](../assets/diagram-red-team-loop.png)
+![공격에서 다시 실행까지 이어지는 red team 고리](../assets/diagram-red-team-loop.gif)
 
 *아직 통하는 공격은 남겨 둡니다.*
 
-![대책과 담당자와 날짜가 있는 위험 한 줄](../assets/diagram-risk-row.png)
+![대책과 담당자와 날짜가 있는 위험 한 줄](../assets/diagram-risk-row.gif)
 
 *위험 한 줄마다 대책과 담당자와 날짜를 가리킵니다.*
 
-![그룹별 정확도와 전체 평균 비교](../assets/fig-group-accuracy.png)
+![그룹별 정확도와 전체 평균 비교](../assets/fig-group-accuracy.gif)
 
 *전체 0.91은 0.70인 그룹을 가립니다.*
 

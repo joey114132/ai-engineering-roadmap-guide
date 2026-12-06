@@ -33,15 +33,15 @@
 
 *메시지가 도착하고 가장 오래된 것은 회색이 되며 고정하기 전까지 주문번호는 사라집니다.*
 
-![프롬프트 시험: 답하기, 맞은 수 세기, 최고 고르기](../assets/diagram-prompt-test-loop.png)
+![프롬프트 시험: 답하기, 맞은 수 세기, 최고 고르기](../assets/diagram-prompt-test-loop.gif)
 
 *한 가지만 바꾸고 같은 사례로 돌려서 점수가 가장 높은 것을 고릅니다.*
 
-![system, 오래된 메시지, 새 메시지가 창을 두고 겨루는 모습](../assets/diagram-window.png)
+![system, 오래된 메시지, 새 메시지가 창을 두고 겨루는 모습](../assets/diagram-window.gif)
 
 *system message는 남고 가장 오래된 메시지부터 나갑니다.*
 
-![예산별 prompt 점수와 남는 메시지 수](../assets/fig-prompt-scores-and-budget.png)
+![예산별 prompt 점수와 남는 메시지 수](../assets/fig-prompt-scores-and-budget.gif)
 
 *통과하는 표현은 하나뿐이고 오래된 사실은 가장 큰 예산에서야 돌아옵니다.*
 

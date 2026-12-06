@@ -34,15 +34,15 @@
 
 *스트리밍하면 0.35초에 글이 보입니다. 답 전체를 기다리면 1.30초에 보입니다.*
 
-![token 하나가 server-sent event로 모델에서 화면까지 가는 길](../assets/diagram-sse.png)
+![token 하나가 server-sent event로 모델에서 화면까지 가는 길](../assets/diagram-sse.gif)
 
 *event는 빈 줄로 끝납니다.*
 
-![WebSocket 악수](../assets/diagram-handshake.png)
+![WebSocket 악수](../assets/diagram-handshake.gif)
 
 *양쪽이 key를 맞춘 다음 frame을 보냅니다.*
 
-![스트리밍 유무에 따라 읽는 사람이 글을 보기까지 걸리는 초](../assets/fig-first-token-wait.png)
+![스트리밍 유무에 따라 읽는 사람이 글을 보기까지 걸리는 초](../assets/fig-first-token-wait.gif)
 
 *답이 길수록 기다리는 비용이 늘지만 스트리밍은 그렇지 않습니다.*
 

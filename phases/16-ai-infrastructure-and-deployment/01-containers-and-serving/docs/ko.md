@@ -34,15 +34,15 @@
 
 *같은 요청이 서버 세 개에 도착합니다. 한 건씩 처리만 올라가서 끝에는 4776 ms가 됩니다.*
 
-![image가 container가 되고 ready 검사를 통과한 뒤 트래픽을 받는 흐름](../assets/diagram-image-to-traffic.png)
+![image가 container가 되고 ready 검사를 통과한 뒤 트래픽을 받는 흐름](../assets/diagram-image-to-traffic.gif)
 
 *복사본은 모델을 다 불러온 뒤에야 요청을 받습니다.*
 
-![요청이 한 batch로 묶여 모델 호출 하나를 같이 쓰는 그림](../assets/diagram-batching.png)
+![요청이 한 batch로 묶여 모델 호출 하나를 같이 쓰는 그림](../assets/diagram-batching.gif)
 
 *batch는 가득 차거나 10 ms가 지나면 닫힙니다.*
 
-![세 설정의 시간별 지연과 batch 크기별 처리 요청 수](../assets/fig-latency-and-throughput.png)
+![세 설정의 시간별 지연과 batch 크기별 처리 요청 수](../assets/fig-latency-and-throughput.gif)
 
 *호출당 요청 2개만 돼도 초당 도착하는 60개보다 많이 처리합니다.*
 

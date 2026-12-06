@@ -6,6 +6,8 @@ import pathlib
 
 from PIL import Image, ImageDraw
 
+import gifs
+
 COLORS = {  # soft fills, same hues across every lesson
     "blue": "#a5d8ff", "green": "#b2f2bb", "yellow": "#ffec99",
     "red": "#ffc9c9", "purple": "#d0bfff", "gray": "#e9ecef", "white": "#ffffff",
@@ -865,6 +867,9 @@ def png_offset(scene, base):
     ox, oy = 24 - mx, 24 - my
     px = base.convert("L").load()
     samples = [pt for _, pts in _arrow_paths(scene) for pt in _along(_cut(pts, 20, 1e9), 4)]
+    if not samples:   # no arrows: line the box outlines up instead
+        samples = [pt for e in scene["elements"] if e["type"] == "rectangle" for pt in _along(
+            [(e["x"], e["y"]), (e["x"] + e["width"], e["y"]), (e["x"] + e["width"], e["y"] + e["height"]), (e["x"], e["y"] + e["height"]), (e["x"], e["y"])], 4)]
     def dark(dx, dy):
         return sum(255 - px[min(max(round(x + ox + dx), 0), base.width - 1), min(max(round(y + oy + dy), 0), base.height - 1)] for x, y in samples)
     best = max(((dark(dx, dy), -abs(dx) - abs(dy), dx, dy) for dx in range(-3, 4) for dy in range(-3, 4)))
@@ -923,10 +928,43 @@ def save_webp(frames, fp):
     frames[0].save(fp, format="WEBP", save_all=True, append_images=frames[1:], duration=ANIM_MS, loop=0, lossless=True, quality=60, method=2)
 
 
-def write_anim(excalidraw_path, png_path, out_path):
-    """Make out_path (animated WebP) from a rendered diagram; returns its size in bytes, 0 if the diagram has no arrows."""
+REVEAL_STEP_MS, REVEAL_HOLD_MS = 170, 1500
+
+
+def reveal(scene, base):
+    """A diagram with no arrows: each box (with its text) and each loose text fades in, in reading order. Returns (frames, durations in ms)."""
+    ox, oy = png_offset(scene, base)
+    els = scene["elements"]
+    groups = []   # (reading key, pixel box)
+    for e in els:
+        if e["type"] == "text" and e.get("containerId"):
+            continue
+        x, y = e["x"] + ox, e["y"] + oy
+        groups.append(((round(y / 30), x), (max(0, int(x) - 2), max(0, int(y) - 2), min(base.width, int(x + e["width"]) + 3), min(base.height, int(y + e["height"]) + 3))))
+    groups = [b for _, b in sorted(groups)]
+    blank = Image.new("RGB", base.size, (255, 255, 255))
+    frames, ms = [blank], [REVEAL_STEP_MS]
+    for step in range(2 * len(groups)):
+        f = blank.copy()
+        for j, box in enumerate(groups):
+            a = min(1.0, (step + 1 - 2 * j) / 2)
+            if a > 0:
+                f.paste(Image.blend(blank.crop(box), base.crop(box), a), box)
+        frames.append(f)
+        ms.append(REVEAL_STEP_MS)
+    ms[-1] = REVEAL_HOLD_MS
+    return frames, ms
+
+
+def write_anim(excalidraw_path, png_path, out_path, gif_path=None):
+    """Make out_path (animated WebP) from a rendered diagram; returns its size in bytes, 0 if the diagram has no arrows.
+    With gif_path, also write the GIF the docs show: the same flowing frames, or a box-by-box build-up when there are no arrows."""
     path = pathlib.Path(out_path)
-    frames = animate(json.loads(pathlib.Path(excalidraw_path).read_text()), Image.open(png_path).convert("RGB"))
+    scene, base = json.loads(pathlib.Path(excalidraw_path).read_text()), Image.open(png_path).convert("RGB")
+    frames = animate(scene, base)
+    if gif_path:
+        gif_frames, ms = (frames, [ANIM_MS] * len(frames)) if frames else reveal(scene, base)
+        gifs.save_gif(gif_frames, ms, gif_path, gifs.diagram_width(base.width))
     if not frames:
         path.unlink(missing_ok=True)
         return 0

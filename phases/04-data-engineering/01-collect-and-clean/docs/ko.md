@@ -33,15 +33,15 @@
 
 *단계마다 표가 바뀌고 아래 숫자가 따라 바뀝니다.*
 
-![페이지를 가져오기 전에 robots.txt에 묻는 흐름](../assets/diagram-polite-fetch.png)
+![페이지를 가져오기 전에 robots.txt에 묻는 흐름](../assets/diagram-polite-fetch.gif)
 
 *규칙을 먼저 확인하고 그다음에 가져옵니다.*
 
-![순서대로 이어지는 네 가지 정리 단계](../assets/diagram-cleaning-steps.png)
+![순서대로 이어지는 네 가지 정리 단계](../assets/diagram-cleaning-steps.gif)
 
 *각 단계는 모든 행에 적용하는 작은 규칙입니다.*
 
-![단계마다 행 수와 결측 나이와 도시 철자 수의 변화](../assets/fig-counts-by-step.png)
+![단계마다 행 수와 결측 나이와 도시 철자 수의 변화](../assets/fig-counts-by-step.gif)
 
 *문제가 글자 뒤에 숨어 있다가 드러나서 결측 나이가 0에서 3으로 늘어납니다.*
 

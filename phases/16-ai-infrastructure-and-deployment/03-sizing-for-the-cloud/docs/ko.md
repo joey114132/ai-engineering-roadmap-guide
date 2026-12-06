@@ -34,15 +34,15 @@
 
 *autoscaling은 아침에 오르기 시작하는 시간 몇 개를 놓치고 곧 따라잡습니다.*
 
-![autoscaler가 지난 시간의 부하를 읽고 headroom을 더해 instance 수를 정하는 그림](../assets/diagram-autoscaler.png)
+![autoscaler가 지난 시간의 부하를 읽고 headroom을 더해 instance 수를 정하는 그림](../assets/diagram-autoscaler.gif)
 
 *지난 한 시간에 반응하므로 부하가 갑자기 뛰면 한 번은 놓칩니다.*
 
-![on-demand instance가 피크를 맡고 reserved instance가 항상 켜진 기본분을 맡는 그림](../assets/diagram-reserved-plus-burst.png)
+![on-demand instance가 피크를 맡고 reserved instance가 항상 켜진 기본분을 맡는 그림](../assets/diagram-reserved-plus-burst.gif)
 
 *하루의 60퍼센트가 넘게 바쁜 것을 reserved로 잡습니다.*
 
-![전략별 비용과 놓친 요청, reserved가 on demand를 이기는 지점을 보여 주는 그림](../assets/fig-cost-and-breakeven.png)
+![전략별 비용과 놓친 요청, reserved가 on demand를 이기는 지점을 보여 주는 그림](../assets/fig-cost-and-breakeven.gif)
 
 *평균에 맞추면 싸지만 요청의 27.2퍼센트를 놓칩니다.*
 

@@ -34,15 +34,15 @@ A monitor turns "the inputs moved" into one number per window of requests.
 
 *Live windows slide right of the training shape. PSI bars climb past the dashed line from window 6.*
 
-![Training data and live windows feed PSI, which feeds an alert](../assets/diagram-drift-flow.png)
+![Training data and live windows feed PSI, which feeds an alert](../assets/diagram-drift-flow.gif)
 
 *Each window is compared with the same baseline.*
 
-![A request leads to a quick input check and a slow accuracy check](../assets/diagram-input-first.png)
+![A request leads to a quick input check and a slow accuracy check](../assets/diagram-input-first.gif)
 
 *Inputs are known at once. Correct answers come later.*
 
-![PSI bars by window and training against live histograms](../assets/fig-psi-by-window.png)
+![PSI bars by window and training against live histograms](../assets/fig-psi-by-window.gif)
 
 *Quiet windows stay under 0.04. The shift starts at window 5 and alerts from window 6.*
 

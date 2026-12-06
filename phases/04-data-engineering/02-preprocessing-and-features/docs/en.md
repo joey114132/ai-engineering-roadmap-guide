@@ -34,15 +34,15 @@ Split first, learn the numbers on the train rows, then apply those same numbers 
 
 *Gaps fill with the train median, then every dot is scaled with train numbers.*
 
-![Learn on train, reuse on test](../assets/diagram-fit-on-train.png)
+![Learn on train, reuse on test](../assets/diagram-fit-on-train.gif)
 
 *The test rows only receive numbers. They never change them.*
 
-![Raw columns become features](../assets/diagram-columns-to-features.png)
+![Raw columns become features](../assets/diagram-columns-to-features.gif)
 
 *Each raw column turns into one or more model-ready columns.*
 
-![Test rows against train rows, and the honest and leaky test mean](../assets/fig-leak-gap.png)
+![Test rows against train rows, and the honest and leaky test mean](../assets/fig-leak-gap.gif)
 
 *Fitting on all rows pulls the test mean from -1.93 to -1.09 and hides the gap.*
 

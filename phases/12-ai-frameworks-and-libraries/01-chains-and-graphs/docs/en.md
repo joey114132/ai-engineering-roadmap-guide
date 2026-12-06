@@ -34,15 +34,15 @@ Real AI products need steps that check their own work, so libraries let you draw
 
 *The graph runs six steps and the answer grows from none to three keys.*
 
-![A chain runs three boxes once](../assets/diagram-chain.png)
+![A chain runs three boxes once](../assets/diagram-chain.gif)
 
 *A chain has no way back.*
 
-![A graph loops from check to revise and back](../assets/diagram-graph.png)
+![A graph loops from check to revise and back](../assets/diagram-graph.gif)
 
 *The check chooses between revising and finishing.*
 
-![Keys covered after each step, chain against graph](../assets/fig-keys-covered.png)
+![Keys covered after each step, chain against graph](../assets/fig-keys-covered.gif)
 
 *The chain stops at one key. The graph keeps going to three.*
 

@@ -33,15 +33,15 @@ Collection decides what data exists, and cleaning decides whether it can be trus
 
 *Each step changes the table, and the counts below it follow.*
 
-![Ask robots.txt before fetching a page](../assets/diagram-polite-fetch.png)
+![Ask robots.txt before fetching a page](../assets/diagram-polite-fetch.gif)
 
 *Check the rules first, then fetch.*
 
-![Four cleaning steps in order](../assets/diagram-cleaning-steps.png)
+![Four cleaning steps in order](../assets/diagram-cleaning-steps.gif)
 
 *Each step is a small rule applied to every row.*
 
-![Counts of rows, missing ages and city spellings after each step](../assets/fig-counts-by-step.png)
+![Counts of rows, missing ages and city spellings after each step](../assets/fig-counts-by-step.gif)
 
 *Missing ages rise from 0 to 3 because the problems stop hiding as text.*
 

@@ -34,15 +34,15 @@ k-means는 단순한 두 동작을 변화가 없을 때까지 번갈아 합니�
 
 *중심 두 개가 한 구름 안에서 시작합니다. 총거리가 1회차 863에서 5회차 105로 줄어들고 그대로 머뭅니다.*
 
-![k-means 반복](../assets/diagram-kmeans-loop.png)
+![k-means 반복](../assets/diagram-kmeans-loop.gif)
 
 *중심이 더 움직이지 않으면 반복이 멈춥니다.*
 
-![PCA가 납작한 구름을 두 방향으로 줄이는 흐름](../assets/diagram-pca-flow.png)
+![PCA가 납작한 구름을 두 방향으로 줄이는 흐름](../assets/diagram-pca-flow.gif)
 
 *PCA는 긴 방향을 남기고 얇은 방향을 버립니다.*
 
-![팔꿈치 곡선과 PCA 비율](../assets/fig-elbow-and-pca.png)
+![팔꿈치 곡선과 PCA 비율](../assets/fig-elbow-and-pca.gif)
 
 *거리 곡선은 군집 3개에서 꺾입니다. 두 방향이 퍼짐의 99.9%를 담습니다.*
 

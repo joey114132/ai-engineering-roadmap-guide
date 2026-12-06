@@ -34,15 +34,15 @@
 
 *메모리 큐는 작업 2개를 끝내고 멈춥니다. 데이터베이스 큐는 6개를 모두 끝냅니다.*
 
-![401과 403과 200을 가르는 확인 순서](../assets/diagram-keys.png)
+![401과 403과 200을 가르는 확인 순서](../assets/diagram-keys.gif)
 
 *아는 key가 없으면 401입니다. 아는 key지만 권한이 없으면 403입니다.*
 
-![요청이 작업을 저장하고 곧바로 답하는 흐름](../assets/diagram-queue.png)
+![요청이 작업을 저장하고 곧바로 답하는 흐름](../assets/diagram-queue.gif)
 
 *작업자는 lease를 걸고 작업을 가져갑니다.*
 
-![작업자가 죽은 뒤 끝낸 작업과 잃은 작업](../assets/fig-crash-survival.png)
+![작업자가 죽은 뒤 끝낸 작업과 잃은 작업](../assets/fig-crash-survival.gif)
 
 *디스크에 적힌 것은 재시작해도 남습니다.*
 

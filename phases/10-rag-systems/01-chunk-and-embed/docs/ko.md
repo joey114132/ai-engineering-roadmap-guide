@@ -33,15 +33,15 @@ PDF에서 뽑은 글은 낱말 가운데에서 줄이 바뀌어 있고 질문에
 
 *고정 길이로 자르면 문장 둘이 갈라지고 문장 단위로 자르면 하나도 갈라지지 않아 점수가 더 높습니다.*
 
-![원본 파일에서 vector까지의 흐름](../assets/diagram-file-to-vectors.png)
+![원본 파일에서 vector까지의 흐름](../assets/diagram-file-to-vectors.gif)
 
 *각 단계는 다음 단계에 더 깨끗한 입력을 넘깁니다.*
 
-![고정 길이와 문장 단위 비교](../assets/diagram-two-cuts.png)
+![고정 길이와 문장 단위 비교](../assets/diagram-two-cuts.gif)
 
 *같은 글과 같은 chunk 수에서 피해만 다릅니다.*
 
-![chunk마다 질문과의 점수](../assets/fig-chunk-scores.png)
+![chunk마다 질문과의 점수](../assets/fig-chunk-scores.gif)
 
 *가장 높은 chunk의 점수는 고정 길이에서 0.48이고 문장 단위에서 0.71입니다.*
 

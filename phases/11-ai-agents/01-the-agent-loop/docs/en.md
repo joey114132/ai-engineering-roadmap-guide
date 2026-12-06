@@ -33,15 +33,15 @@ An agent is a model inside a loop that runs its tool requests and feeds the resu
 
 *Two tool calls fill the log, and step three gives the answer.*
 
-![The agent loop](../assets/diagram-agent-loop.png)
+![The agent loop](../assets/diagram-agent-loop.gif)
 
 *Each tool result goes back to the model.*
 
-![From a function to a tool schema](../assets/diagram-tool-schema.png)
+![From a function to a tool schema](../assets/diagram-tool-schema.gif)
 
 *The schema comes from the function itself.*
 
-![A normal run and a run that never stops](../assets/fig-runs.png)
+![A normal run and a run that never stops](../assets/fig-runs.gif)
 
 *The step limit ends the second run after four calls.*
 

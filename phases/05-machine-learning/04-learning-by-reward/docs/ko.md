@@ -34,15 +34,15 @@ Q-learning은 Q-value 표를 가지고 있습니다. 한 번 움직일 때마다
 
 *첫 에피소드는 26걸음을 헤맵니다. 7번째 에피소드에서는 5걸음으로 걷고 값이 목표에서 뒤쪽으로 번집니다.*
 
-![에이전트와 세상이 주고받는 고리](../assets/diagram-reward-loop.png)
+![에이전트와 세상이 주고받는 고리](../assets/diagram-reward-loop.gif)
 
 *한 번 움직일 때마다 새 칸과 보상이 돌아옵니다.*
 
-![Q-learning 갱신 네 단계](../assets/diagram-q-update.png)
+![Q-learning 갱신 네 단계](../assets/diagram-q-update.gif)
 
 *갱신은 Q-value를 보상으로 만든 목표 쪽으로 옮깁니다.*
 
-![에피소드별 걸음 수와 학습된 값](../assets/fig-steps-and-values.png)
+![에피소드별 걸음 수와 학습된 값](../assets/fig-steps-and-values.gif)
 
 *무작위 걷기는 평균 26걸음이 듭니다. 학습된 값은 gamma의 남은 걸음 수 제곱과 맞아떨어집니다.*
 

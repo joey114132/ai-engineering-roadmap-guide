@@ -34,15 +34,15 @@ Training is descent on a loss, so the learning rate decides whether a model lear
 
 *Grey crawls, green arrives, orange jumps farther off with every step.*
 
-![The loop of measuring the slope and stepping](../assets/diagram-descent-loop.png)
+![The loop of measuring the slope and stepping](../assets/diagram-descent-loop.gif)
 
 *The loop needs only the slope at the current spot.*
 
-![Three step sizes on one valley](../assets/diagram-step-sizes.png)
+![Three step sizes on one valley](../assets/diagram-step-sizes.gif)
 
 *Too small takes 226 steps, 0.1 takes 21, and 0.3 never arrives.*
 
-![Loss against step for four learning rates](../assets/fig-loss-by-rate.png)
+![Loss against step for four learning rates](../assets/fig-loss-by-rate.gif)
 
 *The loss falls below 0.25 and blows up above it.*
 

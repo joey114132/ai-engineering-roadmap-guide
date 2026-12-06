@@ -32,15 +32,15 @@ Compare every method on the same hidden items, and never recommend something the
 
 *Blue squares are liked items and the dashed box is the hidden one. Only item-item catches it for this user.*
 
-![Hide one like per user, score, then count hits](../assets/diagram-holdout-flow.png)
+![Hide one like per user, score, then count hits](../assets/diagram-holdout-flow.gif)
 
 *The model never sees the hidden item.*
 
-![Item-item passes the popularity bar and plain SVD does not](../assets/diagram-popularity-gate.png)
+![Item-item passes the popularity bar and plain SVD does not](../assets/diagram-popularity-gate.gif)
 
 *The baseline is the bar.*
 
-![Hit rate for three methods at three list lengths](../assets/fig-hit-rate-by-method.png)
+![Hit rate for three methods at three list lengths](../assets/fig-hit-rate-by-method.gif)
 
 *At top 5 item-item only ties. From top 10 it leads.*
 

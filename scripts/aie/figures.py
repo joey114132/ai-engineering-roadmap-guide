@@ -102,7 +102,14 @@ def quad_text(img, cols):
     return lines
 
 
+def still_of(path):
+    """An animated diagram or figure GIF is shown as the PNG beside it (its finished frame); other images as they are."""
+    png = Path(path).with_suffix(".png")
+    return png if Path(path).suffix == ".gif" and png.exists() else path
+
+
 def render_figure(path, caption, cols, mode="blocks", rel_to=None, max_rows=None):
+    path = still_of(path)
     shown = path
     if rel_to is not None:
         try:

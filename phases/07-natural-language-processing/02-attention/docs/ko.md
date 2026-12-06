@@ -34,15 +34,15 @@ attention은 모든 key를 query와 채점하고 점수를 합이 1인 가중치
 
 *query가 돌면 가중치가 가장 가까운 낱말로 옮겨 갑니다.*
 
-![점수 내기, softmax, 섞기](../assets/diagram-attention-steps.png)
+![점수 내기, softmax, 섞기](../assets/diagram-attention-steps.gif)
 
 *세 단계로 query마다 섞음 하나가 나옵니다.*
 
-![transformer 블록은 attention과 feed-forward 층을 더한다](../assets/diagram-transformer-block.png)
+![transformer 블록은 attention과 feed-forward 층을 더한다](../assets/diagram-transformer-block.gif)
 
 *각 하위 층은 결과를 입력에 다시 더합니다.*
 
-![세 가지 scale의 가중치와 크기에 따른 점수 분산](../assets/fig-scale-and-variance.png)
+![세 가지 scale의 가중치와 크기에 따른 점수 분산](../assets/fig-scale-and-variance.gif)
 
 *scale 덕분에 vector가 커져도 점수를 쓸 수 있습니다.*
 

@@ -34,15 +34,15 @@
 
 *막대는 같습니다. 점을 찍으면 모델 B가 낮은 실행과 높은 실행으로 갈립니다.*
 
-![표에서 그림까지의 흐름](../assets/diagram-table-to-picture.png)
+![표에서 그림까지의 흐름](../assets/diagram-table-to-picture.gif)
 
 *숫자 하나가 필요하면 요약하고 값을 보려면 그림을 그립니다.*
 
-![질문에 맞는 그림 고르기](../assets/diagram-pick-a-plot.png)
+![질문에 맞는 그림 고르기](../assets/diagram-pick-a-plot.gif)
 
 *습관이 아니라 질문으로 그림을 고릅니다.*
 
-![평균 막대와 모든 실행의 비교](../assets/fig-mean-vs-runs.png)
+![평균 막대와 모든 실행의 비교](../assets/fig-mean-vs-runs.gif)
 
 *왼쪽은 같은 평균이고 오른쪽은 모든 실행이며 B가 두 무리로 갈립니다.*
 

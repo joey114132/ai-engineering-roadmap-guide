@@ -34,15 +34,15 @@ tool은 복도에 놓인 공용 공구함과 같아요. 일꾼은 누구나 안�
 
 *scripted writer는 두 번째 라운드에 통과합니다. stubborn writer는 세 번째 라운드에서 멈춥니다.*
 
-![작성자와 critic](../assets/diagram-writer-critic.png)
+![작성자와 critic](../assets/diagram-writer-critic.gif)
 
 *critic은 피드백을 작성자에게 돌려보냅니다.*
 
-![에이전트가 MCP 서버와 대화하는 모습](../assets/diagram-mcp.png)
+![에이전트가 MCP 서버와 대화하는 모습](../assets/diagram-mcp.gif)
 
 *agent는 먼저 tool 목록을 보고 그다음 하나를 부릅니다.*
 
-![라운드별 문제 수와 응답 세 가지](../assets/fig-rounds-and-replies.png)
+![라운드별 문제 수와 응답 세 가지](../assets/fig-rounds-and-replies.gif)
 
 *실패한 tool은 결과이고 없는 tool은 프로토콜 오류입니다.*
 

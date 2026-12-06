@@ -34,15 +34,15 @@ Q-learning keeps a table of Q-values. After each move it nudges one entry toward
 
 *The first episode wanders for 26 steps. By episode 7 the agent walks 5 steps, and values spread backward from the goal.*
 
-![The agent and world loop](../assets/diagram-reward-loop.png)
+![The agent and world loop](../assets/diagram-reward-loop.gif)
 
 *Each move returns a new cell and a reward.*
 
-![One Q-learning update in four steps](../assets/diagram-q-update.png)
+![One Q-learning update in four steps](../assets/diagram-q-update.gif)
 
 *The nudge moves a Q-value toward a target built from the reward.*
 
-![Steps per episode and learned values](../assets/fig-steps-and-values.png)
+![Steps per episode and learned values](../assets/fig-steps-and-values.gif)
 
 *A random walk needs 26 steps on average. The learned values match gamma to the power of the steps left.*
 

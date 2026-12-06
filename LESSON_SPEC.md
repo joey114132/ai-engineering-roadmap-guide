@@ -11,11 +11,11 @@ phases/NN-slug/NN-lesson-slug/
   docs/en.md  docs/ko.md        required. Other languages: docs/<code>.md, optional, same structure
   code/main.py                  from-scratch implementation, at most 80 lines, one-line header comment
   code/diagram.py               builds assets/diagram-*.excalidraw with scripts/excal.py (2 or more diagrams)
-  code/figure.py                builds assets/fig-*.png data plots with matplotlib (1 or more where there is data)
+  code/figure.py                builds assets/fig-*.png data plots with matplotlib, and fig-*.gif beside each through scripts/figgif.py (1 or more where there is data)
   code/clip.py                  builds assets/clip.mp4 and clip.jpg in Blender: the lesson's real object, moved by code/main.py
   code/clip-example.py          optional second clip for the worked example, linked from both docs
   code/tests/test_<slug>.py     pytest, 5+ tests, written first (red), unique file name
-  assets/                       generated .excalidraw, .svg, .png. Commit them.
+  assets/                       generated .excalidraw, .svg, .png, .gif, .anim.webp. Commit them.
   quiz.json  quiz.ko.json       6 questions: 1 pre, 3 check, 2 post; same ids, same answer index
   outputs/skill-<slug>.md       English harness file, front matter name and description (when to call it)
   fun.json                      extras: en and ko text (hook, mission, clip caption), plus the names of the lesson's three (3D scene) and, optionally, its toy; the website reads the last two
@@ -180,7 +180,9 @@ quadrotor model은 드론의 기울기와 프로펠러가 드론을 미는 힘�
 
 ## Visuals
 
-Build everything with `python3 scripts/build_figures.py <lesson-name-fragment>`. It runs `diagram*.py` and `figure*.py`, then renders every `.excalidraw` to `.svg` and `.png` with the real Excalidraw renderer. Docs link the `.png`. Next to each `diagram-<name>.png` the build also writes `diagram-<name>.anim.webp`: the same picture with short dashes flowing along every arrow from start to end (12 frames, about 14 a second, endless loop, usually under 110 KB). Boxes, text and labels do not move. A web page can show it unless the visitor asked for less motion; docs keep linking the `.png`.
+Build everything with `python3 scripts/build_figures.py <lesson-name-fragment>`. It runs `diagram*.py` and `figure*.py`, then renders every `.excalidraw` to `.svg` and `.png` with the real Excalidraw renderer. Docs link the `.gif` of every diagram and data figure, because GitHub plays a GIF inline; the `.png` stays beside it for the website and the terminal reader. `scripts/check_lessons.py` fails a doc that links a diagram or figure PNG, a GIF with no PNG beside it, or a GIF over 1 MB. Next to each `diagram-<name>.png` the build also writes `diagram-<name>.anim.webp`: the same picture with short dashes flowing along every arrow from start to end (12 frames, about 14 a second, endless loop, usually under 110 KB). Boxes, text and labels do not move. The GIF has the same frames, 480 px wide (640 for a diagram wider than 800 px), endless loop; a diagram with no arrows builds up box by box instead. A web page can show the `.anim.webp` unless the visitor asked for less motion.
+
+Each data figure gets `fig-<name>.gif` too. `build_figures.py` runs `figure*.py` through `scripts/figgif.py`, which waits for the script's own `fig.savefig(...)`, then replays that same matplotlib figure from empty axes: bars grow from their base, lines draw in, points appear one by one, then reference lines, labels and the legend. The numbers come from the figure's own artists, so `figure.py` needs no change and nothing is retyped. 22 frames at about 13 a second, 640 px wide, endless loop; the last frame is the finished figure and holds 1.6 s. A figure with a type the replay does not know (it fades in whole) still works; one that calls `savefig` with `bbox_inches` fails the build, because the GIF needs a fixed canvas.
 
 Diagrams use `scripts/excal.py`. You say what connects to what; `save()` lays it out for a phone (a lesson column is about 350 px wide):
 
@@ -207,7 +209,7 @@ d.save(OUT / "diagram-name.excalidraw")
 - Alt text says what the picture shows in about 4 to 10 words (not a single label word) and is written in the doc's own language; it does not count toward the word cap.
 - Every lesson has one 3D scene, which lives on the website (https://robotics-from-scratch.robotics-site.workers.dev). `fun.json` names it (`"three": "<name>-3d"`); this repo does not check the name.
 - Every lesson has a lead clip. `code/clip.py` builds a small Blender scene from `scripts/blender/kit.py` (a toy car, a bench arm, a rover, a drone) and keys it with arrays from `kit.lesson_main(__file__)`, so what moves is what `code/main.py` computes. No text in the picture, 4 to 6 seconds, blue for the plain or failing case and green for the fixed one. Its caption is `clip` under `en` and `ko` in `fun.json`. The caption says what to look at in two to four short sentences. It carries no playback-speed or scale notes; when a quantity is drawn larger than it really is, one short sentence says it is exaggerated. A worked example may have its own clip, `code/clip-example.py`, linked in both docs as its poster image wrapped in a link to the video, `[![alt](../assets/clip-example.jpg)](../assets/clip-example.mp4)`, with the usual italic caption line (GitHub cannot show an mp4 as an image; `scripts/check_lessons.py` rejects `![alt](x.mp4)`). The poster and the video have the same name; the website plays the video and the terminal reader shows the poster. Render with `python3 scripts/build_clips.py <lesson fragment>` (Blender 5 and ffmpeg on PATH; `CLIP_LOOK=real` for the ray-traced look; `--still N` for one frame). Commit the `.mp4` and `.jpg`.
-- Look at every PNG with the Read tool before reporting. Check clipped or overlapping text, crossing arrows, and whether the picture shows what the caption claims. Fix and rebuild.
+- Look at every PNG, and eight frames of every GIF, with the Read tool before reporting. Check clipped or overlapping text, crossing arrows, and whether the picture shows what the caption claims. Fix and rebuild.
 
 ## Content rules
 

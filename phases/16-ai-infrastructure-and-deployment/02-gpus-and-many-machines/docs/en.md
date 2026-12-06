@@ -33,15 +33,15 @@ Data parallelism changes nothing about what is learned, only how fast.
 
 *Each colour is one worker's shard. One worker and four workers learn the same line.*
 
-![A batch is dealt out, gradients are averaged, every GPU takes the same step](../assets/diagram-parallel-step.png)
+![A batch is dealt out, gradients are averaged, every GPU takes the same step](../assets/diagram-parallel-step.gif)
 
 *All GPUs end each step with the same weights.*
 
-![Compute time shrinks with more GPUs while communication time stays](../assets/diagram-compute-vs-comms.png)
+![Compute time shrinks with more GPUs while communication time stays](../assets/diagram-compute-vs-comms.gif)
 
 *Communication is the part that does not shrink.*
 
-![Time per step split into compute and communication, and speedup against GPU count](../assets/fig-speedup.png)
+![Time per step split into compute and communication, and speedup against GPU count](../assets/fig-speedup.gif)
 
 *Past 8 GPUs, communication is most of the step.*
 

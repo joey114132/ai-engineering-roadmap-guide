@@ -34,15 +34,15 @@ AI 데이터는 대부분 표에 있고 거르기와 잇기와 묶기와 세기 
 
 *리뷰마다 자기 레이블을 찾아 더미에 떨어집니다. 레이블이 없는 리뷰 하나는 빠집니다.*
 
-![SELECT 하나의 네 단계](../assets/diagram-select-steps.png)
+![SELECT 하나의 네 단계](../assets/diagram-select-steps.gif)
 
 *FROM, JOIN, GROUP BY를 거쳐 COUNT와 AVG가 나옵니다.*
 
-![join이 각 행을 index에서 찾는 방법](../assets/diagram-join-lookup.png)
+![join이 각 행을 index에서 찾는 방법](../assets/diagram-join-lookup.gif)
 
 *찾은 행은 이어 붙이고 짝이 없는 행은 빼거나 빈 채로 남깁니다.*
 
-![레이블마다 리뷰 수와 평균 낱말 수](../assets/fig-group-by-label.png)
+![레이블마다 리뷰 수와 평균 낱말 수](../assets/fig-group-by-label.gif)
 
 *긍정 리뷰가 가장 많고 부정 리뷰가 가장 깁니다.*
 

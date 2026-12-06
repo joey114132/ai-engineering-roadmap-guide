@@ -34,15 +34,15 @@
 
 *위쪽은 직선의 오차가 1.79에서 0.14로 줄어드는 모습입니다. 아래쪽은 경계가 정확도 0.96에 이르고 찍기는 0.50에 머무는 모습입니다.*
 
-![regression은 숫자를 classification은 범주를 답한다](../assets/diagram-two-answers.png)
+![regression은 숫자를 classification은 범주를 답한다](../assets/diagram-two-answers.gif)
 
 *배운 규칙 하나가 숫자나 범주로 답할 수 있습니다.*
 
-![추측하고 재고 고치고 반복하는 순환](../assets/diagram-fit-by-steps.png)
+![추측하고 재고 고치고 반복하는 순환](../assets/diagram-fit-by-steps.gif)
 
 *한 번 돌 때마다 오차를 재고 규칙을 고치고 baseline을 확인합니다.*
 
-![맞춘 직선과 threshold의 효과](../assets/fig-line-and-threshold.png)
+![맞춘 직선과 threshold의 효과](../assets/fig-line-and-threshold.gif)
 
 *직선은 오차를 12배 줄입니다. threshold를 낮추면 recall은 오르지만 정확도는 내려갈 수 있습니다.*
 

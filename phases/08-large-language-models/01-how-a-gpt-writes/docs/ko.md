@@ -33,15 +33,15 @@ GPT의 모든 답은 반복 고리 하나라서 이 고리가 되풀이와 횡�
 
 *문장이 낱말 하나씩 자랍니다. 각 낱말은 그 단계의 막대에서 뽑힙니다.*
 
-![점수, 확률, 뽑기, 덧붙이기로 이어지는 반복 고리](../assets/diagram-write-loop.png)
+![점수, 확률, 뽑기, 덧붙이기로 이어지는 반복 고리](../assets/diagram-write-loop.gif)
 
 *새 token마다 같은 다섯 단계가 반복됩니다.*
 
-![GPT-2 small의 부분별 parameter 수](../assets/diagram-where-params.png)
+![GPT-2 small의 부분별 parameter 수](../assets/diagram-where-params.gif)
 
 *숫자가 가장 많은 곳은 MLP이고 가장 큰 단일 표는 token table입니다.*
 
-![세 가지 temperature에서의 다음 낱말 확률](../assets/fig-temperature.png)
+![세 가지 temperature에서의 다음 낱말 확률](../assets/fig-temperature.gif)
 
 *temperature가 낮으면 확률이 가장 그럴듯한 낱말에 쏠립니다.*
 

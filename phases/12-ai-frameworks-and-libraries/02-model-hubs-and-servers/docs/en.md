@@ -34,15 +34,15 @@ A real AI product downloads one pinned model and serves many users, so every idl
 
 *The same six replies finish at step 15 with static batches and at step 9 with continuous batching.*
 
-![A branch name resolves to a fixed commit id](../assets/diagram-hub.png)
+![A branch name resolves to a fixed commit id](../assets/diagram-hub.gif)
 
 *Pin the commit id, not the branch.*
 
-![A scheduler refills slots and hands out KV blocks](../assets/diagram-server.png)
+![A scheduler refills slots and hands out KV blocks](../assets/diagram-server.gif)
 
 *The scheduler works every step.*
 
-![Finish step per reply and KV memory held](../assets/fig-latency-and-memory.png)
+![Finish step per reply and KV memory held](../assets/fig-latency-and-memory.gif)
 
 *Short replies leave early, and blocks hold less memory.*
 

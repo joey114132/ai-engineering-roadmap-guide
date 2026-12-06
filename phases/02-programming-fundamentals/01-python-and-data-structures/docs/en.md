@@ -34,15 +34,15 @@ Every AI data job counts, ranks or looks something up, and the right structure k
 
 *Bars grow with each arriving word, and a word that overtakes another takes its row.*
 
-![Words flow through a dict and a heap to the top 3](../assets/diagram-words-to-top-k.png)
+![Words flow through a dict and a heap to the top 3](../assets/diagram-words-to-top-k.gif)
 
 *A dict counts, then a heap of size 3 keeps the winners.*
 
-![A list scan against a dict lookup](../assets/diagram-list-vs-dict.png)
+![A list scan against a dict lookup](../assets/diagram-list-vs-dict.gif)
 
 *A list may check every item. A dict jumps to the slot.*
 
-![Steps to find one item as data grows](../assets/fig-list-vs-dict.png)
+![Steps to find one item as data grows](../assets/fig-list-vs-dict.gif)
 
 *The list search grows with the data, and the dict stays at 1 step.*
 

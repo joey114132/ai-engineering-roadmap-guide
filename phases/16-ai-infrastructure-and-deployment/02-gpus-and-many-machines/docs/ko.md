@@ -33,15 +33,15 @@ data parallelism은 무엇을 배우는지는 그대로 두고 속도만 바꿉�
 
 *색 하나가 worker 하나의 shard입니다. worker 하나와 넷이 같은 직선을 배웁니다.*
 
-![batch를 나눠 주고 gradient를 평균 내서 모든 GPU가 같은 걸음을 내딛는 그림](../assets/diagram-parallel-step.png)
+![batch를 나눠 주고 gradient를 평균 내서 모든 GPU가 같은 걸음을 내딛는 그림](../assets/diagram-parallel-step.gif)
 
 *모든 GPU가 단계마다 같은 weight로 끝납니다.*
 
-![GPU가 늘면 계산 시간은 줄고 통신 시간은 그대로인 그림](../assets/diagram-compute-vs-comms.png)
+![GPU가 늘면 계산 시간은 줄고 통신 시간은 그대로인 그림](../assets/diagram-compute-vs-comms.gif)
 
 *통신은 줄지 않는 부분입니다.*
 
-![단계 시간의 계산과 통신 몫, GPU 수에 따른 speedup](../assets/fig-speedup.png)
+![단계 시간의 계산과 통신 몫, GPU 수에 따른 speedup](../assets/fig-speedup.gif)
 
 *GPU가 8개를 넘으면 단계의 대부분이 통신입니다.*
 

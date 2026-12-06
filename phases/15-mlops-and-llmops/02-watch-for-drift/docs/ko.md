@@ -34,15 +34,15 @@ monitor는 "입력이 움직였다"를 요청 창마다 숫자 하나로 바꿉�
 
 *실시간 창이 학습 분포의 오른쪽으로 밀립니다. PSI 막대는 창 6부터 점선을 넘어 올라갑니다.*
 
-![학습 데이터와 실시간 창이 PSI로 가고 경보로 이어지는 흐름](../assets/diagram-drift-flow.png)
+![학습 데이터와 실시간 창이 PSI로 가고 경보로 이어지는 흐름](../assets/diagram-drift-flow.gif)
 
 *창마다 같은 기준과 비교합니다.*
 
-![요청이 빠른 입력 점검과 느린 정확도 점검으로 갈라지는 그림](../assets/diagram-input-first.png)
+![요청이 빠른 입력 점검과 느린 정확도 점검으로 갈라지는 그림](../assets/diagram-input-first.gif)
 
 *입력은 바로 알 수 있고 정답은 나중에 옵니다.*
 
-![창별 PSI 막대와 학습 대비 실시간 히스토그램](../assets/fig-psi-by-window.png)
+![창별 PSI 막대와 학습 대비 실시간 히스토그램](../assets/fig-psi-by-window.gif)
 
 *조용한 창은 0.04 아래에 머뭅니다. 변화는 창 5에서 시작해서 창 6부터 경보가 울립니다.*
 

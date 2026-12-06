@@ -34,15 +34,15 @@ Patterns see shapes, not meaning, and a file format can carry code, so check bot
 
 *Six log lines pass the redactor. Two harmless dates are damaged and two personal items are missed.*
 
-![A log line ends up hidden, damaged or missed](../assets/diagram-redaction-outcomes.png)
+![A log line ends up hidden, damaged or missed](../assets/diagram-redaction-outcomes.gif)
 
 *Patterns see shapes, not meaning.*
 
-![A model file loaded two ways](../assets/diagram-model-file.png)
+![A model file loaded two ways](../assets/diagram-model-file.gif)
 
 *A plain loader runs the file's code. A safe loader refuses it.*
 
-![Counts of hidden, damaged and missed items](../assets/fig-redaction-score.png)
+![Counts of hidden, damaged and missed items](../assets/fig-redaction-score.gif)
 
 *Four hidden correctly, two dates damaged, two names or addresses missed.*
 

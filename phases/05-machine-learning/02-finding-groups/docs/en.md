@@ -34,15 +34,15 @@ k-means alternates two simple moves until nothing changes. Points join the neare
 
 *Two centres start in one cloud. The total distance falls from 863 in round 1 to 105 in round 5 and stays there.*
 
-![The k-means loop](../assets/diagram-kmeans-loop.png)
+![The k-means loop](../assets/diagram-kmeans-loop.gif)
 
 *The loop stops when no centre moves.*
 
-![PCA squeezes a flat cloud into two directions](../assets/diagram-pca-flow.png)
+![PCA squeezes a flat cloud into two directions](../assets/diagram-pca-flow.gif)
 
 *PCA keeps the longest directions and drops the thin one.*
 
-![Elbow curve and PCA shares](../assets/fig-elbow-and-pca.png)
+![Elbow curve and PCA shares](../assets/fig-elbow-and-pca.gif)
 
 *The distance bends at 3 groups. Two directions hold 99.9% of the spread.*
 

@@ -34,15 +34,15 @@
 
 *로그 여섯 줄이 redactor를 지나갑니다. 해가 없는 날짜 둘이 망가지고 개인 정보 둘을 놓칩니다.*
 
-![로그 줄이 가려지거나 망가지거나 놓쳐지는 흐름](../assets/diagram-redaction-outcomes.png)
+![로그 줄이 가려지거나 망가지거나 놓쳐지는 흐름](../assets/diagram-redaction-outcomes.gif)
 
 *패턴은 의미가 아니라 모양을 봅니다.*
 
-![모델 파일을 두 가지로 불러오는 흐름](../assets/diagram-model-file.png)
+![모델 파일을 두 가지로 불러오는 흐름](../assets/diagram-model-file.gif)
 
 *일반 loader는 파일의 코드를 실행합니다. safe loader는 거절합니다.*
 
-![가린 것과 망친 것과 놓친 것의 개수](../assets/fig-redaction-score.png)
+![가린 것과 망친 것과 놓친 것의 개수](../assets/fig-redaction-score.gif)
 
 *네 개는 제대로 가렸고 날짜 두 개는 망쳤고 이름이나 주소 두 개는 놓쳤습니다.*
 

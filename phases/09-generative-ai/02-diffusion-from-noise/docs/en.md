@@ -33,15 +33,15 @@ Training adds noise to real data and asks the denoiser to find it. Creating runs
 
 *The same dots are blurred by sixty noise steps, then cleaned by sixty denoising steps back onto the two data points.*
 
-![Add noise to train, remove noise to create](../assets/diagram-noise-chain.png)
+![Add noise to train, remove noise to create](../assets/diagram-noise-chain.gif)
 
 *Six stages: real data, noisy data, pure noise, a noise guess, a small cleaning, and a new sample.*
 
-![One jump to any noise level](../assets/diagram-noise-jump.png)
+![One jump to any noise level](../assets/diagram-noise-jump.gif)
 
 *One formula jumps straight to any step, so training never walks every step.*
 
-![Signal fades while noise grows, and samples land on two points](../assets/fig-signal-and-samples.png)
+![Signal fades while noise grows, and samples land on two points](../assets/fig-signal-and-samples.gif)
 
 *After sixty steps almost no signal is left, and sixty cleaning steps put the samples back on the two data points.*
 

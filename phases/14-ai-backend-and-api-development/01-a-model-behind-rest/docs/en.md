@@ -34,15 +34,15 @@ Real AI products reach their models through APIs, so the status code is how ever
 
 *Each request gets a status code. Four worked and five told the caller what to fix.*
 
-![One request travels through a router and a handler](../assets/diagram-request.png)
+![One request travels through a router and a handler](../assets/diagram-request.gif)
 
 *The router picks a handler. The handler checks and answers.*
 
-![The order of checks that decides the status code](../assets/diagram-codes.png)
+![The order of checks that decides the status code](../assets/diagram-codes.gif)
 
 *Check the path, then the method, then the body.*
 
-![Status codes received by the nine demo requests](../assets/fig-status-counts.png)
+![Status codes received by the nine demo requests](../assets/fig-status-counts.gif)
 
 *Four of the nine requests worked.*
 

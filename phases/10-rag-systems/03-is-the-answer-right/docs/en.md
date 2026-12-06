@@ -33,15 +33,15 @@ Scoring retrieval and answering separately tells you which step to fix.
 
 *Totals build up over five questions. The invented line halves the faithfulness score.*
 
-![Score each step on its own](../assets/diagram-score-steps.png)
+![Score each step on its own](../assets/diagram-score-steps.gif)
 
 *Retrieval and answering have separate scores.*
 
-![Which step failed](../assets/diagram-triage.png)
+![Which step failed](../assets/diagram-triage.gif)
 
 *Three kinds of wrong answer, three different fixes.*
 
-![Gold passage rank and faithfulness](../assets/fig-retrieval-and-faithfulness.png)
+![Gold passage rank and faithfulness](../assets/fig-retrieval-and-faithfulness.gif)
 
 *The question about a broken order never finds its passage.*
 

@@ -33,15 +33,15 @@ quantization은 모든 가중치를 거친 눈금에 맞춰 반올림해서 모�
 
 *같은 가중치를 8, 6, 5, 4, 3, 2비트로 반올림합니다. 계단은 거칠어지고 오차는 커집니다.*
 
-![LoRA가 얼린 층 옆에 작은 훈련 경로를 더하는 모습](../assets/diagram-lora.png)
+![LoRA가 얼린 층 옆에 작은 훈련 경로를 더하는 모습](../assets/diagram-lora.gif)
 
 *얼린 층과 작은 경로가 같은 입력을 받고 결과를 더합니다.*
 
-![이상치 하나가 텐서 전체의 거친 간격을 정하는 모습](../assets/diagram-outlier.png)
+![이상치 하나가 텐서 전체의 거친 간격을 정하는 모습](../assets/diagram-outlier.gif)
 
 *전체에 간격 하나를 쓰면 블록마다 간격을 쓸 때보다 오차가 훨씬 큽니다.*
 
-![rank별 LoRA 손실과 비트별 반올림 오차](../assets/fig-rank-and-outlier.png)
+![rank별 LoRA 손실과 비트별 반올림 오차](../assets/fig-rank-and-outlier.gif)
 
 *rank 2는 rank 2 변화를 맞히고 블록이 이상치의 피해를 고칩니다.*
 

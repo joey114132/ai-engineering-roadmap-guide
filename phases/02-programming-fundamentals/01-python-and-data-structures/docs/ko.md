@@ -34,15 +34,15 @@ AI 자료 작업은 모두 세거나 순위를 매기거나 찾는 일이고 알
 
 *낱말이 올 때마다 막대가 자라고 다른 낱말을 앞지르면 그 자리를 차지합니다.*
 
-![낱말이 dict와 heap을 거쳐 상위 3개가 되는 흐름](../assets/diagram-words-to-top-k.png)
+![낱말이 dict와 heap을 거쳐 상위 3개가 되는 흐름](../assets/diagram-words-to-top-k.gif)
 
 *dict가 세고 크기 3의 heap이 이긴 낱말을 남깁니다.*
 
-![list 탐색과 dict 조회 비교](../assets/diagram-list-vs-dict.png)
+![list 탐색과 dict 조회 비교](../assets/diagram-list-vs-dict.gif)
 
 *list는 모든 항목을 확인할 수 있고 dict는 자기 칸으로 바로 갑니다.*
 
-![자료가 늘 때 하나를 찾는 걸음 수](../assets/fig-list-vs-dict.png)
+![자료가 늘 때 하나를 찾는 걸음 수](../assets/fig-list-vs-dict.gif)
 
 *list 탐색은 자료와 함께 늘고 dict는 1걸음에 머뭅니다.*
 

@@ -33,15 +33,15 @@ A prompt change counts only if a test says so, and text outside the window is in
 
 *Messages arrive, the oldest turn gray, and the order number is lost until it is pinned.*
 
-![Testing a prompt: answer, count matches, keep the best](../assets/diagram-prompt-test-loop.png)
+![Testing a prompt: answer, count matches, keep the best](../assets/diagram-prompt-test-loop.gif)
 
 *Change one thing, run the same cases, keep the highest score.*
 
-![System, old and new messages competing for the window](../assets/diagram-window.png)
+![System, old and new messages competing for the window](../assets/diagram-window.gif)
 
 *The system message stays and the oldest messages go first.*
 
-![Prompt scores and messages kept at each budget](../assets/fig-prompt-scores-and-budget.png)
+![Prompt scores and messages kept at each budget](../assets/fig-prompt-scores-and-budget.gif)
 
 *Only one wording passes, and the old fact returns only at the largest budget.*
 

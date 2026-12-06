@@ -32,15 +32,15 @@
 
 *한 줄이 버그 하나이고 한 칸이 시도 한 번입니다. 한 줄은 첫 번째 통과에서 멈춥니다.*
 
-![시도가 세 번까지인 수정 루프](../assets/diagram-fix-loop.png)
+![시도가 세 번까지인 수정 루프](../assets/diagram-fix-loop.gif)
 
 *명령은 모델이 고르지 않습니다.*
 
-![모든 경로를 먼저 풀어서 검사하는 흐름](../assets/diagram-path-check.png)
+![모든 경로를 먼저 풀어서 검사하는 흐름](../assets/diagram-path-check.gif)
 
 *내 파일로 가는 문은 도구뿐입니다.*
 
-![과제별 사용한 시도 횟수](../assets/fig-attempts-per-task.png)
+![과제별 사용한 시도 횟수](../assets/fig-attempts-per-task.gif)
 
 *세 과제는 첫 시도에 통과하고 다섯 과제는 세 번 안에 통과합니다. `median`은 끝내 통과하지 못합니다.*
 

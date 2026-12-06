@@ -34,15 +34,15 @@
 
 *파란 칸은 좋아한 항목이고 점선 상자는 숨긴 항목입니다. 이 사용자는 item-item만 그 항목을 맞힙니다.*
 
-![사용자마다 좋아요 하나를 숨기고 점수를 매겨 적중을 세는 흐름](../assets/diagram-holdout-flow.png)
+![사용자마다 좋아요 하나를 숨기고 점수를 매겨 적중을 세는 흐름](../assets/diagram-holdout-flow.gif)
 
 *모델은 숨긴 항목을 보지 못합니다.*
 
-![item-item은 인기 기준선을 넘고 plain SVD는 넘지 못하는 관문](../assets/diagram-popularity-gate.png)
+![item-item은 인기 기준선을 넘고 plain SVD는 넘지 못하는 관문](../assets/diagram-popularity-gate.gif)
 
 *기준선이 곧 합격선입니다.*
 
-![목록 길이 세 가지에서 방법 셋의 적중률](../assets/fig-hit-rate-by-method.png)
+![목록 길이 세 가지에서 방법 셋의 적중률](../assets/fig-hit-rate-by-method.gif)
 
 *상위 5개에서는 item-item이 비길 뿐이고 상위 10개부터 앞섭니다.*
 

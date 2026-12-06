@@ -33,15 +33,15 @@ Decoding is a filter between the probabilities and the draw, and where you cut d
 
 *As p rises, bars are kept from the largest down, and the orange running total shows where the cut falls.*
 
-![Scores, temperature, softmax, cut, draw](../assets/diagram-pipeline.png)
+![Scores, temperature, softmax, cut, draw](../assets/diagram-pipeline.gif)
 
 *Greedy skips the draw, and sampling cuts the tail first.*
 
-![Greedy repeats a pair while sampling varies](../assets/diagram-greedy-vs-sampling.png)
+![Greedy repeats a pair while sampling varies](../assets/diagram-greedy-vs-sampling.gif)
 
 *The same odds give a loop under greedy and variety under sampling.*
 
-![Words kept by top-p, and repeat share by method](../assets/fig-cutoff-and-repeats.png)
+![Words kept by top-p, and repeat share by method](../assets/fig-cutoff-and-repeats.gif)
 
 *Top-p keeps few words when the model is sure, and greedy repeats most.*
 

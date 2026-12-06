@@ -33,15 +33,15 @@ Both tricks lean on structure: a useful change is small in rank, and most weight
 
 *The same weights are rounded to 8, 6, 5, 4, 3 and 2 bits. The staircase gets coarser and the error grows.*
 
-![LoRA adds a small trained path next to a frozen layer](../assets/diagram-lora.png)
+![LoRA adds a small trained path next to a frozen layer](../assets/diagram-lora.gif)
 
 *The frozen layer and the small path both see the input, and their results are added.*
 
-![One outlier sets a coarse step for the whole tensor](../assets/diagram-outlier.png)
+![One outlier sets a coarse step for the whole tensor](../assets/diagram-outlier.gif)
 
 *One step for everything costs far more error than a step per block.*
 
-![LoRA loss by rank and rounding error by bits](../assets/fig-rank-and-outlier.png)
+![LoRA loss by rank and rounding error by bits](../assets/fig-rank-and-outlier.gif)
 
 *Rank 2 matches a rank 2 change, and blocks repair the outlier's damage.*
 

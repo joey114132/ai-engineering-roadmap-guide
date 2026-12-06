@@ -33,15 +33,15 @@
 
 *같은 점들이 노이즈 60단계로 번진 뒤 지우기 60단계를 거쳐 두 데이터 점으로 돌아옵니다.*
 
-![학습하려면 노이즈를 더하고 만들려면 노이즈를 지운다](../assets/diagram-noise-chain.png)
+![학습하려면 노이즈를 더하고 만들려면 노이즈를 지운다](../assets/diagram-noise-chain.gif)
 
 *여섯 단계는 진짜 데이터, 노이즈가 낀 데이터, 순수한 노이즈, 노이즈 짐작, 조금 닦기, 새 sample입니다.*
 
-![어떤 노이즈 수준이든 한 번에 건너뛰기](../assets/diagram-noise-jump.png)
+![어떤 노이즈 수준이든 한 번에 건너뛰기](../assets/diagram-noise-jump.gif)
 
 *공식 하나로 어느 단계든 바로 건너뛰므로 학습은 모든 단계를 걷지 않습니다.*
 
-![신호는 줄고 노이즈는 늘며 sample은 두 점에 모인다](../assets/fig-signal-and-samples.png)
+![신호는 줄고 노이즈는 늘며 sample은 두 점에 모인다](../assets/fig-signal-and-samples.gif)
 
 *60단계 뒤에는 신호가 거의 없고 60번 닦으면 sample이 두 데이터 점으로 돌아옵니다.*
 

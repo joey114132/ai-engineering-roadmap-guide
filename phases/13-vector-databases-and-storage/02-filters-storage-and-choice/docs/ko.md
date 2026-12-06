@@ -34,15 +34,15 @@
 
 *filter가 조여지면 검색 뒤 filter는 결과가 0개로 줄고 검색 앞 filter는 다섯 개를 지킵니다.*
 
-![filter와 검색의 두 가지 순서](../assets/diagram-order.png)
+![filter와 검색의 두 가지 순서](../assets/diagram-order.gif)
 
 *같은 filter에 다른 순서입니다.*
 
-![PostgreSQL과 관리형 서비스와 전용 엔진 중 고르는 갈림길](../assets/diagram-choice.png)
+![PostgreSQL과 관리형 서비스와 전용 엔진 중 고르는 갈림길](../assets/diagram-choice.gif)
 
 *내 데이터가 이미 있는 곳에서 출발합니다.*
 
-![filter 비율에 따른 결과 수와 float32 대 int8 메모리](../assets/fig-filters-and-memory.png)
+![filter 비율에 따른 결과 수와 float32 대 int8 메모리](../assets/fig-filters-and-memory.gif)
 
 *post-filter는 결과가 바닥나고 int8은 메모리의 4분의 3을 아낍니다.*
 

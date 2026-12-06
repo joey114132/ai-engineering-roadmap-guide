@@ -1,4 +1,4 @@
-# 모든 레슨의 code/diagram*.py 와 code/figure*.py 를 실행하고 .excalidraw 를 SVG·PNG 로 렌더한 뒤 도해마다 화살표가 흐르는 .anim.webp 도 만든다
+# 모든 레슨의 code/diagram*.py 와 code/figure*.py 를 실행하고 .excalidraw 를 SVG·PNG 로 렌더한 뒤 도해마다 .anim.webp 와 문서가 쓰는 GIF 를, 데이터 그림마다 쌓여 올라가는 GIF 를 만든다
 import fcntl
 import os
 import pathlib
@@ -14,7 +14,8 @@ def main(only: str | None = None) -> int:
     lessons = sorted(p for p in (ROOT / "phases").glob("*/*") if p.is_dir() and (only is None or only in str(p)))
     for d in lessons:
         for script in sorted((d / "code").glob("diagram*.py")) + sorted((d / "code").glob("figure*.py")):
-            r = subprocess.run([sys.executable, str(script)], capture_output=True, text=True, cwd=ROOT / "scripts", env={**os.environ, "MATPLOTLIBRC": str(ROOT / "scripts")})
+            runner = [str(ROOT / "scripts" / "figgif.py")] if script.name.startswith("figure") else []   # figgif.py runs the script and writes fig-<name>.gif next to each PNG
+            r = subprocess.run([sys.executable, *runner, str(script)], capture_output=True, text=True, cwd=ROOT / "scripts", env={**os.environ, "MATPLOTLIBRC": str(ROOT / "scripts")})
             if r.returncode:
                 print(f"FAIL {script.relative_to(ROOT)}\n{r.stderr[-600:]}")
                 return 1
@@ -25,9 +26,9 @@ def main(only: str | None = None) -> int:
             r = subprocess.run(["node", str(ROOT / "scripts" / "render_excalidraw.cjs"), *sources], capture_output=True, text=True)
         print(r.stdout.strip() or r.stderr.strip()[-800:])
         if r.returncode == 0:
-            for src in sources:   # next to every diagram-<name>.png: diagram-<name>.anim.webp with dashes flowing along the arrows
+            for src in sources:   # next to every diagram-<name>.png: .anim.webp (site) and .gif (docs), dashes flowing along the arrows
                 stem = src[:-len(".excalidraw")]
-                excal.write_anim(src, stem + ".png", stem + ".anim.webp")
+                excal.write_anim(src, stem + ".png", stem + ".anim.webp", stem + ".gif")
         return r.returncode
     return 0
 

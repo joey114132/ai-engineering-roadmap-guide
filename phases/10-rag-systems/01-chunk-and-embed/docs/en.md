@@ -33,15 +33,15 @@ Search can only find what cleaning and chunking kept.
 
 *Fixed-size cuts split two sentences. Whole-sentence chunks split none and score higher.*
 
-![From a raw file to vectors](../assets/diagram-file-to-vectors.png)
+![From a raw file to vectors](../assets/diagram-file-to-vectors.gif)
 
 *Each step hands cleaner input to the next.*
 
-![Fixed size against whole sentences](../assets/diagram-two-cuts.png)
+![Fixed size against whole sentences](../assets/diagram-two-cuts.gif)
 
 *Same text, same chunk count, different damage.*
 
-![Score of every chunk against the question](../assets/fig-chunk-scores.png)
+![Score of every chunk against the question](../assets/fig-chunk-scores.gif)
 
 *The best chunk scores 0.48 when cut at fixed size and 0.71 when cut at sentence ends.*
 

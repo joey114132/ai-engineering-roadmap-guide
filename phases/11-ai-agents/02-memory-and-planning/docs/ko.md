@@ -34,15 +34,15 @@ recall은 저장된 사실마다 점수를 매기고 계획은 필요한 단계�
 
 *train 단계가 한 번 실패하고 다시 시도해서 통과합니다. 아래에서는 기억 점수가 채워집니다.*
 
-![기억을 꺼내는 과정](../assets/diagram-recall.png)
+![기억을 꺼내는 과정](../assets/diagram-recall.gif)
 
 *겹치는 낱말이 있어야 사실에 점수가 생깁니다.*
 
-![의존 순서대로 실행되는 계획](../assets/diagram-plan.png)
+![의존 순서대로 실행되는 계획](../assets/diagram-plan.gif)
 
 *report는 train과 stats를 둘 다 기다립니다.*
 
-![사실 점수와 계획 실행](../assets/fig-recall-and-plan.png)
+![사실 점수와 계획 실행](../assets/fig-recall-and-plan.gif)
 
 *계속 실패하는 단계는 report를 막지만 stats는 막지 않습니다.*
 

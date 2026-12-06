@@ -34,15 +34,15 @@ tracking은 모델 실행을 위한 그 공책이에요. versioning은 다 구�
 
 *실행 여섯 개가 하나씩 학습합니다. 지금까지의 최고 loss가 갱신되고 마지막 실행은 폭발합니다.*
 
-![학습하고 기록하고 저장한 뒤 최고 실행을 고르는 흐름](../assets/diagram-run-log.png)
+![학습하고 기록하고 저장한 뒤 최고 실행을 고르는 흐름](../assets/diagram-run-log.gif)
 
 *끝난 실행마다 한 줄이 추가되므로 최고 실행은 조회로 찾습니다.*
 
-![fingerprint가 다른 weights 파일 둘이 버전 1과 2가 된다](../assets/diagram-content-version.png)
+![fingerprint가 다른 weights 파일 둘이 버전 1과 2가 된다](../assets/diagram-content-version.gif)
 
 *글자 하나를 바꾸면 fingerprint가 바뀌어서 새 버전이 생깁니다.*
 
-![learning rate 여섯 개의 loss 곡선과 최종 loss](../assets/fig-sweep.png)
+![learning rate 여섯 개의 loss 곡선과 최종 loss](../assets/fig-sweep.gif)
 
 *기록에는 그림에 필요한 것이 다 있습니다. lr 0.5가 이기고 lr 1.2는 발산합니다.*
 

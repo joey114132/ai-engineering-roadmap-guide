@@ -34,15 +34,15 @@ Real AI models are this same loop at a huge scale: guess, measure the loss, send
 
 *The red region bends until each corner is on its own side.*
 
-![One training step goes forward, then blame flows back](../assets/diagram-train-step.png)
+![One training step goes forward, then blame flows back](../assets/diagram-train-step.gif)
 
 *The guess goes forward and the blame comes back.*
 
-![A hidden layer lets one line separate XOR](../assets/diagram-why-hidden.png)
+![A hidden layer lets one line separate XOR](../assets/diagram-why-hidden.gif)
 
 *Without a hidden layer one line gets at most 3 of 4 right.*
 
-![Loss against steps for three learning rates](../assets/fig-learning-rate.png)
+![Loss against steps for three learning rates](../assets/fig-learning-rate.gif)
 
 *Too small is slow, and a huge rate throws the loss up.*
 

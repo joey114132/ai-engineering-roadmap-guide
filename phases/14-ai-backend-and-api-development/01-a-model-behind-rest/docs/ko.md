@@ -34,15 +34,15 @@
 
 *요청마다 status code를 받습니다. 네 개는 성공했고 다섯 개는 호출한 쪽이 고쳐야 합니다.*
 
-![요청 하나가 router와 handler를 지나는 흐름](../assets/diagram-request.png)
+![요청 하나가 router와 handler를 지나는 흐름](../assets/diagram-request.gif)
 
 *router가 handler를 고르고 handler가 확인한 뒤 답합니다.*
 
-![status code를 정하는 확인 순서](../assets/diagram-codes.png)
+![status code를 정하는 확인 순서](../assets/diagram-codes.gif)
 
 *경로를 먼저 보고 그다음 method를 보고 마지막에 본문을 봅니다.*
 
-![시험 요청 아홉 개가 받은 status code](../assets/fig-status-counts.png)
+![시험 요청 아홉 개가 받은 status code](../assets/fig-status-counts.gif)
 
 *아홉 개 중 네 개가 성공했습니다.*
 

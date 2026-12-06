@@ -34,15 +34,15 @@ Most models in use live behind an interface, so handling bad input safely matter
 
 *Requests 1 and 2 reach the model and get 200. Request 3 lacks a field and gets 422.*
 
-![One request from start to finish](../assets/diagram-request-path.png)
+![One request from start to finish](../assets/diagram-request-path.gif)
 
 *Invalid input is replied to at the check and never reaches the model.*
 
-![Train once and serve many times](../assets/diagram-train-once.png)
+![Train once and serve many times](../assets/diagram-train-once.gif)
 
 *The weights are saved after training and loaded once by the server.*
 
-![Training loss and the served probability curve](../assets/fig-train-and-serve.png)
+![Training loss and the served probability curve](../assets/fig-train-and-serve.gif)
 
 *Training lowers the loss from 0.69 to 0.01. The served probability rises with the link count.*
 

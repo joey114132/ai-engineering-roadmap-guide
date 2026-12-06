@@ -19,6 +19,7 @@ TERMS_MIN, TERMS_MAX, TERM_DEF_WORDS = 3, 6, 25
 TERM_MATH = re.compile(r"\b(?:exp|sqrt|cos|sin|tan|atan2?|sinh|cosh)\(")
 PLAIN_KO_CHARS = 600
 MIN_IMAGES = 3
+GIF_MAX_BYTES = 1_000_000
 ALT = re.compile(r"(?<!\\)(!\[)[^\]\n]*(\]\([^)]+\))")   # alt text is for screen readers, so it is not counted as reading prose
 IMG = re.compile(r"!\[[^\]]*\]\(([^)]+)\)")
 CLIP = re.compile(r"\[!\[[^\]]*\]\(([^)]+)\)\]\(([^)]+)\)")   # a clip: its poster image linked to the video, [![alt](x.jpg)](x.mp4)
@@ -131,6 +132,14 @@ def check_doc(d: Path, lang: str) -> list[str]:
             errs.append(f"{lang}: a clip is its poster linked to the video, write [![alt](x.jpg)](x.mp4), not ![alt]({p})")
         elif not (f.parent / p).resolve().exists():
             errs.append(f"{lang}: image not found: {p}")
+        elif Path(p).name.startswith(("diagram-", "fig-")):   # a diagram or data figure is an animated GIF that plays on GitHub, with its PNG beside it
+            gif = (f.parent / p).resolve()
+            if gif.suffix != ".gif":
+                errs.append(f"{lang}: diagrams and figures are GIFs, write {Path(p).with_suffix('.gif')} not {p}")
+            elif not gif.with_suffix(".png").exists():
+                errs.append(f"{lang}: {gif.name} has no PNG beside it")
+            elif gif.stat().st_size > GIF_MAX_BYTES:
+                errs.append(f"{lang}: {gif.name} is {gif.stat().st_size} bytes, limit {GIF_MAX_BYTES}")
     clips = CLIP.findall(t)
     for poster, video in clips:   # the poster is checked above as an image; here the video and the script that renders it
         stem = Path(video).stem

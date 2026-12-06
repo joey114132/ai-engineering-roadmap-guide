@@ -34,15 +34,15 @@
 
 *합칠 때마다 가장 흔한 쌍이 이어 붙고 token 수가 줄어듭니다.*
 
-![글이 token으로 나뉘고 vector로 바뀌는 흐름](../assets/diagram-text-to-vectors.png)
+![글이 token으로 나뉘고 vector로 바뀌는 흐름](../assets/diagram-text-to-vectors.gif)
 
 *token은 vector로 바뀝니다.*
 
-![BPE는 쌍을 세고 하나를 이어 붙이고 되풀이한다](../assets/diagram-bpe-loop.png)
+![BPE는 쌍을 세고 하나를 이어 붙이고 되풀이한다](../assets/diagram-bpe-loop.gif)
 
 *반복 하나가 vocabulary 전체를 만듭니다.*
 
-![병합 횟수에 따른 token 수와 낱말 vector 지도](../assets/fig-merges-and-map.png)
+![병합 횟수에 따른 token 수와 낱말 vector 지도](../assets/fig-merges-and-map.gif)
 
 *동물과 음식이 지도에서 갈라집니다.*
 

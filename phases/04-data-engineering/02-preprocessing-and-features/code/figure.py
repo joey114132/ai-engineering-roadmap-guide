@@ -31,10 +31,10 @@ def main():
     ax1.set_ylim(-0.6, 1.8)
     ax1.set_yticks([])
     ax1.set_xlabel("age (years), rows with a gap not shown")
-    ax1.set_title("The test rows are the youngest ones")
+    ax1.set_title("All test rows sit below the train mean")
     ax2.bar(["train statistics\n(honest)", "all rows\n(leaky)"], [honest, leaky], color=[BLUE, ORANGE], width=0.55)
     for i, v in enumerate((honest, leaky)):
-        ax2.text(i, v - 0.12, f"{v:.2f}", ha="center", va="top", color="white", fontsize=14, weight="bold")
+        ax2.text(i, v + 0.12, f"{v:.2f}", ha="center", va="bottom", color="white", fontsize=14, weight="bold")
     ax2.axhline(0, color=GREY, lw=1)
     ax2.set_ylim(-2.4, 0.3)
     ax2.set_ylabel("mean of scaled test ages")

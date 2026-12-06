@@ -34,15 +34,15 @@ Both models are a weighted sum of the inputs. Regression reads the sum as the an
 
 *Top: the line settles from error 1.79 to 0.14. Bottom: the boundary reaches accuracy 0.96 against 0.50 for guessing.*
 
-![Regression gives a number and classification gives a category](../assets/diagram-two-answers.png)
+![Regression gives a number and classification gives a category](../assets/diagram-two-answers.gif)
 
 *One learned rule can answer with a number or a category.*
 
-![Guess, measure, nudge, repeat](../assets/diagram-fit-by-steps.png)
+![Guess, measure, nudge, repeat](../assets/diagram-fit-by-steps.gif)
 
 *Each pass measures the error, nudges the rule, and checks the baseline.*
 
-![The fitted line and the effect of the threshold](../assets/fig-line-and-threshold.png)
+![The fitted line and the effect of the threshold](../assets/fig-line-and-threshold.gif)
 
 *The line cuts the error 12 times. A lower threshold raises recall but can lower accuracy.*
 

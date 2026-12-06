@@ -34,15 +34,15 @@ Attention scores every key against the query, turns the scores into weights that
 
 *As the query turns, the weight moves to the nearest word.*
 
-![Score, softmax, then mix](../assets/diagram-attention-steps.png)
+![Score, softmax, then mix](../assets/diagram-attention-steps.gif)
 
 *Three steps give one mix per query.*
 
-![A transformer block adds attention and a feed-forward layer](../assets/diagram-transformer-block.png)
+![A transformer block adds attention and a feed-forward layer](../assets/diagram-transformer-block.gif)
 
 *Each sublayer adds its result back to its input.*
 
-![Weights at three scales, and score variance against size](../assets/fig-scale-and-variance.png)
+![Weights at three scales, and score variance against size](../assets/fig-scale-and-variance.gif)
 
 *Scaling keeps scores usable as vectors grow.*
 

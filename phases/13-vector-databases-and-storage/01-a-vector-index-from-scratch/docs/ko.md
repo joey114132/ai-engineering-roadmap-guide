@@ -35,15 +35,15 @@
 
 *list를 더 열수록 더 많은 점이 밝아지고 검색은 진짜 이웃 다섯 개를 모두 찾습니다.*
 
-![점들이 가장 가까운 중심의 list로 묶이는 흐름](../assets/diagram-build.png)
+![점들이 가장 가까운 중심의 list로 묶이는 흐름](../assets/diagram-build.gif)
 
 *질의가 오기 전에 한 번 만듭니다.*
 
-![질의가 중심의 순위를 매기고 가까운 list만 훑는 흐름](../assets/diagram-search.png)
+![질의가 중심의 순위를 매기고 가까운 list만 훑는 흐름](../assets/diagram-search.gif)
 
 *질의마다 list 몇 개만 봅니다.*
 
-![열어 본 list 수에 따른 recall과 거리 계산 횟수](../assets/fig-recall-and-work.png)
+![열어 본 list 수에 따른 recall과 거리 계산 횟수](../assets/fig-recall-and-work.gif)
 
 *list 세 개에서 recall이 크게 오르는 동안 일은 적게 남습니다.*
 

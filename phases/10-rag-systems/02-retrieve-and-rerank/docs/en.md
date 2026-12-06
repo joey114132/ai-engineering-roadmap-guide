@@ -33,15 +33,15 @@ Real questions mix ideas and exact names, so a retriever should use both and the
 
 *Doc 3 starts first, doc 0 draws level, and the reranker puts doc 0 on top.*
 
-![One question through the pipeline](../assets/diagram-hybrid-pipeline.png)
+![One question through the pipeline](../assets/diagram-hybrid-pipeline.gif)
 
 *Two searches run side by side, then fusion and reranking.*
 
-![Each search covers the other's gap](../assets/diagram-search-gaps.png)
+![Each search covers the other's gap](../assets/diagram-search-gaps.gif)
 
 *Meaning search misses the code, and keyword search keeps it.*
 
-![Rank of three documents at each step](../assets/fig-rank-by-step.png)
+![Rank of three documents at each step](../assets/fig-rank-by-step.gif)
 
 *Doc 0 and doc 3 swap places until the reranker settles it.*
 

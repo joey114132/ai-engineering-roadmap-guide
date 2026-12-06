@@ -32,15 +32,15 @@
 
 *질문 하나가 모든 chunk에 점수를 매깁니다. 축구 질문은 어느 chunk에도 점수를 받지 못해서 답은 not found입니다.*
 
-![문서가 chunk와 vector를 거쳐 출처 있는 답이 되는 흐름](../assets/diagram-rag-pipeline.png)
+![문서가 chunk와 vector를 거쳐 출처 있는 답이 되는 흐름](../assets/diagram-rag-pipeline.gif)
 
 *답은 기억이 아니라 chunk만으로 합니다.*
 
-![점수 하한이 답과 not found를 가르는 갈림길](../assets/diagram-not-found.png)
+![점수 하한이 답과 not found를 가르는 갈림길](../assets/diagram-not-found.gif)
 
 *틀린 추측은 답이 없는 것보다 나쁩니다.*
 
-![chunk 크기 둘의 recall](../assets/fig-recall-by-chunk-size.png)
+![chunk 크기 둘의 recall](../assets/fig-recall-by-chunk-size.gif)
 
 *80자로 자르면 첫 번째 자리에서 답의 절반을 잃습니다.*
 

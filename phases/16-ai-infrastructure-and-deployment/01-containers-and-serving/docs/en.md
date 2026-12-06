@@ -34,15 +34,15 @@ Serving is a queue, and batching or more replicas stop it from growing.
 
 *The same requests reach three servers. Only one-by-one climbs, to 4776 ms at the end.*
 
-![An image becomes a container, passes a ready check, then gets traffic](../assets/diagram-image-to-traffic.png)
+![An image becomes a container, passes a ready check, then gets traffic](../assets/diagram-image-to-traffic.gif)
 
 *A copy gets requests only after its model has loaded.*
 
-![Requests are grouped into a batch and share one model call](../assets/diagram-batching.png)
+![Requests are grouped into a batch and share one model call](../assets/diagram-batching.gif)
 
 *A batch closes when it is full or after 10 ms.*
 
-![Latency over time for three setups, and requests served by batch size](../assets/fig-latency-and-throughput.png)
+![Latency over time for three setups, and requests served by batch size](../assets/fig-latency-and-throughput.gif)
 
 *Two requests per call already serve more than the 60 that arrive each second.*
 

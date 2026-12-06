@@ -34,15 +34,15 @@ gated cell은 그 쪽지에 자물쇠를 달아서 gate가 무엇을 남길지 �
 
 *단순 RNN은 신호를 빠르게 잃고 나머지 둘은 간직합니다.*
 
-![단순 RNN은 매 단계 기억에 곱을 한다](../assets/diagram-rnn-unrolled.png)
+![단순 RNN은 매 단계 기억에 곱을 한다](../assets/diagram-rnn-unrolled.gif)
 
 *한 단계마다 절반쯤 남으므로 열두 단계 뒤에는 거의 없습니다.*
 
-![gated cell에는 forget gate, input gate, output gate가 있다](../assets/diagram-gates.png)
+![gated cell에는 forget gate, input gate, output gate가 있다](../assets/diagram-gates.gif)
 
 *forget gate가 옛 기억을 얼마나 남길지 정합니다.*
 
-![forget gate 값에 따라 24 단계 뒤에 남는 신호](../assets/fig-forget-gate.png)
+![forget gate 값에 따라 24 단계 뒤에 남는 신호](../assets/fig-forget-gate.gif)
 
 *forget gate가 1에 가까우면 신호가 오래 남습니다.*
 

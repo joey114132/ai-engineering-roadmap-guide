@@ -33,15 +33,15 @@ agent는 tool 요청을 실행하고 결과를 되돌려 주는 루프 안에 �
 
 *도구 호출 두 번으로 기록이 채워지고 세 번째 단계에서 답이 나옵니다.*
 
-![에이전트 루프](../assets/diagram-agent-loop.png)
+![에이전트 루프](../assets/diagram-agent-loop.gif)
 
 *tool 결과는 매번 모델로 돌아갑니다.*
 
-![함수에서 tool schema로](../assets/diagram-tool-schema.png)
+![함수에서 tool schema로](../assets/diagram-tool-schema.gif)
 
 *schema는 함수 자체에서 만들어집니다.*
 
-![정상 실행과 멈추지 않는 실행](../assets/fig-runs.png)
+![정상 실행과 멈추지 않는 실행](../assets/fig-runs.gif)
 
 *step limit이 두 번째 실행을 호출 네 번 만에 끝냅니다.*
 

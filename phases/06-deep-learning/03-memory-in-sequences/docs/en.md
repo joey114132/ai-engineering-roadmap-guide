@@ -34,15 +34,15 @@ Language needs long memory, and the fixes are the gates inside LSTMs and the dir
 
 *The plain RNN loses the pulse fast while the other two keep it.*
 
-![A plain RNN multiplies the memory at every step](../assets/diagram-rnn-unrolled.png)
+![A plain RNN multiplies the memory at every step](../assets/diagram-rnn-unrolled.gif)
 
 *Each step keeps about half, so little is left after twelve.*
 
-![A gated cell has forget, input and output gates](../assets/diagram-gates.png)
+![A gated cell has forget, input and output gates](../assets/diagram-gates.gif)
 
 *The forget gate decides how much old memory stays.*
 
-![Signal left after 24 steps against forget gate value](../assets/fig-forget-gate.png)
+![Signal left after 24 steps against forget gate value](../assets/fig-forget-gate.gif)
 
 *A forget gate near 1 keeps the signal for a long time.*
 

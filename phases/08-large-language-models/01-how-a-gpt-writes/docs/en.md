@@ -33,15 +33,15 @@ Every GPT answer is one loop, so the loop explains repetition, rambling and size
 
 *A sentence grows one word at a time. Each word is drawn from that step's bars.*
 
-![The loop: score, probabilities, draw, append](../assets/diagram-write-loop.png)
+![The loop: score, probabilities, draw, append](../assets/diagram-write-loop.gif)
 
 *The same five steps repeat for every new token.*
 
-![Parameters by part in GPT-2 small](../assets/diagram-where-params.png)
+![Parameters by part in GPT-2 small](../assets/diagram-where-params.gif)
 
 *The MLPs hold the most numbers, and the token table is the biggest single table.*
 
-![Next-word probabilities at three temperatures](../assets/fig-temperature.png)
+![Next-word probabilities at three temperatures](../assets/fig-temperature.gif)
 
 *Low temperature piles probability on the likeliest words.*
 

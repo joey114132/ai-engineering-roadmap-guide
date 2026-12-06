@@ -34,15 +34,15 @@
 
 *열마다 크기를 맞추면 이메일 0과 가장 가까운 이웃이 이메일 1에서 이메일 2로 바뀝니다.*
 
-![평균 행 하나를 모든 행에 쓰는 흐름](../assets/diagram-stretch-mean.png)
+![평균 행 하나를 모든 행에 쓰는 흐름](../assets/diagram-stretch-mean.gif)
 
 *평균 행은 복사되지 않고 모든 행에 걸쳐 늘어납니다.*
 
-![브로드캐스팅 규칙](../assets/diagram-broadcast-rule.png)
+![브로드캐스팅 규칙](../assets/diagram-broadcast-rule.gif)
 
 *크기는 같거나 1이어야 하며 오른쪽부터 확인합니다.*
 
-![표준화 전후의 거리](../assets/fig-nearest-before-after.png)
+![표준화 전후의 거리](../assets/fig-nearest-before-after.gif)
 
 *원래 거리는 길이를 따라가고 표준화한 거리는 두 열을 모두 반영합니다.*
 

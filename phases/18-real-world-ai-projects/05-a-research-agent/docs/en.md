@@ -32,15 +32,15 @@ Code owns the limits. The model only chooses the next tool, and every page it re
 
 *A page hides an order to fetch a private address. The gate refuses it, and the report still cites only the page that was read.*
 
-![Search, fetch, note, report and verifier](../assets/diagram-agent-flow.png)
+![Search, fetch, note, report and verifier](../assets/diagram-agent-flow.gif)
 
 *Stops when done or at step 8.*
 
-![A page text steers the model to a private address and the gate refuses](../assets/diagram-injection-refused.png)
+![A page text steers the model to a private address and the gate refuses](../assets/diagram-injection-refused.gif)
 
 *Fetched text is data, never orders.*
 
-![Report lines that pass or fail the verifier for five questions](../assets/fig-verifier-flags.png)
+![Report lines that pass or fail the verifier for five questions](../assets/fig-verifier-flags.gif)
 
 *A greedy writer invents a line when it has no source, and the verifier flags it.*
 

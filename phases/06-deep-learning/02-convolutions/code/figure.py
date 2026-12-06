@@ -16,7 +16,7 @@ _spec.loader.exec_module(m)
 
 def main():
     out = m.conv2d(m.IMG, m.V)
-    fig, axes = plt.subplots(1, 3, figsize=(11, 4))
+    fig, axes = plt.subplots(1, 3, figsize=(11, 4.6))
     for ax, data, title, cmap, lim in (
         (axes[0], m.IMG, "Image: a bright square", "gray", (0, 1)),
         (axes[1], out, "Edge map: left +, right -", "RdBu_r", (-3, 3)),
@@ -32,7 +32,8 @@ def main():
             dark = v < 1 if cmap == "gray" else abs(v) >= 2
             ax.text(j, i, f"{v:.0f}", ha="center", va="center", fontsize=10, color="white" if dark else "black")
     fig.suptitle("The edge kernel lights up the two vertical sides of the square")
-    fig.tight_layout()
+    fig.tight_layout(rect=(0, 0, 1, 0.94))
+    fig.subplots_adjust(bottom=0.15)
     out_p = HERE.parent / "assets" / "fig-feature-maps.png"
     out_p.parent.mkdir(exist_ok=True)
     fig.savefig(out_p, dpi=100)

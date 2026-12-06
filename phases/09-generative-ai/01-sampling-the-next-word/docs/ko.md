@@ -33,15 +33,15 @@
 
 *p가 오르면 가장 큰 것부터 막대가 남고 주황색 누적선이 자르는 위치를 보여 줍니다.*
 
-![점수, temperature, softmax, 자르기, 뽑기](../assets/diagram-pipeline.png)
+![점수, temperature, softmax, 자르기, 뽑기](../assets/diagram-pipeline.gif)
 
 *탐욕은 뽑기를 건너뛰고 샘플링은 꼬리를 먼저 자릅니다.*
 
-![탐욕은 한 쌍을 되풀이하고 샘플링은 변화가 있다](../assets/diagram-greedy-vs-sampling.png)
+![탐욕은 한 쌍을 되풀이하고 샘플링은 변화가 있다](../assets/diagram-greedy-vs-sampling.gif)
 
 *같은 확률이 탐욕에서는 반복이 되고 샘플링에서는 변화가 됩니다.*
 
-![top-p가 남기는 낱말 수와 방법별 반복 비율](../assets/fig-cutoff-and-repeats.png)
+![top-p가 남기는 낱말 수와 방법별 반복 비율](../assets/fig-cutoff-and-repeats.gif)
 
 *모델이 확신하면 top-p는 적게 남기고 탐욕은 가장 많이 되풀이합니다.*
 

@@ -34,15 +34,15 @@ Most AI data lives in tables, and four verbs answer most questions about it: fil
 
 *Each review finds its label and drops into a pile. One review has no label and is left out.*
 
-![The four steps of one SELECT](../assets/diagram-select-steps.png)
+![The four steps of one SELECT](../assets/diagram-select-steps.gif)
 
 *FROM, JOIN, GROUP BY, then COUNT and AVG.*
 
-![A join looks each row up in an index](../assets/diagram-join-lookup.png)
+![A join looks each row up in an index](../assets/diagram-join-lookup.gif)
 
 *Found rows are joined, and unmatched rows are dropped or kept empty.*
 
-![Reviews and average words per label](../assets/fig-group-by-label.png)
+![Reviews and average words per label](../assets/fig-group-by-label.gif)
 
 *Positive reviews are the most common, and negative reviews are the longest.*
 

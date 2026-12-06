@@ -34,15 +34,15 @@ A pipeline is extract, load and transform, written so a rerun is harmless.
 
 *Copies of the six raw rows pass the SQL gate. The bad row is rejected and four totals build up.*
 
-![ETL reshapes before loading and ELT after](../assets/diagram-etl-vs-elt.png)
+![ETL reshapes before loading and ELT after](../assets/diagram-etl-vs-elt.gif)
 
 *ELT keeps a raw copy, so a fixed rule can be rerun.*
 
-![Raw table to fact table joined with the user dimension](../assets/diagram-warehouse-star.png)
+![Raw table to fact table joined with the user dimension](../assets/diagram-warehouse-star.gif)
 
 *Facts hold the numbers and dimensions hold the names.*
 
-![Rows left at each stage and total spend per user](../assets/fig-rows-and-spend.png)
+![Rows left at each stage and total spend per user](../assets/fig-rows-and-spend.gif)
 
 *Six raw rows become four daily rows and three users.*
 

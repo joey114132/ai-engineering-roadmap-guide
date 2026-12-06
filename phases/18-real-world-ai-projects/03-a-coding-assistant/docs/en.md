@@ -32,15 +32,15 @@ The model only proposes text. Your code decides where it can write, what runs an
 
 *Each row is one bug. Each cell is one attempt, and a row stops at its first pass.*
 
-![The fix loop with at most three attempts](../assets/diagram-fix-loop.png)
+![The fix loop with at most three attempts](../assets/diagram-fix-loop.gif)
 
 *The model never picks the command.*
 
-![Every path is resolved and checked first](../assets/diagram-path-check.png)
+![Every path is resolved and checked first](../assets/diagram-path-check.gif)
 
 *Tools are the only door to your files.*
 
-![Attempts used per task](../assets/fig-attempts-per-task.png)
+![Attempts used per task](../assets/fig-attempts-per-task.gif)
 
 *Three tasks pass on the first try. Five pass within three. `median` never does.*
 

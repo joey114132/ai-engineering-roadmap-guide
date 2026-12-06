@@ -34,15 +34,15 @@ PyTorch와 TensorFlow는 그래프를 기록하고 거꾸로 따라가며 서로
 
 *파란 값이 앞으로 가고 이어서 주황 gradient가 되돌아옵니다.*
 
-![autograd는 앞으로 계산한 뒤 거꾸로 따라간다](../assets/diagram-autograd.png)
+![autograd는 앞으로 계산한 뒤 거꾸로 따라간다](../assets/diagram-autograd.gif)
 
 *framework가 역전파를 대신 써 줍니다.*
 
-![행렬 곱이 서로 독립인 내적들로 나뉜다](../assets/diagram-gpu-parallel.png)
+![행렬 곱이 서로 독립인 내적들로 나뉜다](../assets/diagram-gpu-parallel.gif)
 
 *내적 하나하나를 각자의 줄에서 돌릴 수 있습니다.*
 
-![크기에 따른 반복문 행렬 곱과 벡터화 행렬 곱의 시간](../assets/fig-loop-vs-vector.png)
+![크기에 따른 반복문 행렬 곱과 벡터화 행렬 곱의 시간](../assets/fig-loop-vs-vector.gif)
 
 *벡터화된 한 번의 호출이 모든 크기에서 파이썬 반복문보다 빠릅니다.*
 

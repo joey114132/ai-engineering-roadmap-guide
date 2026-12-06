@@ -34,15 +34,15 @@ Real AI products almost always search with a filter such as customer, date or la
 
 *As the filter tightens, filter-after-search drops to zero results and filter-before-search keeps five.*
 
-![Two orders of filter and search](../assets/diagram-order.png)
+![Two orders of filter and search](../assets/diagram-order.gif)
 
 *Same filter, different order.*
 
-![A choice between PostgreSQL, a managed service and an engine](../assets/diagram-choice.png)
+![A choice between PostgreSQL, a managed service and an engine](../assets/diagram-choice.gif)
 
 *Start from where your rows already live.*
 
-![Results returned against filter share, and memory for float32 against int8](../assets/fig-filters-and-memory.png)
+![Results returned against filter share, and memory for float32 against int8](../assets/fig-filters-and-memory.gif)
 
 *Post-filtering runs dry, and int8 saves three quarters of the memory.*
 

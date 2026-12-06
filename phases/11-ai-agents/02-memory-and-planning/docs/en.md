@@ -34,15 +34,15 @@ Recall scores each saved fact, and a plan runs each step only after the steps it
 
 *The train step fails once and passes on the retry. Memory scores fill in below.*
 
-![How a memory is recalled](../assets/diagram-recall.png)
+![How a memory is recalled](../assets/diagram-recall.gif)
 
 *A fact needs a shared word to score at all.*
 
-![A plan runs in dependency order](../assets/diagram-plan.png)
+![A plan runs in dependency order](../assets/diagram-plan.gif)
 
 *Report waits for both train and stats.*
 
-![Fact scores and plan runs](../assets/fig-recall-and-plan.png)
+![Fact scores and plan runs](../assets/fig-recall-and-plan.gif)
 
 *A step that keeps failing blocks report but not stats.*
 

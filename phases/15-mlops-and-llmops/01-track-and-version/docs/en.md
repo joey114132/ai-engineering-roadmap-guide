@@ -34,15 +34,15 @@ A model is only useful if you can say which run made it and rebuild it.
 
 *Six runs train one by one. The best loss so far updates, and the last run blows up.*
 
-![Train, log, store, then pick the best run](../assets/diagram-run-log.png)
+![Train, log, store, then pick the best run](../assets/diagram-run-log.gif)
 
 *Each finished run appends one line, so the best run is a lookup.*
 
-![Two weight files with different fingerprints become versions one and two](../assets/diagram-content-version.png)
+![Two weight files with different fingerprints become versions one and two](../assets/diagram-content-version.gif)
 
 *Changing one letter changes the fingerprint, so a new version appears.*
 
-![Loss curves and final losses for six learning rates](../assets/fig-sweep.png)
+![Loss curves and final losses for six learning rates](../assets/fig-sweep.gif)
 
 *The log holds what the plot needs: lr 0.5 wins and lr 1.2 diverges.*
 

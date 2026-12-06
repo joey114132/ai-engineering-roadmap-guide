@@ -34,15 +34,15 @@ Each job turns text into counts, then compares counts: a label wins, a tag wins,
 
 *Each added word moves the best match.*
 
-![One naive Bayes model labels texts and tags tokens](../assets/diagram-one-model.png)
+![One naive Bayes model labels texts and tags tokens](../assets/diagram-one-model.gif)
 
 *The same model can label a text or tag a token.*
 
-![TF-IDF weights, cosine scores, then a sorted list](../assets/diagram-tfidf-search.png)
+![TF-IDF weights, cosine scores, then a sorted list](../assets/diagram-tfidf-search.gif)
 
 *Search turns a query into a ranked list.*
 
-![Probability of the true label, and idf weights](../assets/fig-probability-and-idf.png)
+![Probability of the true label, and idf weights](../assets/fig-probability-and-idf.gif)
 
 *Blue is billing, orange is tech, and rare words weigh more.*
 

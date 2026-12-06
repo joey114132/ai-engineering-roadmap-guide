@@ -34,7 +34,7 @@ def main():
     a2.set_xticks(x, names)
     a2.set_ylabel("percent of the one-patch-per-frame cost")
     a2.legend()
-    a2.set_title("Sharing time halves tokens, quarters the work")
+    a2.set_title("Sharing time halves tokens, quarters the work", fontsize=15)
     fig.tight_layout()
     out = HERE.parent / "assets" / "fig-spectrogram-and-tokens.png"
     out.parent.mkdir(exist_ok=True)

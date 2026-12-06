@@ -34,15 +34,15 @@ pipeline은 extract와 load와 transform을 다시 돌려도 해가 없게 쓴 �
 
 *원본 행 여섯 개의 복사본이 SQL 관문을 지납니다. 잘못된 행은 걸러지고 합계 네 개가 쌓입니다.*
 
-![ETL은 적재 전에 ELT는 적재 후에 모양을 바꾼다](../assets/diagram-etl-vs-elt.png)
+![ETL은 적재 전에 ELT는 적재 후에 모양을 바꾼다](../assets/diagram-etl-vs-elt.gif)
 
 *ELT는 원본 사본을 남기므로 고친 규칙을 다시 돌릴 수 있습니다.*
 
-![원본 표에서 fact 표로 가고 사용자 dimension과 만나는 흐름](../assets/diagram-warehouse-star.png)
+![원본 표에서 fact 표로 가고 사용자 dimension과 만나는 흐름](../assets/diagram-warehouse-star.gif)
 
 *fact에는 숫자가 있고 dimension에는 이름이 있습니다.*
 
-![단계마다 남는 행 수와 사용자별 총지출](../assets/fig-rows-and-spend.png)
+![단계마다 남는 행 수와 사용자별 총지출](../assets/fig-rows-and-spend.gif)
 
 *원본 행 여섯 개가 일별 행 네 개와 사용자 셋이 됩니다.*
 

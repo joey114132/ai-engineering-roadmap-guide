@@ -34,15 +34,15 @@ Follow the load, and reserve only the part that never goes away.
 
 *Autoscaling misses part of the morning ramp, then catches up.*
 
-![An autoscaler reads last hour's load, adds headroom and sets the instance count](../assets/diagram-autoscaler.png)
+![An autoscaler reads last hour's load, adds headroom and sets the instance count](../assets/diagram-autoscaler.gif)
 
 *It reacts to the past hour, so a jump in load is missed once.*
 
-![On-demand instances cover the peak and reserved instances cover the always-on base](../assets/diagram-reserved-plus-burst.png)
+![On-demand instances cover the peak and reserved instances cover the always-on base](../assets/diagram-reserved-plus-burst.gif)
 
 *Reserve what is busy over 60 percent of the day.*
 
-![Cost and dropped requests per strategy, and the point where reserved beats on demand](../assets/fig-cost-and-breakeven.png)
+![Cost and dropped requests per strategy, and the point where reserved beats on demand](../assets/fig-cost-and-breakeven.gif)
 
 *Average sizing is cheap but drops 27.2 percent of requests.*
 

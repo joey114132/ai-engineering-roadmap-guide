@@ -34,15 +34,15 @@
 
 *한 쪽에 비공개 주소를 가져오라는 명령이 숨어 있습니다. 관문이 그것을 거절하고 보고서는 읽은 쪽만 인용합니다.*
 
-![검색과 fetch와 메모와 보고서와 검증기](../assets/diagram-agent-flow.png)
+![검색과 fetch와 메모와 보고서와 검증기](../assets/diagram-agent-flow.gif)
 
 *끝나거나 8단계에서 멈춥니다.*
 
-![쪽의 글이 모델을 비공개 주소로 이끌고 관문이 거절하는 흐름](../assets/diagram-injection-refused.png)
+![쪽의 글이 모델을 비공개 주소로 이끌고 관문이 거절하는 흐름](../assets/diagram-injection-refused.gif)
 
 *가져온 글은 데이터일 뿐 명령이 아닙니다.*
 
-![질문 다섯 개에서 검증기를 통과하거나 걸린 보고서 줄](../assets/fig-verifier-flags.png)
+![질문 다섯 개에서 검증기를 통과하거나 걸린 보고서 줄](../assets/fig-verifier-flags.gif)
 
 *욕심 많은 작성기는 출처가 없으면 한 줄을 지어내고 검증기가 그것을 잡습니다.*
 

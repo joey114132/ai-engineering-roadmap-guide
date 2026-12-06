@@ -116,3 +116,15 @@ def test_cli_read_default_figure_is_compact(course, state_home, monkeypatch):
     cli.dispatch(top.parse_args(["read", "00-01"]), u)
     rows = [l for l in __import__("re").sub(r"\x1b\[[0-9;]*m", "", buf.getvalue()).splitlines() if l.strip() and set(l.strip()) <= set(" ▘▝▀▖▌▞▛▗▚▐▜▄▙▟█")]
     assert 3 <= len(rows) <= 16 and max(cl(l.strip("\n")) for l in rows) <= 72
+
+
+def test_a_figure_gif_is_drawn_from_its_png_twin(tmp_path):
+    # the docs link animated fig-*.gif / diagram-*.gif; their first frame is nearly empty, the PNG beside it is the finished picture
+    png = tmp_path / "fig-a.png"
+    Image.new("RGB", (40, 20), (200, 30, 30)).save(png)
+    Image.new("RGB", (40, 20), (255, 255, 255)).save(tmp_path / "fig-a.gif")
+    assert figures.still_of(tmp_path / "fig-a.gif") == png
+    assert figures.render_figure(tmp_path / "fig-a.gif", "c", cols=20, mode="blocks") == figures.render_figure(png, "c", cols=20, mode="blocks")
+    clip = tmp_path / "clip.gif"
+    Image.new("RGB", (40, 20)).save(clip)
+    assert figures.still_of(clip) == clip   # the lesson clip has no PNG twin and stays as it is

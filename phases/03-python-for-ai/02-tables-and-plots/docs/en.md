@@ -34,15 +34,15 @@ Experiments and datasets arrive as tables, so reading, grouping and plotting the
 
 *The bars are equal. The dots show that model B alternates between low and high runs.*
 
-![From a table to a picture](../assets/diagram-table-to-picture.png)
+![From a table to a picture](../assets/diagram-table-to-picture.gif)
 
 *Summarize for one number, and plot to see the values.*
 
-![Choosing a picture for a question](../assets/diagram-pick-a-plot.png)
+![Choosing a picture for a question](../assets/diagram-pick-a-plot.gif)
 
 *Pick the picture by the question, not by habit.*
 
-![Mean bars against every run](../assets/fig-mean-vs-runs.png)
+![Mean bars against every run](../assets/fig-mean-vs-runs.gif)
 
 *Left: identical means. Right: every run, with B in two clusters.*
 

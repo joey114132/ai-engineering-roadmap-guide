@@ -34,15 +34,15 @@
 
 *차수 1에서 9까지 훈련 오차는 0.08 근처에서 평평해집니다. 검증 오차는 차수 4에서 바닥을 찍고 120까지 치솟습니다.*
 
-![개발용 행과 봉인한 시험용 행](../assets/diagram-split-plan.png)
+![개발용 행과 봉인한 시험용 행](../assets/diagram-split-plan.gif)
 
 *시험용 행은 한 번만 엽니다.*
 
-![차수를 시도하고 떼어 둔 조각으로 점수를 매겨 가장 좋은 것을 남기는 순서](../assets/diagram-tuning-loop.png)
+![차수를 시도하고 떼어 둔 조각으로 점수를 매겨 가장 좋은 것을 남기는 순서](../assets/diagram-tuning-loop.gif)
 
 *모든 차수가 같은 5-fold 시험을 받습니다.*
 
-![차수별 훈련 오차와 검증 오차 그리고 엿보기 효과](../assets/fig-validation-and-peeking.png)
+![차수별 훈련 오차와 검증 오차 그리고 엿보기 효과](../assets/fig-validation-and-peeking.gif)
 
 *무작위 추측기 300개 중 최고는 고르는 데 쓴 행에서 0.80이지만 새 행에서는 0.50입니다.*
 

@@ -34,15 +34,15 @@ A gate turns "looks better" into a rule that runs before every deploy.
 
 *Three candidates are scored in turn. A bar below its baseline line turns orange, and the candidate is blocked.*
 
-![A candidate and the golden set reach the gate, which passes or blocks](../assets/diagram-release-gate.png)
+![A candidate and the golden set reach the gate, which passes or blocks](../assets/diagram-release-gate.gif)
 
 *The gate returns an exit code, so CI can stop the deploy.*
 
-![A higher overall score beside a rare-slice score that fell](../assets/diagram-average-hides-slice.png)
+![A higher overall score beside a rare-slice score that fell](../assets/diagram-average-hides-slice.gif)
 
 *Overall went up while the rare slice fell from 0.738 to 0.625.*
 
-![Accuracy of the baseline and three candidates, overall and by slice](../assets/fig-scores-by-group.png)
+![Accuracy of the baseline and three candidates, overall and by slice](../assets/fig-scores-by-group.gif)
 
 *Only the green candidate holds up in every group.*
 

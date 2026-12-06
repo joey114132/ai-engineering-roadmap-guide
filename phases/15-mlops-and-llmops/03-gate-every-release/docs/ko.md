@@ -34,15 +34,15 @@ gate는 "더 좋아 보인다"를 배포 전에 돌아가는 규칙으로 바꿉
 
 *후보 세 개가 차례로 채점됩니다. 자기 baseline 선 아래로 떨어진 막대는 주황색이 되고 그 후보는 막힙니다.*
 
-![후보와 golden set이 gate에 도착해 통과하거나 막히는 흐름](../assets/diagram-release-gate.png)
+![후보와 golden set이 gate에 도착해 통과하거나 막히는 흐름](../assets/diagram-release-gate.gif)
 
 *gate는 종료 코드를 돌려주므로 CI가 배포를 멈출 수 있습니다.*
 
-![overall은 올랐는데 rare slice 점수는 떨어진 그림](../assets/diagram-average-hides-slice.png)
+![overall은 올랐는데 rare slice 점수는 떨어진 그림](../assets/diagram-average-hides-slice.gif)
 
 *overall은 올랐지만 rare slice는 0.738에서 0.625로 떨어졌습니다.*
 
-![baseline과 후보 셋의 overall 및 slice별 정확도](../assets/fig-scores-by-group.png)
+![baseline과 후보 셋의 overall 및 slice별 정확도](../assets/fig-scores-by-group.gif)
 
 *초록 후보만 모든 그룹에서 버팁니다.*
 

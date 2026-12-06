@@ -34,15 +34,15 @@
 
 *낱말을 더할 때마다 가장 잘 맞는 문서가 바뀝니다.*
 
-![naive Bayes 모델 하나가 글에 라벨을 붙이고 token에 태그를 붙인다](../assets/diagram-one-model.png)
+![naive Bayes 모델 하나가 글에 라벨을 붙이고 token에 태그를 붙인다](../assets/diagram-one-model.gif)
 
 *같은 모델이 글에 라벨을 붙이거나 token에 태그를 붙입니다.*
 
-![TF-IDF 가중치, cosine 점수, 정렬된 목록](../assets/diagram-tfidf-search.png)
+![TF-IDF 가중치, cosine 점수, 정렬된 목록](../assets/diagram-tfidf-search.gif)
 
 *검색은 질의를 순위 목록으로 바꿉니다.*
 
-![정답 라벨의 확률과 idf 가중치](../assets/fig-probability-and-idf.png)
+![정답 라벨의 확률과 idf 가중치](../assets/fig-probability-and-idf.gif)
 
 *파란색은 billing이고 주황색은 tech이며 드문 낱말이 더 무겁습니다.*
 

@@ -34,15 +34,15 @@ gate는 문 앞에서 지키는 관리자예요. 도우미가 하려는 행동�
 
 *hostile 페이지 네 개를 읽습니다. gate의 막대는 0에 머뭅니다.*
 
-![gate가 모델의 제안과 도구 사이에 있는 흐름](../assets/diagram-gate-flow.png)
+![gate가 모델의 제안과 도구 사이에 있는 흐름](../assets/diagram-gate-flow.gif)
 
 *gate는 모델의 기분이 아니라 호출을 검사합니다.*
 
-![제안된 호출 세 개와 판정](../assets/diagram-gate-verdicts.png)
+![제안된 호출 세 개와 판정](../assets/diagram-gate-verdicts.gif)
 
 *모르는 도구와 여분의 인자는 거절합니다.*
 
-![방어별로 실행된 주입 호출 수](../assets/fig-attacks-by-defence.png)
+![방어별로 실행된 주입 호출 수](../assets/fig-attacks-by-defence.gif)
 
 *표시만으로는 아무것도 막지 못합니다. gate는 네 개 모두 막습니다.*
 
