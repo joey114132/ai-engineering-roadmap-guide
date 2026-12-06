@@ -1,6 +1,7 @@
-# AI Engineering from Scratch, with Pictures
+# AI Engineering in Motion
 
 [![Text and figures: CC BY 4.0](https://img.shields.io/badge/Text%20%26%20figures-CC%20BY%204.0-lightgrey.svg)](LICENSE)
+[![Code: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE-CODE)
 ![Lessons: 56](https://img.shields.io/badge/lessons-56-brightgreen)
 ![Languages: English and Korean](https://img.shields.io/badge/lang-EN%20%C2%B7%20KO-orange)
 [![Read online](https://img.shields.io/badge/read-online-0a7ea4)](https://ai-engineering-from-scratch.robotics-site.workers.dev)
@@ -161,4 +162,4 @@ The [stages/](stages/) folder holds the longer reference guide behind the lesson
 
 ## Licence
 
-Text and figures: [CC BY 4.0](LICENSE). The code may be used freely. The topic list is credited to its author above.
+Text and figures: [CC BY 4.0](LICENSE). Code: [MIT](LICENSE-CODE). The topic list is credited to its author above.

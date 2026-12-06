@@ -291,7 +291,7 @@ def banner_rows(word="AIE"):
 
 def banner_lines(u, subtitle=None, tagline=None, sweep=None, side=1.0):
     """배너 줄들. sweep 이 있으면 그 열(왼쪽부터)까지만 그리고 끝에 밝은 머리를 단다(인트로용). side 는 부제의 밝기 0/0.5/1."""
-    sub = subtitle or u.t("AI Engineering from Scratch", "처음부터 배우는 AI 엔지니어링")
+    sub = subtitle or u.t("AI Engineering in Motion", "움직이며 배우는 AI 엔지니어링")
     rows = banner_rows()
     c1, c2 = hex_rgb(u.pal["accent"]), hex_rgb(u.pal["teal"])
     w = cell_len(rows[0])
@@ -321,7 +321,7 @@ def banner_lines(u, subtitle=None, tagline=None, sweep=None, side=1.0):
 
 
 def print_banner(u, subtitle=None, tagline=None):
-    sub = subtitle or u.t("AI Engineering from Scratch", "처음부터 배우는 AI 엔지니어링")
+    sub = subtitle or u.t("AI Engineering in Motion", "움직이며 배우는 AI 엔지니어링")
     if u.plain:
         u.print("AIE  " + sub)
         if tagline:
