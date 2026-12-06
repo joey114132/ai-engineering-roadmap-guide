@@ -1,8 +1,14 @@
 # AI Engineering from Scratch, with Pictures
 
-A free course that takes you from the maths behind machine learning to shipping AI systems. It has 56 short lessons in English and Korean. Each lesson builds its idea from scratch in a small Python file, then shows that same code running as an animation.
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE)
+![Lessons: 56](https://img.shields.io/badge/lessons-56-brightgreen)
+![Languages: English and Korean](https://img.shields.io/badge/lang-EN%20%C2%B7%20KO-orange)
+[![Read online](https://img.shields.io/badge/read-online-0a7ea4)](https://ai-engineering-from-scratch.robotics-site.workers.dev)
+[![GitHub stars](https://img.shields.io/github/stars/joey114132/ai-engineering-roadmap-guide?style=flat)](https://github.com/joey114132/ai-engineering-roadmap-guide/stargazers)
 
-**[Read it online](https://ai-engineering-from-scratch.robotics-site.workers.dev)**, nothing to install. Progress is saved in your browser. For how robots work, see the sister course [Robotics Engineering from Scratch](https://github.com/joey114132/robotics-engineering-from-scratch).
+A free course for people who can read a little Python and want to learn how AI systems are built, from the maths behind machine learning to shipping a model. It has 56 short lessons in English and Korean. Each lesson builds its idea from scratch in a small Python file, then shows that same code running as an animation.
+
+**[Read it online](https://ai-engineering-from-scratch.robotics-site.workers.dev)**, nothing to install. Progress is saved in your browser. Prefer GitHub? Open the first lesson, [Vectors and Matrices](phases/01-mathematics-and-foundations/01-vectors-and-matrices/docs/en.md).
 
 <p>
 <a href="phases/06-deep-learning/01-a-neural-network-from-scratch/assets/clip.mp4"><img src="phases/06-deep-learning/01-a-neural-network-from-scratch/assets/clip.gif" width="32%" alt="A small network learns XOR"></a>
@@ -11,6 +17,8 @@ A free course that takes you from the maths behind machine learning to shipping 
 </p>
 
 *Three lesson clips: a small network learning XOR, one query's attention weights, and random noise pulled back onto the two training values, -2 and +2. Click a clip for the video.*
+
+If the course helps you, a star helps other learners find it. For how robots work, see the sister course [Robotics Engineering from Scratch](https://github.com/joey114132/robotics-engineering-from-scratch).
 
 The topic list follows [Saurabh Dubey's roadmap post](https://x.com/SaurabhDub28465/status/2126860061935026485). The lessons, code and figures are written for this course.
 
@@ -146,4 +154,4 @@ The [stages/](stages/) folder holds the longer reference guide behind the lesson
 
 ## Licence
 
-Text and figures: [CC BY 4.0](LICENSE). The code may be used freely. The topic list is credited to its author above.
+Text, figures and code are released under [CC BY 4.0](LICENSE), the only licence file in this repository. The topic list is credited to its author above.
